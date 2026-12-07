@@ -1,0 +1,159 @@
+{
+ "days": {
+  "en": "1 to 3 business days",
+  "fr": "1 à 3 jours ouvrables"
+ },
+ "email": "info@entretienlaval.ca",
+ "order": {
+  "en": "https://entretienlaval.ca/en/order/",
+  "fr": "https://entretienlaval.ca/commander/"
+ },
+ "phone": "438-831-3611",
+ "quote": {
+  "en": "https://entretienlaval.ca/en/#devis",
+  "fr": "https://entretienlaval.ca/#devis"
+ },
+ "sectors": [
+  {
+   "key": "garage",
+   "name_en": "Garages and mechanics",
+   "name_fr": "Garages et mécanique",
+   "url_en": "https://entretienlaval.ca/en/shop-rags-garage-mechanics/",
+   "url_fr": "https://entretienlaval.ca/chiffons-garage-mecanique/"
+  },
+  {
+   "key": "peinture",
+   "name_en": "Painting and finishing",
+   "name_fr": "Peinture et finition",
+   "url_en": "https://entretienlaval.ca/en/painting-finishing-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-peinture-finition/"
+  },
+  {
+   "key": "entretien",
+   "name_en": "Janitorial and cleaning",
+   "name_fr": "Entretien et conciergerie",
+   "url_en": "https://entretienlaval.ca/en/janitorial-cleaning-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-entretien-menager-conciergerie/"
+  },
+  {
+   "key": "construction",
+   "name_en": "Construction sites",
+   "name_fr": "Construction et chantiers",
+   "url_en": "https://entretienlaval.ca/en/construction-site-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-construction-chantier/"
+  },
+  {
+   "key": "restauration",
+   "name_en": "Restaurants and kitchens",
+   "name_fr": "Restaurants et cuisines",
+   "url_en": "https://entretienlaval.ca/en/restaurant-kitchen-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-restauration-cuisine/"
+  },
+  {
+   "key": "industrie",
+   "name_en": "Industry and printing",
+   "name_fr": "Industrie et imprimerie",
+   "url_en": "https://entretienlaval.ca/en/industrial-printing-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-industriels-imprimerie/"
+  },
+  {
+   "key": "gros",
+   "name_en": "Wholesale rags",
+   "name_fr": "Guenilles en gros",
+   "url_en": "https://entretienlaval.ca/en/wholesale-rags/",
+   "url_fr": "https://entretienlaval.ca/guenilles-en-gros/"
+  },
+  {
+   "key": "carrosserie",
+   "name_en": "Auto body",
+   "name_fr": "Carrosserie",
+   "url_en": "https://entretienlaval.ca/en/auto-body-shop-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-carrosserie-debosselage/"
+  },
+  {
+   "key": "esthetique-auto",
+   "name_en": "Car detailing and car wash",
+   "name_fr": "Esthétique auto et lave-auto",
+   "url_en": "https://entretienlaval.ca/en/car-detailing-car-wash-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-esthetique-automobile-lave-auto/"
+  },
+  {
+   "key": "ebenisterie",
+   "name_en": "Woodworking and cabinetmaking",
+   "name_fr": "Ébénisterie et menuiserie",
+   "url_en": "https://entretienlaval.ca/en/woodworking-cabinetmaking-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-ebenisterie-menuiserie/"
+  },
+  {
+   "key": "plomberie-cvac",
+   "name_en": "Plumbing and HVAC",
+   "name_fr": "Plomberie et CVAC",
+   "url_en": "https://entretienlaval.ca/en/plumbing-hvac-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-plomberie-cvac/"
+  },
+  {
+   "key": "marine",
+   "name_en": "Marinas and boats",
+   "name_fr": "Marinas et bateaux",
+   "url_en": "https://entretienlaval.ca/en/marina-boat-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-marinas-bateaux/"
+  },
+  {
+   "key": "agriculture",
+   "name_en": "Farms and farm machinery",
+   "name_fr": "Fermes et machinerie agricole",
+   "url_en": "https://entretienlaval.ca/en/farm-machinery-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-fermes-machinerie-agricole/"
+  },
+  {
+   "key": "usinage",
+   "name_en": "Machine shops and fabrication",
+   "name_fr": "Usinage et ateliers",
+   "url_en": "https://entretienlaval.ca/en/machine-shop-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-usinage-atelier-machinerie/"
+  },
+  {
+   "key": "soudure",
+   "name_en": "Welding and metal fabrication",
+   "name_fr": "Soudure et fabrication métallique",
+   "url_en": "https://entretienlaval.ca/en/welding-metal-fabrication-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-soudure-fabrication-metallique/"
+  },
+  {
+   "key": "municipal",
+   "name_en": "Municipalities and schools",
+   "name_fr": "Municipalités et écoles",
+   "url_en": "https://entretienlaval.ca/en/municipal-school-maintenance-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-municipalites-ecoles/"
+  },
+  {
+   "key": "camions",
+   "name_en": "Heavy trucks and fleets",
+   "name_fr": "Camions lourds et transport",
+   "url_en": "https://entretienlaval.ca/en/truck-fleet-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-camions-lourds-transport/"
+  },
+  {
+   "key": "pneus",
+   "name_en": "Tire shops",
+   "name_fr": "Centres de pneus",
+   "url_en": "https://entretienlaval.ca/en/tire-shop-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-centres-de-pneus/"
+  },
+  {
+   "key": "pieces-auto",
+   "name_en": "Auto parts stores",
+   "name_fr": "Magasins de pièces d'auto",
+   "url_en": "https://entretienlaval.ca/en/auto-parts-store-rags-resale/",
+   "url_fr": "https://entretienlaval.ca/chiffons-magasins-pieces-auto-revente/"
+  },
+  {
+   "key": "canada",
+   "name_en": "Rag supplier in Canada",
+   "name_fr": "Fournisseur de chiffons au Canada",
+   "url_en": "https://entretienlaval.ca/en/recycled-rag-supplier-canada/",
+   "url_fr": "https://entretienlaval.ca/fournisseur-chiffons-recycles-canada/"
+  }
+ ],
+ "site": "https://entretienlaval.ca"
+}

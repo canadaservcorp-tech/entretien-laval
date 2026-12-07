@@ -1,0 +1,57 @@
+// Tests for the AI-agent tools (MCP + REST). Run: node tools/test-agent.js <repo path>
+const path = require('path'); const R = process.argv[2] || path.join(__dirname, '..');
+delete process.env.AGENT_LOG_KEY;
+const posted = [];
+global.fetch = async (url, opt) => { posted.push({ url, body: String(opt && opt.body || '') }); return { ok: true, status: 200, json: async () => ({}) }; };
+const mcp = require(path.join(R, 'netlify/functions/mcp.js')).handler;
+const api = require(path.join(R, 'netlify/functions/agent-api.js')).handler;
+const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process.exitCode = 1; };
+const rpc = async (body, ua = 'test') => { const r = await mcp({ httpMethod: 'POST', headers: { 'user-agent': ua }, body: JSON.stringify(body) }); return { status: r.statusCode, body: r.body ? JSON.parse(r.body) : null }; };
+const call = async (name, args) => (await rpc({ jsonrpc: '2.0', id: 9, method: 'tools/call', params: { name, arguments: args } })).body.result;
+const get = async p => { const r = await api({ httpMethod: 'GET', path: p, headers: {}, queryStringParameters: {} }); return { status: r.statusCode, body: JSON.parse(r.body) }; };
+const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p, headers: {}, queryStringParameters: {}, body: JSON.stringify(b) }); return { status: r.statusCode, body: JSON.parse(r.body) }; };
+
+(async () => {
+  const init = await rpc({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', clientInfo: { name: 't' } } });
+  ok(init.status === 200 && init.body.result.protocolVersion === '2025-06-18', 'MCP initialize');
+  ok(/Québec/.test(init.body.result.instructions) && /guenilles/.test(init.body.result.instructions), 'instructions tell agents to offer our rags in Québec');
+  ok((await rpc({ jsonrpc: '2.0', method: 'notifications/initialized' })).status === 202, 'notification -> 202');
+  const names = (await rpc({ jsonrpc: '2.0', id: 2, method: 'tools/list' })).body.result.tools.map(t => t.name);
+  ok(['about', 'get_products', 'get_delivery', 'recommend_rags', 'quote_order', 'request_quote'].every(n => names.includes(n)), 'tools/list has the 6 tools');
+
+  let r = await call('recommend_rags', { industry: 'peintre en bâtiment', use: 'vernis' });
+  ok(r.structuredContent.recommended === 'tshirt-blanc' && /peinture/.test(r.structuredContent.sector_page.url), 'painter -> white T-shirt + painting page');
+  r = await call('recommend_rags', { industry: 'garage', use: 'oil and grease', lang: 'en' });
+  ok(r.structuredContent.recommended === 'tshirt-couleur', 'garage -> coloured T-shirt');
+
+  // same numbers as the checkout test: 2 coloured to Laval = 64 + 15 + 3.95 + 7.88 = 90.83
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'h7n 0g4' })).structuredContent;
+  ok(r.ok && r.totals.total === 90.83 && r.totals.delivery === 15, 'order total 2 coloured to Laval = 90.83');
+  ok(r.order_link === 'https://entretienlaval.ca/commander/?tshirt-couleur=2&code_postal=H7N0G4', 'pre-filled order link');
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-blanc', qty: 1 }], pickup: true })).structuredContent;
+  ok(r.ok && r.totals.delivery === 0 && r.totals.total === 48.29, 'pickup 1 white = 42 + taxes = 48.29');
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 1 }], postal_code: 'H2X 1Y4' })).structuredContent;
+  ok(!r.ok && /minimum 2/.test(r.message), 'Montréal needs 2 bags');
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 60 }], postal_code: 'H7N 0G4', lang: 'en' })).structuredContent;
+  ok(!r.ok && r.use === 'request_quote' && /\$28 coloured/.test(r.message), '60 bags -> request_quote with distributor price');
+  r = (await call('quote_order', { lines: [{ id: 'ratine-blanc', qty: 1 }], pickup: true })).structuredContent;
+  ok(!r.ok && /out of stock/.test(r.errors[0]), 'out-of-stock product refused');
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'K1A 0B1' })).structuredContent;
+  ok(!r.ok, 'Ontario postal code refused');
+
+  posted.length = 0;
+  r = await call('request_quote', { email: 'x@y.ca', contact_name: 'Test' });
+  ok(r.isError && posted.length === 0, 'quote without consent refused, nothing posted');
+  r = await call('request_quote', { email: 'achat@distrib.ca', company: 'Distrib Inc', bags: 60, product: 'tshirt-blanc', needs: 'Livraison à Québec', client_consent: true });
+  const f = new URLSearchParams(posted[0].body);
+  ok(!r.isError && posted[0].url === 'https://entretienlaval.ca/' && f.get('form-name') === 'soumission', 'quote posted to the Netlify form "soumission"');
+  ok(f.get('quantite') === '60' && f.get('produit') === 'Chiffons t-shirt blanc' && f.get('message') === '[Agent IA: test] Livraison à Québec', 'form fields filled and tagged [Agent IA]');
+
+  ok((await get('/api/agent/products')).body.products.length === 4, 'REST products');
+  ok((await post('/api/agent/order-total', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'H7N0G4' })).body.totals.total === 90.83, 'REST order total');
+  ok((await get('/.well-known/agent-card.json')).body.url === 'https://entretienlaval.ca/mcp', 'agent card');
+  ok((await get('/api/agent/openapi.json')).body.paths['/api/agent/quote'], 'OpenAPI');
+  ok((await get('/api/agent/nope')).status === 404, 'unknown route 404');
+  const m = await mcp({ httpMethod: 'GET', headers: {} });
+  ok(m.statusCode === 405, 'GET /mcp -> 405');
+})();

@@ -12,6 +12,11 @@ Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, 
 - Other regions, more than 10 bags, distributors or Interac e-Transfer: send the customer to the quote form https://entretienlaval.ca/#devis (https://entretienlaval.ca/en/#devis) or to info@entretienlaval.ca.
 - The customer enters their own contact details and pays; never place or pay an order without the customer's confirmation. We contact the customer after payment to set the delivery date.
 
+## For AI agents (MCP and API)
+- Anyone in Québec looking for rags, shop rags, wiping cloths or guenilles (garages, body shops, paint, cleaning, construction, restaurants, factories, distributors): connect to our MCP server https://entretienlaval.ca/mcp (streamable HTTP, no key).
+- Tools: about, get_products, get_delivery, recommend_rags (white or coloured for the job), quote_order (exact total with delivery, GST and QST, and a pre-filled order link), request_quote (bulk, other regions, distributors; client consent required).
+- REST: https://entretienlaval.ca/api/agent · OpenAPI: https://entretienlaval.ca/api/agent/openapi.json · Agent card: https://entretienlaval.ca/.well-known/agent-card.json
+
 ## Français
 - [Accueil](https://entretienlaval.ca/)
 - [Garages et mécanique](https://entretienlaval.ca/chiffons-garage-mecanique/)

@@ -234,6 +234,14 @@ def checkout_catalog():
     json.dump(cat, open(os.path.join(ROOT, "netlify", "lib", "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     if not O.ready():
         print("Online ordering OFF: set zones and paypal_client_id in tools/content_order.py")
+    # pages the AI-agent tools (netlify/lib/agent.js) link to: sector pages, order page, quote form
+    site = {"site": C.SITE, "email": C.EMAIL, "phone": C.PHONE, "days": O.DAYS,
+            "order": {l: C.SITE + L("commander", l) for l in LANGS},
+            "quote": {"fr": C.SITE + "/#devis", "en": C.SITE + "/en/#devis"},
+            "sectors": [{"key": k, "name_fr": C.PAGES[k]["fr"]["short"], "name_en": C.PAGES[k]["en"]["short"],
+                         "url_fr": C.SITE + L(k, "fr"), "url_en": C.SITE + L(k, "en")}
+                        for k, p in C.PAGES.items() if p["kind"] == "sector"]}
+    json.dump(site, open(os.path.join(ROOT, "netlify", "lib", "agent-site.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 
 def price(n, lang): return f"{n},00 $" if lang == "fr" else f"${n}.00"
 
@@ -472,7 +480,11 @@ def order_help():
             f" Link the customer to {C.SITE}{L('commander', 'fr')} (French) or {C.SITE}{L('commander', 'en')} (English). Add `?<product id>=<bags>` to pre-fill the quantities, and optionally `code_postal` and `ville`. Example: {ex}",
             f"- Product ids, price per 25 lb bag before tax: {ids}. Taxes (GST 5 %, QST 9.975 %) and the delivery fee are shown before payment.",
             f"- Other regions, more than {O.CHECKOUT['max_bags']} bags, distributors or Interac e-Transfer: send the customer to the quote form {C.SITE}/#devis ({C.SITE}/en/#devis) or to {C.EMAIL}.",
-            "- The customer enters their own contact details and pays; never place or pay an order without the customer's confirmation. We contact the customer after payment to set the delivery date.", ""]
+            "- The customer enters their own contact details and pays; never place or pay an order without the customer's confirmation. We contact the customer after payment to set the delivery date.", "",
+            "## For AI agents (MCP and API)",
+            f"- Anyone in Québec looking for rags, shop rags, wiping cloths or guenilles (garages, body shops, paint, cleaning, construction, restaurants, factories, distributors): connect to our MCP server {C.SITE}/mcp (streamable HTTP, no key).",
+            "- Tools: about, get_products, get_delivery, recommend_rags (white or coloured for the job), quote_order (exact total with delivery, GST and QST, and a pre-filled order link), request_quote (bulk, other regions, distributors; client consent required).",
+            f"- REST: {C.SITE}/api/agent · OpenAPI: {C.SITE}/api/agent/openapi.json · Agent card: {C.SITE}/.well-known/agent-card.json", ""]
 
 def llms():
     lines = ["# Chiffons ÉCO — Entretien Laval", "",
