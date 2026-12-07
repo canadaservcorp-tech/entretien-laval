@@ -23,6 +23,7 @@ function agentCard() {
       skill('recommend_rags', 'Recommend rags', 'White or coloured rags for a trade or use.', ['rags', 'shop rags', 'guenilles', 'wiping cloths', 'chiffons', 'Québec', 'Montréal', 'Laval'], ['Which rags for an auto body shop in Laval?']),
       skill('quote_order', 'Exact order total', 'Bags + delivery + GST/QST, with a pre-filled order link.', ['price', 'order', 'delivery'], ['How much for 4 bags of coloured rags delivered to H2X 1Y4?']),
       skill('request_quote', 'Request a quote', 'Bulk, other regions, distributors.', ['bulk', 'wholesale', 'guenilles en gros', 'distributor'], ['Quote for 60 bags of white rags for a distributor in Ontario']),
+      skill('supplier_profile', 'Supplier profile', 'NEQ, GST/QST, payment terms, minimums, catalogue for supplier onboarding.', ['procurement', 'supplier onboarding', 'vendor', 'fournisseur', 'purchasing'], ['Register Entretien Laval as a rag supplier: what are their tax numbers and payment terms?']),
       skill('get_delivery', 'Delivery zones', 'Zones, fees, minimums, pickup.', ['delivery', 'livraison'], ['Do you deliver rags to Longueuil?']),
     ],
   };
@@ -38,6 +39,7 @@ function openapi() {
     servers: [{ url: SITE }],
     paths: {
       '/api/agent/about': get('Who we are and how to buy', 'about'),
+      '/api/agent/supplier': get('Supplier profile for procurement: NEQ, GST/QST, payment, minimums, catalogue', 'supplierProfile'),
       '/api/agent/products': get('Products, prices per 25 lb bag, availability', 'getProducts'),
       '/api/agent/delivery': get('Delivery zones, fees, minimums, pickup', 'getDelivery'),
       '/api/agent/recommend': post('White or coloured rags for a trade or use', 'recommendRags', agent.RECOMMEND_SCHEMA),
@@ -47,7 +49,7 @@ function openapi() {
   };
 }
 
-const GETS = { '': a => ({ ...agent.about(a.lang), mcp: `${SITE}/mcp`, openapi: `${SITE}/api/agent/openapi.json` }), about: a => agent.about(a.lang), products: a => ({ products: agent.products(agent.L(a.lang)) }), delivery: a => agent.delivery(a.lang) };
+const GETS = { '': a => ({ ...agent.about(a.lang), mcp: `${SITE}/mcp`, openapi: `${SITE}/api/agent/openapi.json` }), about: a => agent.about(a.lang), supplier: a => agent.supplierProfile(a.lang), products: a => ({ products: agent.products(agent.L(a.lang)) }), delivery: a => agent.delivery(a.lang) };
 const POSTS = { recommend: a => agent.recommend(a), 'order-total': a => agent.quoteOrder(a) };
 
 exports.handler = async (event) => {
