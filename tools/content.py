@@ -8,6 +8,39 @@ PACK = {"fr": ("sac de 25 lb", "sacs de 25 lb"), "en": ("25 lb bag", "25 lb bags
 GOOGLE_SITE_VERIFICATION = ""  # paste the token from Search Console > Settings > Ownership > HTML tag
 INDEXNOW_KEY = "7c1e4b9a2d6f4e0b8a35c9d1f2e7b604"
 
+# Supplier facts for purchasing departments and procurement AI agents (/fournisseur.json, /fiche-fournisseur/,
+# MCP tool supplier_profile). Real facts only: nothing here may be invented (no insurance, certification or credit terms).
+SUPPLIER = {
+    "legal_name": "Entretien Laval",
+    "brand": "Chiffons ÉCO (ECO Rags)",
+    "neq": "2280629637",
+    "gst": "78313 2566 RT0001",
+    "qst": "40 5402 5241 TQ0001",
+    "address": {"street": "1355 boul. Le Corbusier, app. 309", "city": "Laval", "province": "QC", "postal_code": "H7N 0G4", "country": "CA"},
+    "unspsc": {"code": "47131501", "name": "Rags"},
+    "languages": ["fr", "en"],
+    "fr": {
+        "what": "Chiffons d’essuyage recyclés en coton (guenilles), sacs de 25 lb (11,3 kg), lavés à l’eau chaude et traités à la chaleur, emballés à Laval.",
+        "payment_methods": ["Commande en ligne : PayPal ou carte de crédit", "Virement Interac au 438-831-3611", "Virement bancaire (coordonnées sur la facture)"],
+        "payment_terms": "Commande en ligne : payée à la commande. Commande sur soumission : confirmée et payée une semaine avant la livraison.",
+        "invoice": "Facture d’entreprise enregistrée au Québec, avec TPS (5 %) et TVQ (9,975 %).",
+        "minimums": ["En ligne : 1 à 10 sacs (Laval dès 1 sac ; Montréal, Rive-Sud et Rive-Nord dès 2 sacs ; ramassage à Laval dès 1 sac)",
+                     "Plus de 10 sacs : sur soumission", "Ailleurs au Québec : dès 1 000 lb (40 sacs) par livraison",
+                     "Distributeurs (Canada) : dès 50 sacs, 28 $ couleur / 38 $ blanc le sac, ramassage ou transport sur soumission"],
+        "not_published": "Certificat d’assurance, certifications et conditions de crédit : non publiés. Écrivez à info@entretienlaval.ca.",
+    },
+    "en": {
+        "what": "Recycled cotton wiping rags (shop rags) in 25 lb (11.3 kg) bags, washed in hot water and heat-treated, packed in Laval, Québec.",
+        "payment_methods": ["Online order: PayPal or credit card", "Interac e-Transfer to 438-831-3611", "Bank transfer (details on the invoice)"],
+        "payment_terms": "Online order: paid when ordering. Quoted order: confirmed and paid one week before delivery.",
+        "invoice": "Invoice from a business registered in Québec, with GST (5 %) and QST (9.975 %).",
+        "minimums": ["Online: 1 to 10 bags (Laval from 1 bag; Montréal, South Shore and North Shore from 2 bags; pickup in Laval from 1 bag)",
+                     "More than 10 bags: by quote", "Elsewhere in Québec: from 1,000 lb (40 bags) per delivery",
+                     "Distributors (Canada): from 50 bags, $28 coloured / $38 white per bag, pickup or freight by quote"],
+        "not_published": "Insurance certificate, certifications and credit terms: not published. Write to info@entretienlaval.ca.",
+    },
+}
+
 PRODUCTS = [
     {"id": "tshirt-couleur", "price": 32, "page": "couleur",
      "fr": ("Chiffons t-shirt couleur", "T-SHIRT · COULEUR", "Notre plus populaire. Jersey de coton doux et très absorbant, pour l'usage général."),

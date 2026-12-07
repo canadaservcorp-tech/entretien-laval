@@ -1,0 +1,5 @@
+sku,name_fr,name_en,unit_en,weight_kg,price,currency,available,unspsc,url_en,image
+"tshirt-couleur","Chiffons t-shirt couleur","Coloured T-shirt rags","25 lb bag","11.3","32","CAD","true","47131501","https://entretienlaval.ca/en/colored-t-shirt-rags/","https://entretienlaval.ca/img/sac-chiffons-t-shirt-couleur-25-lb-feed.jpg"
+"ratine-couleur","Chiffons ratine couleur","Coloured terry rags","25 lb bag","11.3","32","CAD","false","47131501","https://entretienlaval.ca/en/colored-terry-rags/","https://entretienlaval.ca/img/sac-chiffons-t-shirt-couleur-25-lb-feed.jpg"
+"ratine-blanc","Chiffons ratine blanc","White terry rags","25 lb bag","11.3","42","CAD","false","47131501","https://entretienlaval.ca/en/white-terry-rags/","https://entretienlaval.ca/img/sacs-chiffons-blancs-25-lb-feed.jpg"
+"tshirt-blanc","Chiffons t-shirt blanc","White T-shirt rags","25 lb bag","11.3","42","CAD","true","47131501","https://entretienlaval.ca/en/white-t-shirt-rags/","https://entretienlaval.ca/img/sacs-chiffons-blancs-25-lb-feed.jpg"

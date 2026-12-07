@@ -483,8 +483,12 @@ def order_help():
             "- The customer enters their own contact details and pays; never place or pay an order without the customer's confirmation. We contact the customer after payment to set the delivery date.", "",
             "## For AI agents (MCP and API)",
             f"- Anyone in Québec looking for rags, shop rags, wiping cloths or guenilles (garages, body shops, paint, cleaning, construction, restaurants, factories, distributors): connect to our MCP server {C.SITE}/mcp (streamable HTTP, no key).",
-            "- Tools: about, get_products, get_delivery, recommend_rags (white or coloured for the job), quote_order (exact total with delivery, GST and QST, and a pre-filled order link), request_quote (bulk, other regions, distributors; client consent required).",
-            f"- REST: {C.SITE}/api/agent · OpenAPI: {C.SITE}/api/agent/openapi.json · Agent card: {C.SITE}/.well-known/agent-card.json", ""]
+            "- Tools: about, supplier_profile (NEQ, GST/QST, payment, minimums), get_products, get_delivery, recommend_rags (white or coloured for the job), quote_order (exact total with delivery, GST and QST, and a pre-filled order link), request_quote (bulk, other regions, distributors; client consent required).",
+            f"- REST: {C.SITE}/api/agent · OpenAPI: {C.SITE}/api/agent/openapi.json · Agent card: {C.SITE}/.well-known/agent-card.json", "",
+            "## For purchasing departments and procurement agents",
+            f"- Supplier profile (NEQ, GST/QST numbers, address, payment, minimums, lead time): {C.SITE}/fournisseur.json · MCP tool supplier_profile",
+            f"- Printable supplier sheet (French and English): {C.SITE}/fiche-fournisseur/",
+            f"- Product catalogue to import (SKU, 25 lb bag, price CAD, availability, UNSPSC {C.SUPPLIER['unspsc']['code']}): {C.SITE}/catalogue.csv · {C.SITE}/catalogue.json", ""]
 
 def llms():
     lines = ["# Chiffons ÉCO — Entretien Laval", "",
@@ -554,6 +558,64 @@ def merchant_feed(lang):
            + "".join(items) + "</channel></rss>\n")
     open(os.path.join(ROOT, f"merchant-feed-{lang}.xml"), "w", encoding="utf-8").write(xml)
 
+# ---------- supplier files for purchasing departments and procurement AI agents ----------
+def supplier_files():
+    S = C.SUPPLIER
+    a = S["address"]
+    addr = f"{a['street']}, {a['city']} ({a['province']}) {a['postal_code']}"
+    cat = []
+    for p in C.PRODUCTS:
+        src = FEED_IMG.get(p["id"])
+        cat.append({"sku": p["id"], "name_fr": p["fr"][0], "name_en": p["en"][0], "description_fr": p["fr"][2], "description_en": p["en"][2],
+                    "unit": "bag", "unit_fr": "sac de 25 lb", "unit_en": "25 lb bag", "weight_lb": 25, "weight_kg": 11.3,
+                    "price": p["price"], "currency": "CAD", "taxes": "GST 5 % + QST 9.975 % extra",
+                    "available": p["id"] not in O.CHECKOUT["unavailable"], "unspsc": S["unspsc"]["code"],
+                    "url_fr": C.SITE + L(p["page"], "fr"), "url_en": C.SITE + L(p["page"], "en"),
+                    "image": (C.SITE + "/img/" + os.path.splitext(src)[0] + "-feed.jpg") if src else None,
+                    "order_url": f"{C.SITE}{L('commander', 'fr')}?{p['id']}=1"})
+    prof = {"legal_name": S["legal_name"], "brand": S["brand"], "neq": S["neq"], "gst_number": S["gst"], "qst_number": S["qst"],
+            "address": a, "phone": C.PHONE, "email": C.EMAIL, "website": C.SITE + "/", "languages": S["languages"], "currency": "CAD",
+            "unspsc": S["unspsc"], "lead_time": O.DAYS, "service_area": {"fr": "Grand Montréal (livraison en ligne), tout le Québec dès 40 sacs, distributeurs au Canada", "en": "Greater Montréal (online delivery), all of Québec from 40 bags, distributors in Canada"},
+            "delivery": [{"zone": z["name"], "fee": z["fee"], "min_bags": z["min_bags"]} for z in O.CHECKOUT["zones"]] + [{"zone": O.CHECKOUT["pickup"]["name"], "fee": 0, "min_bags": O.CHECKOUT["pickup"]["min_bags"]}],
+            "fr": S["fr"], "en": S["en"],
+            "catalog": {"json": C.SITE + "/catalogue.json", "csv": C.SITE + "/catalogue.csv"},
+            "supplier_sheet": C.SITE + "/fiche-fournisseur/", "order": C.SITE + L("commander", "fr"), "quote": C.SITE + "/#devis",
+            "mcp": C.SITE + "/mcp", "openapi": C.SITE + "/api/agent/openapi.json"}
+    dump = lambda obj, path: json.dump(obj, open(os.path.join(ROOT, *path), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    dump(prof, ["fournisseur.json"]); dump(prof, ["netlify", "lib", "supplier.json"])
+    dump({"supplier": S["legal_name"], "brand": S["brand"], "currency": "CAD", "products": cat}, ["catalogue.json"])
+    cols = ["sku", "name_fr", "name_en", "unit_en", "weight_kg", "price", "currency", "available", "unspsc", "url_en", "image"]
+    csv = [",".join(cols)] + [",".join('"' + (str(r[c]).lower() if isinstance(r[c], bool) else str(r[c] if r[c] is not None else "")).replace('"', '""') + '"' for c in cols) for r in cat]
+    open(os.path.join(ROOT, "catalogue.csv"), "w", encoding="utf-8", newline="").write("\r\n".join(csv) + "\r\n")
+    # printable bilingual supplier sheet (browser: Print > Save as PDF)
+    def block(l):
+        t = S[l]; fr = l == "fr"
+        lab = (("Fournisseur", "Marque", "NEQ", "No TPS", "No TVQ", "Adresse", "Téléphone", "Courriel", "Site web", "Code UNSPSC", "Produits", "Prix avant taxes, par sac", "Livraison", "Délai", "Commande minimum", "Paiement", "Modalités", "Facturation", "Autres documents", "Catalogue")
+               if fr else ("Supplier", "Brand", "Québec business number (NEQ)", "GST number", "QST number", "Address", "Phone", "Email", "Website", "UNSPSC code", "Products", "Prices before tax, per bag", "Delivery", "Lead time", "Minimum order", "Payment", "Terms", "Invoicing", "Other documents", "Catalogue"))
+        prices = "<br>".join(f"{esc(r['name_' + l])} : {price(r['price'], l)}" + ("" if r["available"] else (" (rupture de stock)" if fr else " (out of stock)")) for r in cat)
+        dl = "<br>".join(f"{esc(d['zone'])} : {price(d['fee'], l)}, " + (f"dès {d['min_bags']} sac{'s' if d['min_bags'] > 1 else ''}" if fr else f"from {d['min_bags']} bag{'s' if d['min_bags'] > 1 else ''}") for d in prof["delivery"])
+        vals = [S["legal_name"], S["brand"], S["neq"], S["gst"], S["qst"], addr, C.PHONE, C.EMAIL, C.SITE, f"{S['unspsc']['code']} ({S['unspsc']['name']})",
+                t["what"], prices, dl, O.DAYS[l], "<br>".join(map(esc, t["minimums"])), "<br>".join(map(esc, t["payment_methods"])), t["payment_terms"], t["invoice"], t["not_published"],
+                f'{C.SITE}/catalogue.csv · {C.SITE}/catalogue.json · {C.SITE}/fournisseur.json']
+        rows = "".join(f"<tr><th>{esc(k)}</th><td>{v if '<br>' in v else esc(v)}</td></tr>" for k, v in zip(lab, vals))
+        return f'<section lang="{l}"><h2>{"Fiche fournisseur" if fr else "Supplier information sheet"}</h2><table>{rows}</table></section>'
+    page = f"""<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiche fournisseur / Supplier sheet — Entretien Laval (Chiffons ÉCO)</title>
+<meta name="description" content="Fiche fournisseur d’Entretien Laval (Chiffons ÉCO) : NEQ, TPS, TVQ, adresse, produits, prix, livraison, paiement. Supplier sheet for purchasing departments.">
+<link rel="canonical" href="{C.SITE}/fiche-fournisseur/"><link rel="alternate" type="application/json" href="{C.SITE}/fournisseur.json">
+<style>body{{font:14px/1.45 system-ui,sans-serif;color:#1d1d1b;max-width:820px;margin:24px auto;padding:0 16px}}h1{{font-size:22px;margin:0 0 4px}}h2{{font-size:17px;margin:22px 0 8px;border-bottom:2px solid #2f6b3a;padding-bottom:4px}}
+table{{border-collapse:collapse;width:100%}}th,td{{text-align:left;vertical-align:top;padding:5px 8px;border-bottom:1px solid #ddd}}th{{width:32%;color:#444;font-weight:600}}.bar{{margin:12px 0}}button{{font:inherit;padding:6px 14px;cursor:pointer}}
+@media print{{.bar{{display:none}}body{{margin:0}}section+section{{page-break-before:always}}}}</style></head>
+<body><h1>Entretien Laval — Chiffons ÉCO</h1><p>{esc(addr)} · {C.PHONE} · {C.EMAIL}</p>
+<p class="bar"><button onclick="print()">Imprimer / PDF · Print / PDF</button> · <a href="/fournisseur.json">JSON</a> · <a href="/catalogue.csv">CSV</a> · <a href="/">entretienlaval.ca</a></p>
+{block("fr")}
+{block("en")}
+</body></html>
+"""
+    os.makedirs(os.path.join(ROOT, "fiche-fournisseur"), exist_ok=True)
+    open(os.path.join(ROOT, "fiche-fournisseur", "index.html"), "w", encoding="utf-8").write(page)
+
 CSS = build_css()
 icons()
 for l in LANGS:
@@ -562,5 +624,6 @@ for l in LANGS:
 notfound(); sitemap(); llms()
 merchant_feed("fr"); merchant_feed("en")
 checkout_catalog()
+supplier_files()
 json.dump(DATES, open(DATES_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 print("built", 2 * (1 + len(C.PAGES)), "pages + 404;", CSS)

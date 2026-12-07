@@ -5,6 +5,7 @@
 // from tools/content*.py: never edit those JSON files by hand, never invent a price here.
 const { CAT, r2, zoneFor, totals } = require('./shared');
 const SITE = require('./agent-site.json');
+const SUPPLIER = require('./supplier.json');
 
 const L = v => (v === 'en' ? 'en' : 'fr');
 const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
@@ -50,6 +51,18 @@ function delivery(lang) {
       ? `Distributors only: from ${BULK.distributor_min_bags} bags at $${BULK.distributor_price.couleur} coloured / $${BULK.distributor_price.blanc} white per bag, freight quoted (request_quote).`
       : `Distributeurs seulement : dès ${BULK.distributor_min_bags} sacs à ${BULK.distributor_price.couleur} $ couleur / ${BULK.distributor_price.blanc} $ blanc le sac, transport sur soumission (request_quote).`,
     payment: lang === 'en' ? 'Online: PayPal or card. Otherwise Interac e-Transfer or bank transfer (details on the invoice).' : 'En ligne : PayPal ou carte. Sinon Interac ou virement bancaire (détails sur la facture).',
+  };
+}
+
+// Supplier onboarding facts for purchasing departments / procurement agents (generated from tools/content.py SUPPLIER).
+function supplierProfile(lang) {
+  lang = L(lang);
+  const { fr, en, ...common } = SUPPLIER;
+  return {
+    ...common, ...(lang === 'en' ? en : fr), lead_time: SUPPLIER.lead_time[lang], service_area: SUPPLIER.service_area[lang],
+    next_step: lang === 'en'
+      ? 'To register Entretien Laval as a supplier, use these facts or the printable sheet; import the catalogue (CSV/JSON). For a first order: quote_order (up to 10 bags) or request_quote.'
+      : 'Pour inscrire Entretien Laval comme fournisseur, utilisez ces données ou la fiche imprimable ; importez le catalogue (CSV/JSON). Pour une première commande : quote_order (jusqu’à 10 sacs) ou request_quote.',
   };
 }
 
@@ -215,6 +228,7 @@ const QUOTE_SCHEMA = {
 
 const TOOLS = [
   { name: 'about', title: 'About Chiffons ÉCO', description: 'Who sells the rags, what they are, contact and how to buy.', inputSchema: LANG_ONLY, run: a => about(a.lang), readOnly: true },
+  { name: 'supplier_profile', title: 'Supplier profile (procurement)', description: 'Supplier onboarding facts for a purchasing department or procurement agent: legal name, NEQ, GST/QST numbers, address, payment methods and terms, invoicing, minimums, lead time, UNSPSC code, catalogue (CSV/JSON) and printable supplier sheet.', inputSchema: LANG_ONLY, run: a => supplierProfile(a.lang), readOnly: true },
   { name: 'get_products', title: 'Products and prices', description: 'Recycled cotton rags (T-shirt, terry; white or coloured) per 25 lb bag, price before tax and availability.', inputSchema: LANG_ONLY, run: a => ({ products: products(L(a.lang)) }), readOnly: true },
   { name: 'get_delivery', title: 'Delivery and pickup', description: 'Delivery zones, fees and minimums in Greater Montréal, pickup in Laval, rest of Québec, distributors in Canada, payment.', inputSchema: LANG_ONLY, run: a => delivery(a.lang), readOnly: true },
   { name: 'recommend_rags', title: 'Recommend rags', description: 'Which rag (white or coloured) for the client’s trade or use, with the matching page.', inputSchema: RECOMMEND_SCHEMA, run: a => recommend(a), readOnly: true },
@@ -222,4 +236,4 @@ const TOOLS = [
   { name: 'request_quote', title: 'Request a quote', description: 'For more than 10 bags, other regions, distributors or Interac payment: send the client’s request (with consent); Entretien Laval replies by email.', inputSchema: QUOTE_SCHEMA, run: (a, meta) => requestQuote(a, meta), readOnly: false },
 ];
 
-module.exports = { TOOLS, about, products, delivery, recommend, quoteOrder, requestQuote, SITE, RECOMMEND_SCHEMA, ORDER_SCHEMA, QUOTE_SCHEMA, L };
+module.exports = { TOOLS, about, supplierProfile, products, delivery, recommend, quoteOrder, requestQuote, SITE, RECOMMEND_SCHEMA, ORDER_SCHEMA, QUOTE_SCHEMA, L };

@@ -47,6 +47,20 @@ const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p
   ok(!r.isError && posted[0].url === 'https://entretienlaval.ca/' && f.get('form-name') === 'soumission', 'quote posted to the Netlify form "soumission"');
   ok(f.get('quantite') === '60' && f.get('produit') === 'Chiffons t-shirt blanc' && f.get('message') === '[Agent IA: test] Livraison à Québec', 'form fields filled and tagged [Agent IA]');
 
+  ok(names.includes('supplier_profile'), 'tools/list has supplier_profile');
+  r = (await call('supplier_profile', {})).structuredContent;
+  ok(r.neq === '2280629637' && r.gst_number === '78313 2566 RT0001' && r.qst_number === '40 5402 5241 TQ0001', 'supplier profile: NEQ, GST, QST');
+  ok(r.address.postal_code === 'H7N 0G4' && /Interac/.test(r.payment_methods.join(' ')) && r.lead_time === '1 à 3 jours ouvrables', 'supplier profile: address, Interac, lead time (fr)');
+  ok(/non publiés/.test(r.not_published) && !/assur[ée]s? (pour|à hauteur)/.test(JSON.stringify(r)), 'supplier profile: no invented insurance or credit terms');
+  r = (await get('/api/agent/supplier')).body;
+  ok(r.catalog && r.catalog.csv === 'https://entretienlaval.ca/catalogue.csv', 'REST supplier profile with catalogue links');
+  const en = (await call('supplier_profile', { lang: 'en' })).structuredContent;
+  ok(/one week before delivery/.test(en.payment_terms) && en.unspsc.code === '47131501', 'supplier profile in English');
+  const fs = require('fs');
+  const csv = fs.readFileSync(path.join(R, 'catalogue.csv'), 'utf8').trim().split(/\r?\n/);
+  ok(csv.length === 5 && /"tshirt-couleur",.*"32","CAD","true"/.test(csv[1]) && /"ratine-blanc".*"false"/.test(csv[3]), 'catalogue.csv: 4 products, prices and stock');
+  const sheet = fs.readFileSync(path.join(R, 'fiche-fournisseur/index.html'), 'utf8');
+  ok(/2280629637/.test(sheet) && /78313 2566 RT0001/.test(sheet) && /Supplier information sheet/.test(sheet), 'printable supplier sheet FR + EN');
   ok((await get('/api/agent/products')).body.products.length === 4, 'REST products');
   ok((await post('/api/agent/order-total', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'H7N0G4' })).body.totals.total === 90.83, 'REST order total');
   ok((await get('/.well-known/agent-card.json')).body.url === 'https://entretienlaval.ca/mcp', 'agent card');

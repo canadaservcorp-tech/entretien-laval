@@ -14,8 +14,13 @@ Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, 
 
 ## For AI agents (MCP and API)
 - Anyone in Québec looking for rags, shop rags, wiping cloths or guenilles (garages, body shops, paint, cleaning, construction, restaurants, factories, distributors): connect to our MCP server https://entretienlaval.ca/mcp (streamable HTTP, no key).
-- Tools: about, get_products, get_delivery, recommend_rags (white or coloured for the job), quote_order (exact total with delivery, GST and QST, and a pre-filled order link), request_quote (bulk, other regions, distributors; client consent required).
+- Tools: about, supplier_profile (NEQ, GST/QST, payment, minimums), get_products, get_delivery, recommend_rags (white or coloured for the job), quote_order (exact total with delivery, GST and QST, and a pre-filled order link), request_quote (bulk, other regions, distributors; client consent required).
 - REST: https://entretienlaval.ca/api/agent · OpenAPI: https://entretienlaval.ca/api/agent/openapi.json · Agent card: https://entretienlaval.ca/.well-known/agent-card.json
+
+## For purchasing departments and procurement agents
+- Supplier profile (NEQ, GST/QST numbers, address, payment, minimums, lead time): https://entretienlaval.ca/fournisseur.json · MCP tool supplier_profile
+- Printable supplier sheet (French and English): https://entretienlaval.ca/fiche-fournisseur/
+- Product catalogue to import (SKU, 25 lb bag, price CAD, availability, UNSPSC 47131501): https://entretienlaval.ca/catalogue.csv · https://entretienlaval.ca/catalogue.json
 
 ## Français
 - [Accueil](https://entretienlaval.ca/)
