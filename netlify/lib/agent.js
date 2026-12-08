@@ -91,7 +91,7 @@ const SECTOR_WORDS = {
 };
 const WHITE_SECTORS = new Set(['peinture', 'esthetique-auto', 'ebenisterie', 'carrosserie']);
 const WHITE_WORDS = ['peinture', 'paint', 'finition', 'finishing', 'vernis', 'varnish', 'teinture', 'stain', 'surface claire', 'light surface', 'solvant', 'solvent', 'detailing', 'esthetique', 'polish', 'chrome'];
-const fold = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const fold = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const has = (text, w) => new RegExp(`(^|[^a-z0-9])${fold(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-z0-9])`).test(text);
 
 function recommend(input = {}) {

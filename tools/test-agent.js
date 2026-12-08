@@ -23,6 +23,9 @@ const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p
   ok(r.structuredContent.recommended === 'tshirt-blanc' && /peinture/.test(r.structuredContent.sector_page.url), 'painter -> white T-shirt + painting page');
   r = await call('recommend_rags', { industry: 'garage', use: 'oil and grease', lang: 'en' });
   ok(r.structuredContent.recommended === 'tshirt-couleur', 'garage -> coloured T-shirt');
+  r = await call('recommend_rags', { industry: 'ébénisterie' });
+  ok(r.structuredContent.recommended === 'tshirt-blanc', 'accented word (ébénisterie) -> white');
+  ok(/replace\(\/\[\\u0300-\\u036f\]\/g/.test(require('fs').readFileSync(path.join(R, 'netlify/lib/agent.js'), 'utf8')), 'accent range written as \\u escapes (survives the Netlify bundle)');
 
   // same numbers as the checkout test: 2 coloured to Laval = 64 + 15 + 3.95 + 7.88 = 90.83
   r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'h7n 0g4' })).structuredContent;
