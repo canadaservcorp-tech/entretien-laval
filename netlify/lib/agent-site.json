@@ -51,8 +51,8 @@
   },
   {
    "key": "industrie",
-   "name_en": "Industry and printing",
-   "name_fr": "Industrie et imprimerie",
+   "name_en": "Factories and industry",
+   "name_fr": "Usines et industrie",
    "url_en": "https://entretienlaval.ca/en/industrial-printing-rags/",
    "url_fr": "https://entretienlaval.ca/chiffons-industriels-imprimerie/"
   },
@@ -153,6 +153,27 @@
    "name_fr": "Fournisseur de chiffons au Canada",
    "url_en": "https://entretienlaval.ca/en/recycled-rag-supplier-canada/",
    "url_fr": "https://entretienlaval.ca/fournisseur-chiffons-recycles-canada/"
+  },
+  {
+   "key": "imprimerie",
+   "name_en": "Print shops",
+   "name_fr": "Imprimeries",
+   "url_en": "https://entretienlaval.ca/en/print-shop-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-imprimerie-presse/"
+  },
+  {
+   "key": "quincaillerie",
+   "name_en": "Hardware and building supply",
+   "name_fr": "Quincailleries et matériaux",
+   "url_en": "https://entretienlaval.ca/en/hardware-building-supply-rags/",
+   "url_fr": "https://entretienlaval.ca/chiffons-quincailleries-materiaux-construction/"
+  },
+  {
+   "key": "acheteurs",
+   "name_en": "Buyers and procurement",
+   "name_fr": "Acheteurs et approvisionnement",
+   "url_en": "https://entretienlaval.ca/en/rag-procurement-buyers/",
+   "url_fr": "https://entretienlaval.ca/approvisionnement-chiffons-acheteurs/"
   }
  ],
  "site": "https://entretienlaval.ca"
