@@ -471,6 +471,7 @@ def sitemap():
             im = C.IMG_BAG if k == "home" else C.PAGES[k].get("img")
             imtag = f"<image:image><image:loc>{C.SITE}/img/{im}</image:loc></image:image>" if im else ""
             out.append(f"<url><loc>{C.SITE}{L(k, l)}</loc><lastmod>{DATES.get(L(k, l), {}).get('modified', TODAY)}</lastmod>{alts}{imtag}</url>")
+    out.append(f"<url><loc>{C.SITE}/fiche-fournisseur/</loc></url>")  # bilingual supplier sheet for purchasing departments
     out.append("</urlset>")
     open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(out) + "\n")
 

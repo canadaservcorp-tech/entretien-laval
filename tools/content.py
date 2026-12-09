@@ -459,7 +459,7 @@ PAGES["industrie"] = {"kind": "sector", "img": IMG_COLOR_BALE, "rel": ["gros", "
 PAGES["gros"] = {"kind": "sector", "img": IMG_WAREHOUSE, "rel": ["livraison", "industrie", "entretien"],
  "fr": {"path": "/guenilles-en-gros/", "short": "Guenilles en gros",
   "title": "Guenilles en gros et chiffons recyclés pour distributeurs",
-  "desc": "Guenilles en gros recyclées pour distributeurs sanitaires, quincailleries et fournisseurs. Aucune quantité maximale; hors Grand Montréal dès 1 000 lb.",
+  "desc": "Guenilles en gros recyclées pour distributeurs, quincailleries et fournisseurs. Aucune quantité maximale; hors Grand Montréal dès 1 000 lb.",
   "eyebrow": "Distributeurs · revendeurs · gros volumes", "h1": "Guenilles en gros et chiffons recyclés pour distributeurs",
   "lede": "Un fournisseur québécois de chiffons d'essuyage recyclés : t-shirt blanc ou couleur, aucune quantité maximale, prix clairs, livraison au Grand Montréal et ailleurs au Québec dès 1 000 lb.",
   "card": "Distributeurs sanitaires, quincailleries, fournisseurs : aucune quantité maximale.",
@@ -894,3 +894,48 @@ import content_order as O
 if O.ready():
     PAGES["commander"] = O.PAGE
 _m = PAGES.pop("merci"); PAGES["merci"] = _m
+
+# ---------------- keyword pages batch 3: printers, hardware / building supply, buyers & procurement ----------------
+from content_sectors3 import SECTOR3_PAGES, SECTOR3_KEYS
+_m = PAGES.pop("merci")
+PAGES.update(SECTOR3_PAGES)
+PAGES["merci"] = _m
+SECTOR_KEYS = SECTOR_KEYS + SECTOR3_KEYS
+# Sharper target keywords on existing pages (same URLs): cleaning companies, factories / heavy industry, "chiffons en gros".
+for _k, _l, _f in [
+ ("entretien", "fr", {"title": "Chiffons pour compagnies de nettoyage et entretien ménager",
+   "desc": "Chiffons de nettoyage en coton recyclé pour compagnies de nettoyage, entretien ménager, concierges et gestionnaires d'immeubles. Sacs de 25 lb dès 32 $.",
+   "h1": "Chiffons de nettoyage pour compagnies d'entretien ménager et conciergerie"}),
+ ("entretien", "en", {"title": "Cleaning rags for cleaning companies and janitorial services",
+   "desc": "Recycled cotton cleaning rags for cleaning companies, janitorial services, custodians and property managers. 25 lb bags from $32, Laval and Greater Montreal.",
+   "h1": "Cleaning rags for cleaning companies and janitorial services"}),
+ ("industrie", "fr", {"title": "Chiffons industriels pour usines et industrie lourde – 25 lb",
+   "desc": "Chiffons industriels en coton recyclé pour usines, industrie lourde et maintenance : huile, graisse, solvants, encre. Dès 32 $ le sac de 25 lb, sans maximum.",
+   "short": "Usines et industrie", "eyebrow": "Usines · industrie lourde · maintenance · imprimeries",
+   "h1": "Chiffons industriels pour usines, industrie lourde et maintenance"}),
+ ("industrie", "en", {"title": "Industrial rags for factories and heavy industry – 25 lb bags",
+   "desc": "Recycled cotton industrial rags for factories, heavy industry and maintenance: oil, grease, solvents, ink. From $32 per 25 lb bag, no maximum quantity.",
+   "short": "Factories and industry", "eyebrow": "Factories · heavy industry · maintenance · print shops",
+   "h1": "Industrial wiping rags for factories, heavy industry and maintenance"}),
+ ("gros", "fr", {"title": "Chiffons en gros et guenilles pour distributeurs – Québec",
+   "desc": "Chiffons en gros et guenilles recyclées pour distributeurs, quincailleries et fournisseurs. Aucune quantité maximale; hors Grand Montréal dès 1 000 lb.",
+   "h1": "Chiffons en gros et guenilles recyclées pour distributeurs"}),
+]:
+    PAGES[_k][_l].update(_f)
+_ADD3 = {
+ "industrie": ({"fr": "Imprimeries et achats", "en": "Print shops and purchasing"}, ["imprimerie", "acheteurs"]),
+ "gros": ({"fr": "Revendeurs et acheteurs", "en": "Resellers and buyers"}, ["quincaillerie", "pieces-auto", "acheteurs"]),
+ "pieces-auto": ({"fr": "Autres revendeurs", "en": "Other resellers"}, ["quincaillerie"]),
+ "construction": ({"fr": "Quincailleries", "en": "Hardware stores"}, ["quincaillerie"]),
+ "peinture": ({"fr": "Imprimeries", "en": "Print shops"}, ["imprimerie"]),
+ "canada": ({"fr": "Acheteurs", "en": "Buyers"}, ["acheteurs"]),
+ "usinage": ({"fr": "Acheteurs et approvisionnement", "en": "Buyers and procurement"}, ["acheteurs"]),
+ "apropos": ({"fr": "Acheteurs et approvisionnement", "en": "Buyers and procurement"}, ["acheteurs"]),
+ "entretien": ({"fr": "Acheteurs et approvisionnement", "en": "Buyers and procurement"}, ["acheteurs"]),
+}
+for _k, (_h, _keys) in _ADD3.items():
+    for _l in ("fr", "en"):
+        PAGES[_k][_l]["body"] += f'\n<h2>{_h[_l]}</h2>\n<p>{_links(_keys, _l)}</p>'
+for _l, _a, _b in (("fr", "18 secteurs", "20 secteurs"), ("en", "18 industries", "20 industries")):
+    for _f in ("desc", "card"):
+        PAGES["secteurs"][_l][_f] = PAGES["secteurs"][_l][_f].replace(_a, _b)
