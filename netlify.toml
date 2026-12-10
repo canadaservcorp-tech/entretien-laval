@@ -127,3 +127,9 @@
   from = "/en/rags-saint-hyacinthe-drummondville/"
   to = "/en/rags-saint-hyacinthe/"
   status = 301
+
+# Official MCP Registry: proof that we control entretienlaval.ca (public key only; the private key is never in git)
+[[headers]]
+  for = "/.well-known/mcp-registry-auth"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
