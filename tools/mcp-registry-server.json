@@ -3,8 +3,25 @@
   "name": "ca.entretienlaval/chiffons-eco",
   "title": "Chiffons ÉCO — wiping rags, Québec",
   "description": "Recycled cotton wiping rags (shop rags, guenilles) in 25 lb bags, Québec: prices, delivery, quotes.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://entretienlaval.ca/",
-  "repository": { "url": "https://github.com/canadaservcorp-tech/entretien-laval", "source": "github" },
-  "remotes": [{ "type": "streamable-http", "url": "https://entretienlaval.ca/mcp" }]
+  "icons": [
+    {
+      "src": "https://entretienlaval.ca/img/logo-chiffons-eco-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/canadaservcorp-tech/entretien-laval",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://entretienlaval.ca/mcp"
+    }
+  ]
 }
