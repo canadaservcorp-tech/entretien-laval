@@ -71,4 +71,21 @@ const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p
   ok((await get('/api/agent/nope')).status === 404, 'unknown route 404');
   const m = await mcp({ httpMethod: 'GET', headers: {} });
   ok(m.statusCode === 405, 'GET /mcp -> 405');
+  // resources and prompts (MCP directories and clients list them)
+  const caps = init.body.result.capabilities;
+  ok(caps.resources && caps.prompts && init.body.result.serverInfo.icons[0].src.endsWith('.png'), 'initialize advertises resources, prompts and an icon');
+  ok(!/T-shirt and terry/.test(init.body.result.instructions) && /terry out of stock/.test(init.body.result.instructions), 'instructions: terry out of stock');
+  const res = (await rpc({ jsonrpc: '2.0', id: 20, method: 'resources/list' })).body.result.resources;
+  ok(res.length === 4 && res.every(x => x.uri && x.mimeType === 'application/json'), 'resources/list has 4 resources');
+  const rd = (await rpc({ jsonrpc: '2.0', id: 21, method: 'resources/read', params: { uri: 'chiffons-eco://supplier-profile?lang=en' } })).body.result.contents[0];
+  ok(/2280629637/.test(rd.text) && /one week before delivery/.test(rd.text), 'resources/read supplier profile (EN)');
+  const prodRes = JSON.parse((await rpc({ jsonrpc: '2.0', id: 22, method: 'resources/read', params: { uri: 'chiffons-eco://products' } })).body.result.contents[0].text);
+  ok(prodRes.products.length === 4, 'resources/read products');
+  ok((await rpc({ jsonrpc: '2.0', id: 23, method: 'resources/read', params: { uri: 'chiffons-eco://nope' } })).body.error.code === -32002, 'unknown resource -> error');
+  const pl = (await rpc({ jsonrpc: '2.0', id: 24, method: 'prompts/list' })).body.result.prompts.map(x => x.name);
+  ok(['buy_rags', 'supplier_onboarding', 'rag_price_check'].every(n => pl.includes(n)), 'prompts/list has 3 prompts');
+  const pg = (await rpc({ jsonrpc: '2.0', id: 25, method: 'prompts/get', params: { name: 'buy_rags', arguments: { industry: 'print shop', postal_code: 'H7N 0G4', bags: 3 } } })).body.result;
+  ok(/print shop/.test(pg.messages[0].content.text) && /quote_order/.test(pg.messages[0].content.text), 'prompts/get buy_rags');
+  const wk = (await get('/.well-known/mcp.json')).body;
+  ok(wk.resources.length === 4 && wk.prompts.length === 3, '/.well-known/mcp.json lists resources and prompts');
 })();
