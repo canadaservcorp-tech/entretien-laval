@@ -1,7 +1,7 @@
 // REST API for AI agents (rewritten from /api/agent/*, /.well-known/agent-card.json, /.well-known/mcp.json).
 const agent = require('../lib/agent');
 const log = require('../lib/agent-log');
-const { SERVER_INFO, INSTRUCTIONS } = require('../lib/mcp-core');
+const { SERVER_INFO, INSTRUCTIONS, RESOURCES, PROMPTS } = require('../lib/mcp-core');
 
 const SITE = 'https://entretienlaval.ca';
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Cache-Control': 'no-store' };
@@ -56,7 +56,7 @@ exports.handler = async (event) => {
   if (event.httpMethod === 'OPTIONS') return { statusCode: 204, headers: CORS, body: '' };
   const path = String(event.path || '');
   if (path.endsWith('/agent-card.json') || path.endsWith('/agent.json')) return json(200, agentCard());
-  if (path.endsWith('/.well-known/mcp.json')) return json(200, { name: SERVER_INFO.name, title: SERVER_INFO.title, version: SERVER_INFO.version, description: INSTRUCTIONS, endpoint: `${SITE}/mcp`, transport: 'streamable-http', authentication: 'none', tools: agent.TOOLS.map(t => ({ name: t.name, description: t.description })), contact: 'info@entretienlaval.ca' });
+  if (path.endsWith('/.well-known/mcp.json')) return json(200, { name: SERVER_INFO.name, title: SERVER_INFO.title, version: SERVER_INFO.version, description: INSTRUCTIONS, endpoint: `${SITE}/mcp`, transport: 'streamable-http', authentication: 'none', tools: agent.TOOLS.map(t => ({ name: t.name, description: t.description })), resources: RESOURCES().map(r => ({ uri: r.uri, description: r.description })), prompts: PROMPTS().map(x => ({ name: x.name, description: x.description })), icon: SERVER_INFO.icons[0].src, contact: 'info@entretienlaval.ca' });
   const route = path.replace(/^.*?\/(api\/agent|\.netlify\/functions\/agent-api)\/?/, '').replace(/\/$/, '');
   if (route === 'openapi.json') return json(200, openapi());
   const h = event.headers || {};

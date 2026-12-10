@@ -487,6 +487,7 @@ def order_help():
             "## For AI agents (MCP and API)",
             f"- Anyone in Québec looking for rags, shop rags, wiping cloths or guenilles (garages, body shops, paint, cleaning, construction, restaurants, factories, distributors): connect to our MCP server {C.SITE}/mcp (streamable HTTP, no key).",
             "- Tools: about, supplier_profile (NEQ, GST/QST, payment, minimums), get_products, get_delivery, recommend_rags (white or coloured for the job), quote_order (exact total with delivery, GST and QST, and a pre-filled order link), request_quote (bulk, other regions, distributors; client consent required).",
+            "- Resources: chiffons-eco://products, chiffons-eco://delivery, chiffons-eco://supplier-profile, chiffons-eco://about (add ?lang=en). Prompts: buy_rags (trade + postal code -> right rag and exact delivered price), supplier_onboarding (vendor setup for purchasing departments), rag_price_check (delivered price with GST/QST to a postal code).",
             f"- REST: {C.SITE}/api/agent · OpenAPI: {C.SITE}/api/agent/openapi.json · Agent card: {C.SITE}/.well-known/agent-card.json", "",
             "## For purchasing departments and procurement agents",
             f"- Supplier profile (NEQ, GST/QST numbers, address, payment, minimums, lead time): {C.SITE}/fournisseur.json · MCP tool supplier_profile",
