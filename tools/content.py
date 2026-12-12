@@ -972,3 +972,36 @@ _ADD4 = {
 for _k, (_h, _keys, _p) in _ADD4.items():
     for _l in ("fr", "en"):
         PAGES[_k][_l]["body"] += f'\n<h2>{_h[_l]}</h2>\n' + (f"<p>{_p[_l]}</p>\n" if _p else "") + f"<p>{_links(_keys, _l)}</p>"
+
+# ---------------- Regional pages (bulk from 1,000 lb): unique local block + FAQ per region ----------------
+import re as _re
+import content_regions as REG
+for _k in REG.R:
+    for _l, _h in (("fr", "Pour quelles entreprises"), ("en", "Who uses our rags")):
+        _b = PAGES[_k][_l]["body"]
+        _new, _n = _re.subn(rf"<h2>{_h}</h2>\n<p>.*?</p>", lambda _m: REG.block(_k, _l), _b, count=1, flags=_re.S)
+        assert _n == 1, (_k, _l)
+        PAGES[_k][_l]["body"] = _new
+        PAGES[_k][_l]["faq"] = PAGES[_k][_l]["faq"][:2] + REG.R[_k]["faq_" + _l]
+    # the worked 1,000 lb example replaces the generic "reaching the minimum" section (kept: the calculator link)
+    for _l, _h in (("fr", "Atteindre le minimum de 1 000 lb"), ("en", "Reaching the 1,000 lb minimum")):
+        PAGES[_k][_l]["body"] = _re.sub(rf"\n<h2>{_h}</h2>\n<p>.*?</p>", "", PAGES[_k][_l]["body"], count=1, flags=_re.S)
+        PAGES[_k][_l]["body"] += ("\n<p>Pour estimer combien de mois durent 1 000 lb, utilisez notre <a href=\"{{calculateur}}\">calculateur</a>.</p>" if _l == "fr"
+                                  else "\n<p>To estimate how many months 1,000 lb lasts, use our <a href=\"{{calculateur}}\">calculator</a>.</p>")
+# Distinct titles for the regional pages (same URLs), built on each region's main buyers.
+for _k, _tf, _te in [
+ ("ville-quebec", "Chiffons d'essuyage à Québec et Lévis, en gros", "Wiping rags in Québec City and Lévis, in bulk"),
+ ("ville-sherbrooke", "Chiffons industriels à Sherbrooke et en Estrie", "Industrial rags in Sherbrooke and the Townships"),
+ ("ville-trois-rivieres", "Chiffons industriels à Trois-Rivières et Bécancour", "Industrial rags in Trois-Rivières and Bécancour"),
+ ("ville-gatineau", "Chiffons de nettoyage à Gatineau, en gros", "Cleaning rags in Gatineau, in bulk"),
+ ("ville-saint-jean", "Chiffons d'essuyage à Saint-Jean-sur-Richelieu", "Wiping rags in Saint-Jean-sur-Richelieu"),
+ ("ville-saint-hyacinthe", "Chiffons pour usines à Saint-Hyacinthe", "Rags for Saint-Hyacinthe plants and farms"),
+ ("ville-vaudreuil", "Chiffons pour entrepôts à Vaudreuil-Dorion", "Rags for Vaudreuil-Dorion warehouses"),
+ ("ville-joliette", "Chiffons d'essuyage à Joliette et Lanaudière", "Wiping rags in Joliette and Lanaudière"),
+ ("ville-granby", "Chiffons industriels pour les usines de Granby", "Industrial rags for Granby plants"),
+ ("ville-drummondville", "Chiffons industriels à Drummondville, en gros", "Industrial rags in Drummondville, in bulk"),
+ ("ville-victoriaville", "Chiffons blancs pour le meuble à Victoriaville", "White rags for Victoriaville furniture makers"),
+ ("ville-saguenay", "Chiffons industriels au Saguenay–Lac-Saint-Jean", "Industrial rags in Saguenay–Lac-Saint-Jean"),
+ ("ville-sorel-tracy", "Chiffons pour soudure et métal à Sorel-Tracy", "Rags for Sorel-Tracy welding and metal shops"),
+]:
+    PAGES[_k]["fr"]["title"] = _tf; PAGES[_k]["en"]["title"] = _te
