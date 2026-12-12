@@ -125,8 +125,8 @@
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-drummondville/": {
-  "hash": "b22c7c92e9723075bb9296618756fc5650072675",
-  "modified": "2026-12-08",
+  "hash": "b58494dd41a7463fa4ad12a2f8b6c21c16beadb5",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-duvernay/": {
@@ -140,18 +140,18 @@
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-gatineau/": {
-  "hash": "3d49965196098546b234a766c75bfbac73f0c587",
-  "modified": "2026-11-23",
+  "hash": "97a61ffef3551038a34775954691ffce1760990c",
+  "modified": "2026-12-11",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-granby/": {
-  "hash": "a4703eec5d3ffaf372abd2f7a747351ee382a6f1",
-  "modified": "2026-12-08",
+  "hash": "2f9d99c353e23efee2a00ff8a806a63cb1979da9",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-joliette/": {
-  "hash": "124d76d9790af6af128d41fc923689f458eca0cd",
-  "modified": "2026-11-23",
+  "hash": "7ea8bdeeb7caac16005d7bfb01aea38b876e4890",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-la-prairie-candiac/": {
@@ -210,8 +210,8 @@
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-quebec/": {
-  "hash": "14879a5e11a918e25b048f772b20ef01958ad39e",
-  "modified": "2026-11-23",
+  "hash": "24c973dffee5531cf2fca234934ccc042fcbb1d2",
+  "modified": "2026-12-11",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-repentigny/": {
@@ -235,8 +235,8 @@
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-saguenay/": {
-  "hash": "1303ce7191c482aa4980b90e7c64599a17e14f05",
-  "modified": "2026-12-08",
+  "hash": "71d7348fe5592d9786f1c047ca9bd716e60e12d0",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-saint-eustache/": {
@@ -250,13 +250,13 @@
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-saint-hyacinthe/": {
-  "hash": "b5881f05e6d2d9c668b33e2e6027f8e259d5e382",
-  "modified": "2026-12-08",
+  "hash": "9c5c2eb4609717c7ec824b26ceb567b9f1ba20c4",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-saint-jean-sur-richelieu/": {
-  "hash": "d9e51723088de791c54b9edcb465971f12043478",
-  "modified": "2026-11-23",
+  "hash": "084b4057784c057bad2ba09477c8a234ef3a5949",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-saint-jerome-mirabel/": {
@@ -280,13 +280,13 @@
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-sherbrooke/": {
-  "hash": "3c1e37accda671dead1e14c96869acf9bed505e1",
-  "modified": "2026-11-23",
+  "hash": "78929afa8db393f994efaa72bbeea845392678c7",
+  "modified": "2026-12-11",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-sorel-tracy/": {
-  "hash": "f79984e9ac3661a6464b30acaa09fe2a3bc82f38",
-  "modified": "2026-11-23",
+  "hash": "279686e79a18b44b60ea53857b6d6f8be6cec79e",
+  "modified": "2026-12-11",
   "published": "2026-11-13"
  },
  "/chiffons-guenilles-terrebonne/": {
@@ -295,18 +295,18 @@
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-trois-rivieres/": {
-  "hash": "a806631ebb135edc9f6424f7b3d1347d22789d99",
-  "modified": "2026-12-08",
+  "hash": "6d4503201f530e8ef4d1099251b754e5a8d28880",
+  "modified": "2026-12-11",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-vaudreuil-dorion/": {
-  "hash": "5c41101dffe66ab188a1448593b66c29c6268247",
-  "modified": "2026-12-08",
+  "hash": "a242cc5e79b28628f30ba41111f402297acdc3e7",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-victoriaville/": {
-  "hash": "c2374e63365ed0791dc8f4b0fdf39123fd67033c",
-  "modified": "2026-11-23",
+  "hash": "f8b3241995e0683f72bc5997a601bed6137ec40f",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-vimont/": {
@@ -675,8 +675,8 @@
   "published": "2026-12-11"
  },
  "/en/rags-drummondville/": {
-  "hash": "e0a8ed63c1336eac60551cbaab1dab76acdf673e",
-  "modified": "2026-12-08",
+  "hash": "962bc0992715cb7fad9a0c2ed7010f78cf74f31b",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/en/rags-duvernay/": {
@@ -690,18 +690,18 @@
   "published": "2026-11-23"
  },
  "/en/rags-gatineau/": {
-  "hash": "ca56566fd720731ccb035b730176493b21d108d5",
-  "modified": "2026-11-23",
+  "hash": "b8133c6e06e623a4af4e833dd08d6996ca428ab2",
+  "modified": "2026-12-11",
   "published": "2026-10-10"
  },
  "/en/rags-granby/": {
-  "hash": "291a4ba0fca15c25f0e84a41543a3aaed7af91fd",
-  "modified": "2026-12-08",
+  "hash": "85d589be532b51a0264cc86062992b9c7d19fcf2",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/en/rags-joliette/": {
-  "hash": "cccb03f8c57dc5200230c0357959ddb2bce10e69",
-  "modified": "2026-11-23",
+  "hash": "d75977dfb59ba0649ae5d6394e105e9d49b97a9b",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/en/rags-la-prairie-candiac/": {
@@ -760,8 +760,8 @@
   "published": "2026-10-10"
  },
  "/en/rags-quebec-city/": {
-  "hash": "4a8624a5d3cbecbea020b8f54d235f296d39585f",
-  "modified": "2026-11-23",
+  "hash": "34e8acf4f62e5c9c8f27c4b306937b94f7310321",
+  "modified": "2026-12-11",
   "published": "2026-10-10"
  },
  "/en/rags-repentigny/": {
@@ -775,8 +775,8 @@
   "published": "2026-11-23"
  },
  "/en/rags-saguenay/": {
-  "hash": "d28d8d5c011bdca25684debc6c659b6d84b19635",
-  "modified": "2026-12-08",
+  "hash": "eecf6e7750ebd49e59d734fc9b8cf091df3ba4c9",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/en/rags-saint-eustache/": {
@@ -790,13 +790,13 @@
   "published": "2026-12-11"
  },
  "/en/rags-saint-hyacinthe/": {
-  "hash": "baeae3bfa43b4a2778b12c6a88008f96b2f62961",
-  "modified": "2026-12-08",
+  "hash": "93858ea2124a294b2ba5b6d813c02815204a5c6a",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/en/rags-saint-jean-sur-richelieu/": {
-  "hash": "eaaf0c99557e9cba0ed4b126e96456f2a98bca89",
-  "modified": "2026-11-23",
+  "hash": "9c807de85195751098b2c134df8780c65b83c1f0",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/en/rags-saint-jerome-mirabel/": {
@@ -820,13 +820,13 @@
   "published": "2026-11-23"
  },
  "/en/rags-sherbrooke/": {
-  "hash": "81e381cf44b5579b8935c562cc0bd22469d0efe0",
-  "modified": "2026-11-23",
+  "hash": "bcd6133fc396dd9a9778b3ccd6d9d2a824f786b1",
+  "modified": "2026-12-11",
   "published": "2026-10-10"
  },
  "/en/rags-sorel-tracy/": {
-  "hash": "22a53d9f57f473bf30099b09383aee1f44a49a4a",
-  "modified": "2026-11-23",
+  "hash": "8057a02ff666d382df80345f48c87960b3af8c15",
+  "modified": "2026-12-11",
   "published": "2026-11-13"
  },
  "/en/rags-south-shore/": {
@@ -840,18 +840,18 @@
   "published": "2026-10-10"
  },
  "/en/rags-trois-rivieres/": {
-  "hash": "40333b49eced53af0ea599813c4f36c0c6d90b1f",
-  "modified": "2026-12-08",
+  "hash": "3ccf1081ed4b2b922b59d8d31851e8a417255c95",
+  "modified": "2026-12-11",
   "published": "2026-10-10"
  },
  "/en/rags-vaudreuil-dorion/": {
-  "hash": "8a18f338e90e382e16b1a20d154532efc4ce373f",
-  "modified": "2026-12-08",
+  "hash": "b790d758b7610cc22f7c9194e9ef400887a460b8",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/en/rags-victoriaville/": {
-  "hash": "78213c61c94fb6161e7c86d58db63f3f4c90b1ab",
-  "modified": "2026-11-23",
+  "hash": "08d5f51e946c3df3a32d90f2cd338208ddb99b1e",
+  "modified": "2026-12-11",
   "published": "2026-11-06"
  },
  "/en/rags-vimont/": {
