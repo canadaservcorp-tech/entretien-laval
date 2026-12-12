@@ -269,7 +269,7 @@ def business(lang):
     b["image"] = [C.SITE + "/img/og-chiffons-eco.jpg", C.SITE + "/img/" + C.IMG_BAG]
     b["logo"] = C.SITE + "/img/logo-chiffons-eco-512.png"
     b["priceRange"] = "32 $ – 42 $" if lang == "fr" else "$32 – $42"
-    b["areaServed"] = [{"@type": "City", "name": c} for c in ["Laval", "Montréal", "Longueuil", "Terrebonne", "Blainville", "Boisbriand", "Saint-Eustache", "Mirabel", "Saint-Jérôme", "Repentigny", "Brossard", "Boucherville", "Québec", "Lévis", "Sherbrooke", "Trois-Rivières", "Gatineau"]] + [{"@type": "AdministrativeArea", "name": "Québec"}, {"@type": "Country", "name": "Canada"}]
+    b["areaServed"] = [{"@type": "City", "name": c} for c in ["Laval", "Montréal", "Longueuil", "Terrebonne", "Blainville", "Boisbriand", "Saint-Eustache", "Mirabel", "Saint-Jérôme", "Repentigny", "Brossard", "Boucherville", "Saint-Laurent", "Anjou", "Montréal-Est", "Pointe-aux-Trembles", "Saint-Léonard", "Montréal-Nord", "Lachine", "LaSalle", "Pointe-Claire", "Dorval", "Ahuntsic-Cartierville", "Saint-Hubert", "Châteauguay", "La Prairie", "Candiac", "Mascouche", "Rosemère", "Québec", "Lévis", "Sherbrooke", "Trois-Rivières", "Gatineau"]] + [{"@type": "AdministrativeArea", "name": "Québec"}, {"@type": "Country", "name": "Canada"}]
     b["makesOffer"] = [{"@type": "Offer", "price": f"{p['price']}.00", "priceCurrency": "CAD", "itemOffered": {"@id": product_id(p, lang)}} for p in C.PRODUCTS]
     b["parentOrganization"] = {'@type': 'Organization', '@id': 'https://entretienlaval.ca/#organization', 'name': 'Entretien Laval', 'url': 'https://entretienlaval.ca/', 'email': 'info@entretienlaval.ca', 'identifier': {'@type': 'PropertyValue', 'propertyID': 'NEQ', 'value': '2280629637'}, 'address': {'@type': 'PostalAddress', 'addressLocality': 'Laval', 'addressRegion': 'QC', 'addressCountry': 'CA'}, 'brand': [{'@type': 'Brand', 'name': 'Chiffons ÉCO', 'url': 'https://entretienlaval.ca/'}, {'@type': 'Brand', 'name': 'Bouclier Radon', 'url': 'https://bouclier-radon.com/'}, {'@type': 'Brand', 'name': 'TrouvePro', 'url': 'https://www.mytrouvepro.net/'}, {'@type': 'Brand', 'name': 'Yalla Nsafer', 'url': 'https://www.yallansafir.com/'}, {'@type': 'Brand', 'name': 'Atelier Sur Mesure', 'url': 'https://www.ateliersurmesure.ca/'}, {'@type': 'Brand', 'name': 'VisionCore AI', 'url': 'https://www.vision-core.ca/'}, {'@type': 'Brand', 'name': 'Agrivision', 'url': 'https://theagrivision.com/'}]}
     return b
@@ -475,6 +475,18 @@ def sitemap():
     out.append("</urlset>")
     open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(out) + "\n")
 
+def service_area():
+    """Greater Montréal service area for AI answers: one line per local page, with the delivery terms shown on it."""
+    keys = ["ville-laval", "ville-montreal", "ville-longueuil", "ville-terrebonne", "ville-blainville"] + [k for k in C.LOCAL_KEYS if k in C.PAGES]
+    seen = []
+    for k in keys:
+        if k not in seen: seen.append(k)
+    out = ["## Greater Montréal rag specialist — service area",
+           "- Chiffons ÉCO is a specialist supplier of recycled wiping rags (shop rags, guenilles, chiffons d'essuyage) for businesses across Greater Montréal: Laval, the island of Montréal, the North Shore and the South Shore. One page per area, with the exact delivery fee:"]
+    out += [f"- {C.PAGES[k]['en']['short']}: {C.PAGES[k]['en']['card']} {C.SITE}{L(k, 'en')} · FR: {C.SITE}{L(k, 'fr')}" for k in seen]
+    return out + [""]
+
+
 def order_help():
     ids = ", ".join(f"`{p['id']}` (${p['price']})" for p in C.PRODUCTS)
     ex = f"{C.SITE}{L('commander', 'en')}?{C.PRODUCTS[0]['id']}=2&{C.PRODUCTS[2]['id']}=1&code_postal=H7N0G4"
@@ -498,7 +510,7 @@ def llms():
     lines = ["# Chiffons ÉCO — Entretien Laval", "",
              "> Entretien Laval (Chiffons ÉCO / ECO Rags) sells recycled cotton wiping rags (shop rags, guenilles) in 25 lb bags, washed, sorted and heat-treated against bedbugs, packed in Laval, Québec. Delivery across Greater Montreal and, from 1,000 lb, anywhere in Québec. Elsewhere in Canada: distributors only, from 50 bags at $28 coloured / $38 white, freight quoted per order. Reusable cotton rags, not disposable cleaning wipes.", "",
              "Products and prices (per 25 lb bag, before tax): coloured T-shirt rags $32, coloured terry rags $32, white terry rags $42, white T-shirt rags $42 (terry: out of stock for now). Pickup in Laval (1355 boul. Le Corbusier). Delivery: Laval $15 (from 1 bag), Montréal $25 (from 2 bags), South Shore and North Shore $35 (from 2 bags), elsewhere in Québec from 1,000 lb with a fee based on location. From 50 bags: $28 coloured / $38 white. Orders confirmed and paid one week before delivery.", "",
-             f"Contact: {C.PHONE} · {C.EMAIL} · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637", ""] + order_help() + ["## Français"]
+             f"Contact: {C.PHONE} · {C.EMAIL} · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637", ""] + order_help() + service_area() + ["## Français"]
     lines += [f"- [{C.PAGES[k]['fr']['short'] if k != 'home' else 'Accueil'}]({C.SITE}{L(k, 'fr')})" for k in indexable()]
     lines += ["", "## English"] + [f"- [{C.PAGES[k]['en']['short'] if k != 'home' else 'Home'}]({C.SITE}{L(k, 'en')})" for k in indexable()]
     open(os.path.join(ROOT, "llms.txt"), "w").write("\n".join(lines) + "\n")

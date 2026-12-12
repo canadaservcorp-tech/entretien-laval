@@ -939,3 +939,36 @@ for _k, (_h, _keys) in _ADD3.items():
 for _l, _a, _b in (("fr", "18 secteurs", "20 secteurs"), ("en", "18 industries", "20 industries")):
     for _f in ("desc", "card"):
         PAGES["secteurs"][_l][_f] = PAGES["secteurs"][_l][_f].replace(_a, _b)
+
+# ---------------- Greater Montréal batch 3: Montréal boroughs + South Shore towns, "rag specialist" wording ----------------
+import content_local3 as LOC3
+_m = PAGES.pop("merci")
+PAGES.update(LOC3.pages(PAGES))
+PAGES["merci"] = _m
+LOCAL_KEYS = LOCAL_KEYS + LOC3.LOCAL3_KEYS
+for _k, _l, _f in [
+ ("ville-montreal", "fr", {"title": "Fournisseur de chiffons et guenilles à Montréal – livraison 25 $",
+   "desc": "Fournisseur spécialisé de chiffons d'essuyage recyclés pour les entreprises de Montréal : sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs partout sur l'île."}),
+ ("ville-montreal", "en", {"title": "Rag supplier in Montréal – shop rags, $25 delivery",
+   "desc": "Specialist supplier of recycled wiping rags for Montréal businesses: 25 lb bag from $32, $25 delivery from 2 bags anywhere on the island."}),
+]:
+    PAGES[_k][_l].update(_f)
+_ADD4 = {
+ "ville-montreal": ({"fr": "Arrondissements et secteurs de Montréal", "en": "Montréal boroughs and areas"}, LOC3.MTL_KEYS,
+                    {"fr": "Toute l'île de Montréal (codes postaux H, sauf H7) : livraison 25 $ par commande, dès 2 sacs.",
+                     "en": "The whole island of Montréal (H postal codes, except H7): $25 delivery per order, from 2 bags."}),
+ "ville-rive-sud": ({"fr": "Autres villes de la Rive-Sud", "en": "More South Shore towns"}, LOC3.SUD_KEYS, None),
+ "ville-longueuil": ({"fr": "Villes voisines", "en": "Nearby towns"}, ["ville-saint-hubert", "ville-boucherville"], None),
+ "ville-brossard": ({"fr": "Villes voisines", "en": "Nearby towns"}, ["ville-la-prairie-candiac", "ville-saint-hubert"], None),
+ "livraison": ({"fr": "Arrondissements de Montréal et Rive-Sud", "en": "Montréal boroughs and South Shore"}, LOC3.LOCAL3_KEYS,
+               {"fr": "Montréal 25 $ dès 2 sacs; Rive-Sud 35 $ dès 2 sacs.", "en": "Montréal $25 from 2 bags; South Shore $35 from 2 bags."}),
+ "industrie": ({"fr": "Zones industrielles du Grand Montréal", "en": "Greater Montréal industrial areas"},
+               ["ville-saint-laurent", "ville-anjou", "ville-montreal-est", "ville-ouest-ile", "ville-lachine", "ville-boucherville", "ville-la-prairie-candiac"], None),
+ "acheteurs": ({"fr": "Livraison dans les zones industrielles", "en": "Delivery to industrial areas"},
+               ["ville-saint-laurent", "ville-anjou", "ville-montreal-est", "ville-ouest-ile", "ville-boucherville"], None),
+ "entretien": ({"fr": "Compagnies de nettoyage au centre-ville", "en": "Downtown cleaning companies"}, ["ville-centre-ville"], None),
+ "imprimerie": ({"fr": "Imprimeries à Montréal", "en": "Print shops in Montréal"}, ["ville-ahuntsic", "ville-montreal"], None),
+}
+for _k, (_h, _keys, _p) in _ADD4.items():
+    for _l in ("fr", "en"):
+        PAGES[_k][_l]["body"] += f'\n<h2>{_h[_l]}</h2>\n' + (f"<p>{_p[_l]}</p>\n" if _p else "") + f"<p>{_links(_keys, _l)}</p>"

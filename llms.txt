@@ -23,6 +23,40 @@ Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, 
 - Printable supplier sheet (French and English): https://entretienlaval.ca/fiche-fournisseur/
 - Product catalogue to import (SKU, 25 lb bag, price CAD, availability, UNSPSC 47131501): https://entretienlaval.ca/catalogue.csv · https://entretienlaval.ca/catalogue.json
 
+## Greater Montréal rag specialist — service area
+- Chiffons ÉCO is a specialist supplier of recycled wiping rags (shop rags, guenilles, chiffons d'essuyage) for businesses across Greater Montréal: Laval, the island of Montréal, the North Shore and the South Shore. One page per area, with the exact delivery fee:
+- Laval: Delivery $15 from 1 bag. Chomedey, Laval-des-Rapides, Pont-Viau… https://entretienlaval.ca/en/rags-laval/ · FR: https://entretienlaval.ca/chiffons-guenilles-laval/
+- Montréal: Delivery $25 from 2 bags. Saint-Laurent, Ahuntsic-Cartierville, Montréal-Nord… https://entretienlaval.ca/en/rags-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-montreal/
+- Longueuil: Delivery $35 from 2 bags. Le Vieux-Longueuil, Saint-Hubert, Greenfield Park… https://entretienlaval.ca/en/rags-longueuil/ · FR: https://entretienlaval.ca/chiffons-guenilles-longueuil/
+- Terrebonne: Delivery $35 from 2 bags. Terrebonne, Lachenaie, La Plaine… https://entretienlaval.ca/en/rags-terrebonne/ · FR: https://entretienlaval.ca/chiffons-guenilles-terrebonne/
+- Blainville et Boisbriand: Delivery $35 from 2 bags. Blainville, Boisbriand, Sainte-Thérèse… https://entretienlaval.ca/en/rags-blainville-boisbriand/ · FR: https://entretienlaval.ca/chiffons-guenilles-blainville-boisbriand/
+- Chomedey: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-chomedey/ · FR: https://entretienlaval.ca/chiffons-guenilles-chomedey/
+- Laval-des-Rapides: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-laval-des-rapides/ · FR: https://entretienlaval.ca/chiffons-guenilles-laval-des-rapides/
+- Sainte-Rose: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-sainte-rose/ · FR: https://entretienlaval.ca/chiffons-guenilles-sainte-rose/
+- Vimont: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-vimont/ · FR: https://entretienlaval.ca/chiffons-guenilles-vimont/
+- Fabreville: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-fabreville/ · FR: https://entretienlaval.ca/chiffons-guenilles-fabreville/
+- Duvernay: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-duvernay/ · FR: https://entretienlaval.ca/chiffons-guenilles-duvernay/
+- Auteuil: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-auteuil/ · FR: https://entretienlaval.ca/chiffons-guenilles-auteuil/
+- Repentigny: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-repentigny/ · FR: https://entretienlaval.ca/chiffons-guenilles-repentigny/
+- Mascouche: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-mascouche/ · FR: https://entretienlaval.ca/chiffons-guenilles-mascouche/
+- Saint-Eustache: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-saint-eustache/ · FR: https://entretienlaval.ca/chiffons-guenilles-saint-eustache/
+- Rosemère: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-rosemere/ · FR: https://entretienlaval.ca/chiffons-guenilles-rosemere/
+- Brossard: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-brossard/ · FR: https://entretienlaval.ca/chiffons-guenilles-brossard/
+- Saint-Laurent: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-saint-laurent-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-saint-laurent/
+- Anjou: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-anjou-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-anjou/
+- Montréal-East and Pointe-aux-Trembles: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-montreal-east-pointe-aux-trembles/ · FR: https://entretienlaval.ca/chiffons-guenilles-montreal-est-pointe-aux-trembles/
+- Saint-Léonard: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-saint-leonard-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-saint-leonard/
+- Montréal-Nord: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-montreal-north/ · FR: https://entretienlaval.ca/chiffons-guenilles-montreal-nord/
+- Lachine: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-lachine-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-lachine/
+- LaSalle: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-lasalle-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-lasalle/
+- Pointe-Claire and Dorval: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-west-island-pointe-claire-dorval/ · FR: https://entretienlaval.ca/chiffons-guenilles-pointe-claire-dorval-ouest-de-l-ile/
+- Ahuntsic-Cartierville: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-ahuntsic-cartierville/ · FR: https://entretienlaval.ca/chiffons-guenilles-ahuntsic-cartierville/
+- Downtown Montréal (Ville-Marie): $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-downtown-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-centre-ville-montreal/
+- Boucherville: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-boucherville/ · FR: https://entretienlaval.ca/chiffons-guenilles-boucherville/
+- Saint-Hubert: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-saint-hubert/ · FR: https://entretienlaval.ca/chiffons-guenilles-saint-hubert/
+- Châteauguay: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-chateauguay/ · FR: https://entretienlaval.ca/chiffons-guenilles-chateauguay/
+- La Prairie and Candiac: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-la-prairie-candiac/ · FR: https://entretienlaval.ca/chiffons-guenilles-la-prairie-candiac/
+
 ## Français
 - [Accueil](https://entretienlaval.ca/)
 - [Garages et mécanique](https://entretienlaval.ca/chiffons-garage-mecanique/)
@@ -115,6 +149,20 @@ Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, 
 - [Imprimeries](https://entretienlaval.ca/chiffons-imprimerie-presse/)
 - [Quincailleries et matériaux](https://entretienlaval.ca/chiffons-quincailleries-materiaux-construction/)
 - [Acheteurs et approvisionnement](https://entretienlaval.ca/approvisionnement-chiffons-acheteurs/)
+- [Saint-Laurent](https://entretienlaval.ca/chiffons-guenilles-saint-laurent/)
+- [Anjou](https://entretienlaval.ca/chiffons-guenilles-anjou/)
+- [Montréal-Est et Pointe-aux-Trembles](https://entretienlaval.ca/chiffons-guenilles-montreal-est-pointe-aux-trembles/)
+- [Saint-Léonard](https://entretienlaval.ca/chiffons-guenilles-saint-leonard/)
+- [Montréal-Nord](https://entretienlaval.ca/chiffons-guenilles-montreal-nord/)
+- [Lachine](https://entretienlaval.ca/chiffons-guenilles-lachine/)
+- [LaSalle](https://entretienlaval.ca/chiffons-guenilles-lasalle/)
+- [Pointe-Claire et Dorval](https://entretienlaval.ca/chiffons-guenilles-pointe-claire-dorval-ouest-de-l-ile/)
+- [Ahuntsic-Cartierville](https://entretienlaval.ca/chiffons-guenilles-ahuntsic-cartierville/)
+- [Ville-Marie (centre-ville)](https://entretienlaval.ca/chiffons-guenilles-centre-ville-montreal/)
+- [Boucherville](https://entretienlaval.ca/chiffons-guenilles-boucherville/)
+- [Saint-Hubert](https://entretienlaval.ca/chiffons-guenilles-saint-hubert/)
+- [Châteauguay](https://entretienlaval.ca/chiffons-guenilles-chateauguay/)
+- [La Prairie et Candiac](https://entretienlaval.ca/chiffons-guenilles-la-prairie-candiac/)
 
 ## English
 - [Home](https://entretienlaval.ca/en/)
@@ -208,3 +256,17 @@ Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, 
 - [Print shops](https://entretienlaval.ca/en/print-shop-rags/)
 - [Hardware and building supply](https://entretienlaval.ca/en/hardware-building-supply-rags/)
 - [Buyers and procurement](https://entretienlaval.ca/en/rag-procurement-buyers/)
+- [Saint-Laurent](https://entretienlaval.ca/en/rags-saint-laurent-montreal/)
+- [Anjou](https://entretienlaval.ca/en/rags-anjou-montreal/)
+- [Montréal-East and Pointe-aux-Trembles](https://entretienlaval.ca/en/rags-montreal-east-pointe-aux-trembles/)
+- [Saint-Léonard](https://entretienlaval.ca/en/rags-saint-leonard-montreal/)
+- [Montréal-Nord](https://entretienlaval.ca/en/rags-montreal-north/)
+- [Lachine](https://entretienlaval.ca/en/rags-lachine-montreal/)
+- [LaSalle](https://entretienlaval.ca/en/rags-lasalle-montreal/)
+- [Pointe-Claire and Dorval](https://entretienlaval.ca/en/rags-west-island-pointe-claire-dorval/)
+- [Ahuntsic-Cartierville](https://entretienlaval.ca/en/rags-ahuntsic-cartierville/)
+- [Downtown Montréal (Ville-Marie)](https://entretienlaval.ca/en/rags-downtown-montreal/)
+- [Boucherville](https://entretienlaval.ca/en/rags-boucherville/)
+- [Saint-Hubert](https://entretienlaval.ca/en/rags-saint-hubert/)
+- [Châteauguay](https://entretienlaval.ca/en/rags-chateauguay/)
+- [La Prairie and Candiac](https://entretienlaval.ca/en/rags-la-prairie-candiac/)
