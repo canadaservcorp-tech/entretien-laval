@@ -23,6 +23,40 @@ Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, 
 - Printable supplier sheet (French and English): https://entretienlaval.ca/fiche-fournisseur/
 - Product catalogue to import (SKU, 25 lb bag, price CAD, availability, UNSPSC 47131501): https://entretienlaval.ca/catalogue.csv · https://entretienlaval.ca/catalogue.json
 
+## Greater Montréal rag specialist — service area
+- Chiffons ÉCO is a specialist supplier of recycled wiping rags (shop rags, guenilles, chiffons d'essuyage) for businesses across Greater Montréal: Laval, the island of Montréal, the North Shore and the South Shore. One page per area, with the exact delivery fee:
+- Laval: Delivery $15 from 1 bag. Chomedey, Laval-des-Rapides, Pont-Viau… https://entretienlaval.ca/en/rags-laval/ · FR: https://entretienlaval.ca/chiffons-guenilles-laval/
+- Montréal: Delivery $25 from 2 bags. Saint-Laurent, Ahuntsic-Cartierville, Montréal-Nord… https://entretienlaval.ca/en/rags-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-montreal/
+- Longueuil: Delivery $35 from 2 bags. Le Vieux-Longueuil, Saint-Hubert, Greenfield Park… https://entretienlaval.ca/en/rags-longueuil/ · FR: https://entretienlaval.ca/chiffons-guenilles-longueuil/
+- Terrebonne: Delivery $35 from 2 bags. Terrebonne, Lachenaie, La Plaine… https://entretienlaval.ca/en/rags-terrebonne/ · FR: https://entretienlaval.ca/chiffons-guenilles-terrebonne/
+- Blainville et Boisbriand: Delivery $35 from 2 bags. Blainville, Boisbriand, Sainte-Thérèse… https://entretienlaval.ca/en/rags-blainville-boisbriand/ · FR: https://entretienlaval.ca/chiffons-guenilles-blainville-boisbriand/
+- Chomedey: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-chomedey/ · FR: https://entretienlaval.ca/chiffons-guenilles-chomedey/
+- Laval-des-Rapides: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-laval-des-rapides/ · FR: https://entretienlaval.ca/chiffons-guenilles-laval-des-rapides/
+- Sainte-Rose: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-sainte-rose/ · FR: https://entretienlaval.ca/chiffons-guenilles-sainte-rose/
+- Vimont: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-vimont/ · FR: https://entretienlaval.ca/chiffons-guenilles-vimont/
+- Fabreville: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-fabreville/ · FR: https://entretienlaval.ca/chiffons-guenilles-fabreville/
+- Duvernay: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-duvernay/ · FR: https://entretienlaval.ca/chiffons-guenilles-duvernay/
+- Auteuil: $15 delivery, from 1 bag. https://entretienlaval.ca/en/rags-auteuil/ · FR: https://entretienlaval.ca/chiffons-guenilles-auteuil/
+- Repentigny: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-repentigny/ · FR: https://entretienlaval.ca/chiffons-guenilles-repentigny/
+- Mascouche: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-mascouche/ · FR: https://entretienlaval.ca/chiffons-guenilles-mascouche/
+- Saint-Eustache: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-saint-eustache/ · FR: https://entretienlaval.ca/chiffons-guenilles-saint-eustache/
+- Rosemère: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-rosemere/ · FR: https://entretienlaval.ca/chiffons-guenilles-rosemere/
+- Brossard: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-brossard/ · FR: https://entretienlaval.ca/chiffons-guenilles-brossard/
+- Saint-Laurent: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-saint-laurent-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-saint-laurent/
+- Anjou: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-anjou-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-anjou/
+- Montréal-East and Pointe-aux-Trembles: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-montreal-east-pointe-aux-trembles/ · FR: https://entretienlaval.ca/chiffons-guenilles-montreal-est-pointe-aux-trembles/
+- Saint-Léonard: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-saint-leonard-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-saint-leonard/
+- Montréal-Nord: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-montreal-north/ · FR: https://entretienlaval.ca/chiffons-guenilles-montreal-nord/
+- Lachine: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-lachine-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-lachine/
+- LaSalle: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-lasalle-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-lasalle/
+- Pointe-Claire and Dorval: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-west-island-pointe-claire-dorval/ · FR: https://entretienlaval.ca/chiffons-guenilles-pointe-claire-dorval-ouest-de-l-ile/
+- Ahuntsic-Cartierville: $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-ahuntsic-cartierville/ · FR: https://entretienlaval.ca/chiffons-guenilles-ahuntsic-cartierville/
+- Downtown Montréal (Ville-Marie): $25 delivery, from 2 bags. https://entretienlaval.ca/en/rags-downtown-montreal/ · FR: https://entretienlaval.ca/chiffons-guenilles-centre-ville-montreal/
+- Boucherville: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-boucherville/ · FR: https://entretienlaval.ca/chiffons-guenilles-boucherville/
+- Saint-Hubert: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-saint-hubert/ · FR: https://entretienlaval.ca/chiffons-guenilles-saint-hubert/
+- Châteauguay: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-chateauguay/ · FR: https://entretienlaval.ca/chiffons-guenilles-chateauguay/
+- La Prairie and Candiac: $35 delivery, from 2 bags. https://entretienlaval.ca/en/rags-la-prairie-candiac/ · FR: https://entretienlaval.ca/chiffons-guenilles-la-prairie-candiac/
+
 ## Français
 - [Accueil](https://entretienlaval.ca/)
 - [Garages et mécanique](https://entretienlaval.ca/chiffons-garage-mecanique/)
@@ -115,6 +149,20 @@ Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, 
 - [Imprimeries](https://entretienlaval.ca/chiffons-imprimerie-presse/)
 - [Quincailleries et matériaux](https://entretienlaval.ca/chiffons-quincailleries-materiaux-construction/)
 - [Acheteurs et approvisionnement](https://entretienlaval.ca/approvisionnement-chiffons-acheteurs/)
+- [Saint-Laurent](https://entretienlaval.ca/chiffons-guenilles-saint-laurent/)
+- [Anjou](https://entretienlaval.ca/chiffons-guenilles-anjou/)
+- [Montréal-Est et Pointe-aux-Trembles](https://entretienlaval.ca/chiffons-guenilles-montreal-est-pointe-aux-trembles/)
+- [Saint-Léonard](https://entretienlaval.ca/chiffons-guenilles-saint-leonard/)
+- [Montréal-Nord](https://entretienlaval.ca/chiffons-guenilles-montreal-nord/)
+- [Lachine](https://entretienlaval.ca/chiffons-guenilles-lachine/)
+- [LaSalle](https://entretienlaval.ca/chiffons-guenilles-lasalle/)
+- [Pointe-Claire et Dorval](https://entretienlaval.ca/chiffons-guenilles-pointe-claire-dorval-ouest-de-l-ile/)
+- [Ahuntsic-Cartierville](https://entretienlaval.ca/chiffons-guenilles-ahuntsic-cartierville/)
+- [Ville-Marie (centre-ville)](https://entretienlaval.ca/chiffons-guenilles-centre-ville-montreal/)
+- [Boucherville](https://entretienlaval.ca/chiffons-guenilles-boucherville/)
+- [Saint-Hubert](https://entretienlaval.ca/chiffons-guenilles-saint-hubert/)
+- [Châteauguay](https://entretienlaval.ca/chiffons-guenilles-chateauguay/)
+- [La Prairie et Candiac](https://entretienlaval.ca/chiffons-guenilles-la-prairie-candiac/)
 
 ## English
 - [Home](https://entretienlaval.ca/en/)
@@ -208,6 +256,20 @@ Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, 
 - [Print shops](https://entretienlaval.ca/en/print-shop-rags/)
 - [Hardware and building supply](https://entretienlaval.ca/en/hardware-building-supply-rags/)
 - [Buyers and procurement](https://entretienlaval.ca/en/rag-procurement-buyers/)
+- [Saint-Laurent](https://entretienlaval.ca/en/rags-saint-laurent-montreal/)
+- [Anjou](https://entretienlaval.ca/en/rags-anjou-montreal/)
+- [Montréal-East and Pointe-aux-Trembles](https://entretienlaval.ca/en/rags-montreal-east-pointe-aux-trembles/)
+- [Saint-Léonard](https://entretienlaval.ca/en/rags-saint-leonard-montreal/)
+- [Montréal-Nord](https://entretienlaval.ca/en/rags-montreal-north/)
+- [Lachine](https://entretienlaval.ca/en/rags-lachine-montreal/)
+- [LaSalle](https://entretienlaval.ca/en/rags-lasalle-montreal/)
+- [Pointe-Claire and Dorval](https://entretienlaval.ca/en/rags-west-island-pointe-claire-dorval/)
+- [Ahuntsic-Cartierville](https://entretienlaval.ca/en/rags-ahuntsic-cartierville/)
+- [Downtown Montréal (Ville-Marie)](https://entretienlaval.ca/en/rags-downtown-montreal/)
+- [Boucherville](https://entretienlaval.ca/en/rags-boucherville/)
+- [Saint-Hubert](https://entretienlaval.ca/en/rags-saint-hubert/)
+- [Châteauguay](https://entretienlaval.ca/en/rags-chateauguay/)
+- [La Prairie and Candiac](https://entretienlaval.ca/en/rags-la-prairie-candiac/)
 
 ## Pages (français)
 
@@ -475,7 +537,7 @@ Guenilles et chiffons d'essuyage recyclés livrés à Laval : t-shirt couleur ou
 
 ### Guenilles et chiffons à Montréal
 URL: https://entretienlaval.ca/chiffons-guenilles-montreal/
-Guenilles et chiffons d'essuyage recyclés livrés à Montréal : t-shirt couleur ou blanc, dès 32 $ le sac de 25 lb. Livraison 25 $ dès 2 sacs.
+Fournisseur spécialisé de chiffons d'essuyage recyclés pour les entreprises de Montréal : sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs partout sur l'île.
 - Q: Livrez-vous à Montréal? A: Oui. Nous livrons à Montréal, notamment à Saint-Laurent, Ahuntsic-Cartierville, Montréal-Nord, Rivière-des-Prairies–Pointe-aux-Trembles, Anjou et Saint-Léonard. Livraison à Montréal : 25 $ par commande, dès 2 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte, ou choisissez le ramassage gratuit à Laval. Zone Montréal : autres codes postaux en H.
 - Q: Combien coûte la livraison à Montréal? A: 25 $ par commande avant taxes, dès 2 sacs, pour une adresse de la zone Montréal (autres codes postaux en H). Le ramassage à Laval est gratuit.
 - Q: Quel chiffon choisir pour une entreprise à Montréal? A: Le t-shirt couleur (32 $ le sac de 25 lb) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (42 $) évite le transfert de couleur pour la peinture et la finition. Ratine : en rupture de stock pour le moment.
@@ -806,6 +868,104 @@ Acheteurs, usines, approvisionnement : prix publiés des chiffons d'essuyage (sa
 - Q: Pouvez-vous être inscrits comme fournisseur dans notre système? A: Oui. La fiche fournisseur donne le NEQ, les numéros de TPS et TVQ, l'adresse et les modes de paiement. Le catalogue CSV s'importe dans la plupart des systèmes d'achat.
 - Q: Un agent IA peut-il obtenir un prix sans nous appeler? A: Oui. Notre serveur MCP et notre API calculent le total exact avec livraison et taxes, et peuvent transmettre une demande de soumission.
 
+### Guenilles et chiffons d'essuyage à Saint-Laurent
+URL: https://entretienlaval.ca/chiffons-guenilles-saint-laurent/
+Fournisseur de chiffons d'essuyage pour les usines et ateliers de Saint-Laurent : sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs, sans quantité maximale.
+- Q: Combien coûte la livraison à Saint-Laurent? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Livrez-vous les parcs industriels de Saint-Laurent? A: Oui, partout à Saint-Laurent (codes postaux H4). Pour de gros volumes réguliers, demandez une soumission : il n'y a pas de quantité maximale.
+- Q: Pouvez-vous facturer l'entreprise? A: Oui. Chaque commande a une facture avec TPS et TVQ, payable par Interac ou virement bancaire.
+
+### Guenilles et chiffons d'essuyage à Anjou
+URL: https://entretienlaval.ca/chiffons-guenilles-anjou/
+Guenilles recyclées pour les garages, entrepôts et usines du parc industriel d'Anjou : sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs.
+- Q: Combien coûte la livraison à Anjou? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Quel chiffon pour une flotte de camions? A: Le t-shirt couleur à 32 $ le sac de 25 lb : il absorbe l'huile et la graisse courantes et coûte moins cher que le blanc.
+- Q: Livrez-vous chaque mois? A: Oui, au même prix : choisissez la quantité et le rythme, avec facture à chaque livraison.
+
+### Guenilles et chiffons d'essuyage à Montréal-Est et Pointe-aux-Trembles
+URL: https://entretienlaval.ca/chiffons-guenilles-montreal-est-pointe-aux-trembles/
+Chiffons d'essuyage pour l'industrie lourde de l'est de Montréal : raffinage, pétrochimie, métal. Sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs.
+- Q: Combien coûte la livraison à Montréal-Est et Pointe-aux-Trembles? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Pouvez-vous fournir un arrêt d'usine? A: Oui. En ligne jusqu'à 10 sacs; au-delà, demandez une soumission avec la date et la quantité.
+- Q: Les chiffons tiennent-ils aux solvants? A: Le coton recyclé convient à la plupart des solvants courants. Les chiffons imbibés doivent aller dans un contenant métallique fermé.
+
+### Guenilles et chiffons d'essuyage à Saint-Léonard
+URL: https://entretienlaval.ca/chiffons-guenilles-saint-leonard/
+Guenilles recyclées pour les carrosseries, entrepreneurs et restaurants de Saint-Léonard : sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs.
+- Q: Combien coûte la livraison à Saint-Léonard? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Quel chiffon pour préparer la peinture? A: Le t-shirt blanc : coton mince, sans transfert de couleur, peu de peluches. Utilisez un chiffon propre pour la dernière passe.
+- Q: Livrez-vous dès 2 sacs à Saint-Léonard? A: Oui : 25 $ par commande, dès 2 sacs, en 1 à 3 jours ouvrables après le paiement.
+
+### Guenilles et chiffons d'essuyage à Montréal-Nord
+URL: https://entretienlaval.ca/chiffons-guenilles-montreal-nord/
+Guenilles recyclées pour les garages, carrosseries et centres de pneus de Montréal-Nord : sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs.
+- Q: Combien coûte la livraison à Montréal-Nord? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Puis-je ramasser à Laval? A: Oui, gratuitement dès 1 sac au 1355 boul. Le Corbusier, à quelques minutes de Montréal-Nord par le pont Pie-IX.
+- Q: Combien de sacs pour un garage par mois? A: Souvent 2 à 4 sacs pour un petit garage. Notre guide donne une méthode simple pour l'estimer.
+
+### Guenilles et chiffons d'essuyage à Lachine
+URL: https://entretienlaval.ca/chiffons-guenilles-lachine/
+Chiffons d'essuyage pour les ateliers, usines et entrepôts du secteur industriel de Lachine : sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs.
+- Q: Combien coûte la livraison à Lachine? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Livrez-vous Lachine et Dorval? A: Oui, toute l'île de Montréal est dans la zone Montréal : 25 $ par commande, dès 2 sacs.
+- Q: Quel chiffon pour l'huile de coupe? A: Le t-shirt couleur pour l'essuyage courant; le blanc pour les pièces finies, sans transfert de couleur.
+
+### Guenilles et chiffons d'essuyage à LaSalle
+URL: https://entretienlaval.ca/chiffons-guenilles-lasalle/
+Guenilles recyclées pour les usines, entrepreneurs et équipes d'entretien de LaSalle : sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs.
+- Q: Combien coûte la livraison à LaSalle? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Livrez-vous aussi Verdun et le Sud-Ouest? A: Oui, toute l'île de Montréal (codes postaux H, sauf H7 qui est Laval) : 25 $ par commande, dès 2 sacs.
+- Q: Les chiffons sont-ils propres? A: Oui : lavés à l'eau chaude, triés, traités à la chaleur, sans boutons ni fermetures éclair.
+
+### Guenilles et chiffons d'essuyage à Pointe-Claire et Dorval
+URL: https://entretienlaval.ca/chiffons-guenilles-pointe-claire-dorval-ouest-de-l-ile/
+Chiffons recyclés pour les usines de l'Ouest-de-l'Île (Pointe-Claire, Dorval, Kirkland) : 32 $ le sac de 25 lb, livraison 25 $ dès 2 sacs.
+- Q: Combien coûte la livraison à Pointe-Claire et Dorval? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: L'Ouest-de-l'Île est-il dans la zone Montréal? A: Oui : Pointe-Claire, Dorval, Kirkland, Beaconsfield et les autres villes de l'île (codes postaux H9) sont livrées à 25 $ par commande, dès 2 sacs.
+- Q: Avez-vous une fiche fournisseur? A: Oui : NEQ, numéros de TPS et TVQ, coordonnées et conditions sont sur notre fiche fournisseur, prête pour l'ouverture de compte.
+
+### Guenilles et chiffons d'essuyage à Ahuntsic-Cartierville
+URL: https://entretienlaval.ca/chiffons-guenilles-ahuntsic-cartierville/
+Chiffons recyclés pour les ateliers du secteur Chabanel, les imprimeries, garages et restaurants d'Ahuntsic-Cartierville : dès 32 $ le sac de 25 lb.
+- Q: Combien coûte la livraison à Ahuntsic-Cartierville? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Quel chiffon pour une presse d'imprimerie? A: Le t-shirt blanc : il ne déteint pas et laisse peu de peluches sur les rouleaux et les plaques.
+- Q: Est-ce près de votre entrepôt? A: Oui, de l'autre côté de la rivière des Prairies. Le ramassage gratuit à Laval est une option dès 1 sac.
+
+### Guenilles et chiffons d'essuyage à Ville-Marie (centre-ville)
+URL: https://entretienlaval.ca/chiffons-guenilles-centre-ville-montreal/
+Chiffons de nettoyage en coton recyclé pour compagnies d'entretien, immeubles et restaurants du centre-ville de Montréal : dès 32 $ le sac de 25 lb.
+- Q: Combien coûte la livraison à Ville-Marie (centre-ville)? A: 25 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Pouvez-vous livrer une tour de bureaux? A: Oui, à l'adresse de réception de l'immeuble. Indiquez le quai ou les heures de livraison dans la commande.
+- Q: Chiffons ou papier pour le ménage? A: Les chiffons lavables remplacent une bonne partie du papier et coûtent moins cher à l'usage. Voir notre guide chiffons ou papier.
+
+### Guenilles et chiffons d'essuyage à Boucherville
+URL: https://entretienlaval.ca/chiffons-guenilles-boucherville/
+Chiffons d'essuyage pour le parc industriel de Boucherville : usines, transport, entrepôts. Sac de 25 lb dès 32 $, livraison 35 $ dès 2 sacs.
+- Q: Combien coûte la livraison à Boucherville? A: 35 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Boucherville est-elle dans la zone Rive-Sud? A: Oui (codes postaux J4B) : 35 $ par commande, dès 2 sacs, en 1 à 3 jours ouvrables après le paiement.
+- Q: Y a-t-il une quantité maximale? A: Non. En ligne jusqu'à 10 sacs par commande; au-delà, demandez une soumission.
+
+### Guenilles et chiffons d'essuyage à Saint-Hubert
+URL: https://entretienlaval.ca/chiffons-guenilles-saint-hubert/
+Guenilles recyclées pour les garages, carrosseries et entrepreneurs de Saint-Hubert : sac de 25 lb dès 32 $, livraison 35 $ dès 2 sacs.
+- Q: Combien coûte la livraison à Saint-Hubert? A: 35 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Saint-Hubert est-il livré? A: Oui, avec la zone Rive-Sud (codes postaux J3Y et J4T) : 35 $ par commande, dès 2 sacs.
+- Q: Puis-je commander un seul sac? A: Pour la livraison sur la Rive-Sud, c'est 2 sacs minimum. Un seul sac : ramassage gratuit à Laval.
+
+### Guenilles et chiffons d'essuyage à Châteauguay
+URL: https://entretienlaval.ca/chiffons-guenilles-chateauguay/
+Guenilles recyclées pour les entrepreneurs, plombiers et équipes d'entretien de Châteauguay : sac de 25 lb dès 32 $, livraison 35 $ dès 2 sacs.
+- Q: Combien coûte la livraison à Châteauguay? A: 35 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Châteauguay est-elle dans votre zone? A: Oui (codes postaux J6J et J6K) : 35 $ par commande, dès 2 sacs.
+- Q: Les chiffons ont-ils des boutons? A: Non : boutons, fermetures éclair et coutures épaisses sont retirés au tri.
+
+### Guenilles et chiffons d'essuyage à La Prairie et Candiac
+URL: https://entretienlaval.ca/chiffons-guenilles-la-prairie-candiac/
+Chiffons d'essuyage pour les parcs industriels de Candiac et La Prairie : usinage, fabrication, entrepôts. Dès 32 $ le sac de 25 lb, livraison 35 $ dès 2 sacs.
+- Q: Combien coûte la livraison à La Prairie et Candiac? A: 35 $ par commande, minimum 2 sacs, avant taxes. Livraison en 1 à 3 jours ouvrables après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: La Prairie et Candiac sont-elles livrées? A: Oui (codes postaux J5R) : zone Rive-Sud, 35 $ par commande, dès 2 sacs.
+- Q: Faites-vous des livraisons régulières? A: Oui : toutes les 2 semaines ou chaque mois, au même prix, avec facture.
+
 ## FAQ
 - Q: Où acheter des guenilles en gros à Laval? A: Chez Entretien Laval (Chiffons ÉCO) : guenilles et chiffons d'essuyage en coton recyclé, lavés et traités à la chaleur contre les punaises, en sacs de 25 lb. 32 $ couleur, 42 $ blanc, avant taxes. Livraison à Laval dès 1 sac (15 $), à Montréal dès 2 sacs (25 $), ramassage à Laval possible. Voir guenilles en gros.
 - Q: Combien coûte un sac de chiffons de 25 lb? A: 32 $ le sac de 25 lb pour le t-shirt couleur et 42 $ pour le t-shirt blanc, avant taxes (ratine : en rupture de stock pour le moment). La livraison est en sus et dépend de votre emplacement. Voir les produits.
@@ -1093,7 +1253,7 @@ Recycled wiping rags and shop rags delivered in Laval: coloured or white T-shirt
 
 ### Rags and shop rags in Montréal
 URL: https://entretienlaval.ca/en/rags-montreal/
-Recycled wiping rags and shop rags delivered in Montréal: coloured or white T-shirt rags, from $32 per 25 lb bag. Delivery $25 from 2 bags.
+Specialist supplier of recycled wiping rags for Montréal businesses: 25 lb bag from $32, $25 delivery from 2 bags anywhere on the island.
 - Q: Do you deliver in Montréal? A: Yes. We deliver in Montréal, including Saint-Laurent, Ahuntsic-Cartierville, Montréal-Nord, Rivière-des-Prairies–Pointe-aux-Trembles, Anjou and Saint-Léonard. Delivery in Montréal: $25 per order, from 2 bags, before tax. Order online and pay with PayPal or card, or choose free pickup in Laval. Montréal zone: other H postal codes.
 - Q: How much is delivery in Montréal? A: $25 per order before tax, from 2 bags, for an address in the Montréal zone (other H postal codes). Pickup in Laval is free.
 - Q: Which rag should a business in Montréal choose? A: Coloured T-shirt rags ($32 per 25 lb bag) suit most uses, oil and grease included. White T-shirt rags ($42) avoid colour transfer for painting and finishing. Terry: out of stock for now.
@@ -1423,6 +1583,104 @@ For buyers, factories and procurement teams: published prices for wiping rags in
 - Q: Where can I find wholesale wiping rag prices? A: Here: $32 coloured and $42 white per 25 lb bag, $28 and $38 from 50 bags with pickup in Laval, before tax.
 - Q: Can you be set up as a vendor in our system? A: Yes. The supplier sheet gives the NEQ business number, GST and QST numbers, address and payment methods. The CSV catalogue imports into most purchasing systems.
 - Q: Can an AI agent get a price without calling? A: Yes. Our MCP server and API compute the exact total with delivery and tax, and can pass on a quote request.
+
+### Rags and shop rags in Saint-Laurent
+URL: https://entretienlaval.ca/en/rags-saint-laurent-montreal/
+Wiping rag supplier for Saint-Laurent factories and shops: 25 lb bag from $32, $25 delivery from 2 bags, no maximum quantity.
+- Q: How much is delivery in Saint-Laurent? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Do you deliver to the Saint-Laurent industrial parks? A: Yes, anywhere in Saint-Laurent (H4 postal codes). For large regular volumes, ask for a quote: there is no maximum quantity.
+- Q: Can you invoice the company? A: Yes. Every order comes with an invoice showing GST and QST, payable by Interac or bank transfer.
+
+### Rags and shop rags in Anjou
+URL: https://entretienlaval.ca/en/rags-anjou-montreal/
+Recycled rags for garages, warehouses and plants in the Anjou industrial park: 25 lb bag from $32, $25 delivery from 2 bags.
+- Q: How much is delivery in Anjou? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Which rag for a truck fleet? A: Coloured T-shirt rags at $32 per 25 lb bag: they soak up everyday oil and grease and cost less than white.
+- Q: Do you deliver every month? A: Yes, at the same price: pick the quantity and schedule, with an invoice each delivery.
+
+### Rags and shop rags in Montréal-East and Pointe-aux-Trembles
+URL: https://entretienlaval.ca/en/rags-montreal-east-pointe-aux-trembles/
+Wiping rags for heavy industry in east Montréal: refining, petrochemicals, metal. 25 lb bag from $32, $25 delivery from 2 bags.
+- Q: How much is delivery in Montréal-East and Pointe-aux-Trembles? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Can you supply a plant shutdown? A: Yes. Online up to 10 bags; above that, ask for a quote with the date and quantity.
+- Q: Do the rags handle solvents? A: Recycled cotton suits most common solvents. Soaked rags must go in a closed metal container.
+
+### Rags and shop rags in Saint-Léonard
+URL: https://entretienlaval.ca/en/rags-saint-leonard-montreal/
+Recycled rags for body shops, contractors and restaurants in Saint-Léonard: 25 lb bag from $32, $25 delivery from 2 bags.
+- Q: How much is delivery in Saint-Léonard? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Which rag for paint prep? A: White T-shirt rags: thin cotton, no colour transfer, little lint. Use a clean rag for the final pass.
+- Q: Do you deliver from 2 bags in Saint-Léonard? A: Yes: $25 per order, from 2 bags, within 1 to 3 business days of payment.
+
+### Rags and shop rags in Montréal-Nord
+URL: https://entretienlaval.ca/en/rags-montreal-north/
+Recycled rags for garages, body shops and tire centres in Montréal-North: 25 lb bag from $32, $25 delivery from 2 bags.
+- Q: How much is delivery in Montréal-Nord? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Can I pick up in Laval? A: Yes, free from 1 bag at 1355 boul. Le Corbusier, a few minutes from Montréal-North over the Pie-IX bridge.
+- Q: How many bags does a garage need per month? A: Often 2 to 4 bags for a small garage. Our guide gives a simple way to estimate it.
+
+### Rags and shop rags in Lachine
+URL: https://entretienlaval.ca/en/rags-lachine-montreal/
+Wiping rags for workshops, plants and warehouses in the Lachine industrial area: 25 lb bag from $32, $25 delivery from 2 bags.
+- Q: How much is delivery in Lachine? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Do you deliver to Lachine and Dorval? A: Yes, the whole island of Montréal is in the Montréal zone: $25 per order, from 2 bags.
+- Q: Which rag for cutting oil? A: Coloured T-shirt rags for everyday wiping; white for finished parts, with no colour transfer.
+
+### Rags and shop rags in LaSalle
+URL: https://entretienlaval.ca/en/rags-lasalle-montreal/
+Recycled rags for plants, contractors and cleaning crews in LaSalle: 25 lb bag from $32, $25 delivery from 2 bags.
+- Q: How much is delivery in LaSalle? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Do you also deliver to Verdun and the South-West? A: Yes, the whole island of Montréal (H postal codes, except H7 which is Laval): $25 per order, from 2 bags.
+- Q: Are the rags clean? A: Yes: washed in hot water, sorted, heat-treated, with no buttons or zippers.
+
+### Rags and shop rags in Pointe-Claire and Dorval
+URL: https://entretienlaval.ca/en/rags-west-island-pointe-claire-dorval/
+Recycled rag supplier for West Island plants and businesses (Pointe-Claire, Dorval, Kirkland): $32 per 25 lb bag, $25 delivery from 2 bags.
+- Q: How much is delivery in Pointe-Claire and Dorval? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Is the West Island in the Montréal zone? A: Yes: Pointe-Claire, Dorval, Kirkland, Beaconsfield and the other island towns (H9 postal codes) get $25 delivery per order, from 2 bags.
+- Q: Do you have a supplier profile? A: Yes: NEQ, GST and QST numbers, contacts and terms are on our supplier profile, ready for vendor setup.
+
+### Rags and shop rags in Ahuntsic-Cartierville
+URL: https://entretienlaval.ca/en/rags-ahuntsic-cartierville/
+Recycled rags for Chabanel-area workshops, print shops, garages and restaurants in Ahuntsic-Cartierville: from $32 per 25 lb bag.
+- Q: How much is delivery in Ahuntsic-Cartierville? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Which rag for a printing press? A: White T-shirt rags: they don't bleed and leave little lint on rollers and plates.
+- Q: Is it close to your warehouse? A: Yes, just across the Rivière des Prairies. Free pickup in Laval is an option from 1 bag.
+
+### Rags and shop rags in downtown Montréal (Ville-Marie)
+URL: https://entretienlaval.ca/en/rags-downtown-montreal/
+Recycled cotton cleaning rags for cleaning companies, property managers and restaurants in downtown Montréal: from $32 per 25 lb bag.
+- Q: How much is delivery in downtown Montréal (Ville-Marie)? A: $25 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Can you deliver to an office tower? A: Yes, to the building's receiving address. Add the dock or delivery hours to the order.
+- Q: Rags or paper for cleaning? A: Washable rags replace much of the paper and cost less per use. See our rags vs paper guide.
+
+### Rags and shop rags in Boucherville
+URL: https://entretienlaval.ca/en/rags-boucherville/
+Wiping rags for the Boucherville industrial park: plants, trucking, warehouses. 25 lb bag from $32, $35 delivery from 2 bags.
+- Q: How much is delivery in Boucherville? A: $35 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Is Boucherville in the South Shore zone? A: Yes (J4B postal codes): $35 per order, from 2 bags, within 1 to 3 business days of payment.
+- Q: Is there a maximum quantity? A: No. Online up to 10 bags per order; above that, ask for a quote.
+
+### Rags and shop rags in Saint-Hubert
+URL: https://entretienlaval.ca/en/rags-saint-hubert/
+Recycled rags for garages, body shops and contractors in Saint-Hubert: 25 lb bag from $32, $35 delivery from 2 bags.
+- Q: How much is delivery in Saint-Hubert? A: $35 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Do you deliver to Saint-Hubert? A: Yes, with the South Shore zone (J3Y and J4T postal codes): $35 per order, from 2 bags.
+- Q: Can I order a single bag? A: South Shore delivery starts at 2 bags. For one bag: free pickup in Laval.
+
+### Rags and shop rags in Châteauguay
+URL: https://entretienlaval.ca/en/rags-chateauguay/
+Recycled rags for contractors, plumbers and cleaning crews in Châteauguay: 25 lb bag from $32, $35 delivery from 2 bags.
+- Q: How much is delivery in Châteauguay? A: $35 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Is Châteauguay in your zone? A: Yes (J6J and J6K postal codes): $35 per order, from 2 bags.
+- Q: Do the rags have buttons? A: No: buttons, zippers and thick seams are removed during sorting.
+
+### Rags and shop rags in La Prairie and Candiac
+URL: https://entretienlaval.ca/en/rags-la-prairie-candiac/
+Wiping rags for the Candiac and La Prairie industrial parks: machining, fabrication, warehouses. From $32 per 25 lb bag, $35 delivery from 2 bags.
+- Q: How much is delivery in La Prairie and Candiac? A: $35 per order, minimum 2 bags, before tax. Delivered within 1 to 3 business days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: Do you deliver to La Prairie and Candiac? A: Yes (J5R postal codes): South Shore zone, $35 per order, from 2 bags.
+- Q: Do you do regular deliveries? A: Yes: every 2 weeks or every month, at the same price, with an invoice.
 
 ## FAQ
 - Q: Where can I buy rags in bulk in Laval? A: From Entretien Laval (ECO Rags): recycled cotton wiping rags and shop rags, washed and heat-treated against bedbugs, in 25 lb bags. $32 coloured, $42 white, before tax. Delivery in Laval from 1 bag ($15), Montréal from 2 bags ($25), pickup in Laval available. See wholesale rags.
