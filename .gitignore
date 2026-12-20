@@ -1,1 +1,11 @@
 __pycache__/
+
+# Hygiene & secrets (GITHUB-RULES.md)
+.env
+.env.*
+!.env.example
+node_modules/
+*.pyc
+*.log
+.netlify/
+.DS_Store
