@@ -11,7 +11,6 @@
   "postal_code": "H7N 0G4",
   "country": "CA"
  },
- "phone": "438-831-3611",
  "email": "info@entretienlaval.ca",
  "website": "https://entretienlaval.ca/",
  "languages": [
@@ -71,7 +70,7 @@
   "what": "Chiffons d’essuyage recyclés en coton (guenilles), sacs de 25 lb (11,3 kg), lavés à l’eau chaude et traités à la chaleur, emballés à Laval.",
   "payment_methods": [
    "Commande en ligne : PayPal ou carte de crédit",
-   "Virement Interac au 438-831-3611",
+   "Virement Interac (écrivez à info@entretienlaval.ca)",
    "Virement bancaire (coordonnées sur la facture)"
   ],
   "payment_terms": "Commande en ligne : payée à la commande. Commande sur soumission : payée d'avance et livrée dans les 5 jours suivant le paiement.",
@@ -88,7 +87,7 @@
   "what": "Recycled cotton wiping rags (shop rags) in 25 lb (11.3 kg) bags, washed in hot water and heat-treated, packed in Laval, Québec.",
   "payment_methods": [
    "Online order: PayPal or credit card",
-   "Interac e-Transfer to 438-831-3611",
+   "Interac e-Transfer (write to info@entretienlaval.ca)",
    "Bank transfer (details on the invoice)"
   ],
   "payment_terms": "Online order: paid when ordering. Quoted order: paid upfront, delivered within 5 days of payment.",

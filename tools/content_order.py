@@ -138,6 +138,9 @@ PAGE = {"kind": "order", "img": None, "rel": ["couleur", "blancs", "gros"],
           ("Is there a fee for paying online?", "No. You pay the product price, delivery and taxes, the same as an order by quote."),
           ("Can I return my order?", "No, all sales are final. If you receive the wrong product or a damaged [pack], email info@entretienlaval.ca and we will replace it.")]}}
 
+ONLINE = {"fr": "Commandes en ligne seulement. Livraison 5 jours après le paiement.", "en": "Orders online only. Delivery 5 days after payment."}
+STEPS = {"fr": "Remplissez vos coordonnées (nom, courriel, téléphone, adresse de livraison), puis payez en ligne.",
+         "en": "Fill in your details (name, email, phone, delivery address), then pay online."}
 DAYS = {"fr": "5 jours", "en": "5 days"}
 
 def _delivery(lang):
@@ -180,14 +183,14 @@ UI = {
         "phone": "Téléphone", "address": "Adresse (numéro, rue, local)", "city": "Ville", "postal": "Code postal", "notes": "Instructions de livraison",
         "sum_h": "Votre commande", "goods": "Produits", "delivery": "Livraison", "fee_hint": "Entrez votre code postal", "free": "Gratuite", "gst": "TPS (5 %)", "qst": "TVQ (9,975 %)", "total": "Total",
         "e_bags": "Choisissez entre 1 et {max} sacs.", "e_fields": "Remplissez les champs obligatoires.", "e_min": "Minimum {min} sacs pour une livraison à {zone}.", "e_stock": "Ce produit est en rupture de stock pour le moment.", "e_postal": "La livraison en ligne est offerte à Laval, Montréal, sur la Rive-Sud et la Rive-Nord (voir les villes plus bas). Vérifiez le code postal, choisissez le ramassage gratuit à Laval ou demandez une soumission.",
-        "e_pay": "Le paiement n'a pas pu être complété. Aucun montant n'a été prélevé. Réessayez ou appelez le 438-831-3611.",
-        "e_after": "Paiement reçu, mais la confirmation n'a pas pu être envoyée. Notez ce numéro et appelez le 438-831-3611 : ",
+        "e_pay": "Le paiement n'a pas pu être complété. Aucun montant n'a été prélevé. Réessayez ou écrivez à info@entretienlaval.ca.",
+        "e_after": "Paiement reçu, mais la confirmation n'a pas pu être envoyée. Notez ce numéro et écrivez à info@entretienlaval.ca : ",
         "note": "Payez en ligne, recevez vos sacs en 5 jours. Prix avant taxes. TPS et TVQ ajoutées. Aucuns frais selon le mode de paiement.", "pay_h": "Paiement"},
  "en": {"qty": "Number of bags", "contact_h": "Your details and delivery address", "mail_note": "If your order is not completed, we may email you once to ask what went wrong.", "mode_h": "Delivery or pickup", "m_del": "Delivery to my address", "m_pick": "Free pickup in Laval", "pickup": "Pickup", "oos": "out of stock", "name": "Name", "company": "Company", "email": "Email",
         "phone": "Phone", "address": "Address (number, street, unit)", "city": "City", "postal": "Postal code", "notes": "Delivery instructions",
         "sum_h": "Your order", "goods": "Products", "delivery": "Delivery", "fee_hint": "Enter your postal code", "free": "Free", "gst": "GST (5%)", "qst": "QST (9.975%)", "total": "Total",
         "e_bags": "Choose between 1 and {max} bags.", "e_fields": "Please fill in the required fields.", "e_min": "Minimum {min} bags for delivery in {zone}.", "e_stock": "This product is out of stock for now.", "e_postal": "Online delivery is for Laval, Montréal, the South Shore and the North Shore (see the towns below). Check the postal code, choose free pickup in Laval or request a quote.",
-        "e_pay": "The payment could not be completed. Nothing was charged. Try again or call 438-831-3611.",
-        "e_after": "Payment received, but the confirmation could not be sent. Note this number and call 438-831-3611: ",
+        "e_pay": "The payment could not be completed. Nothing was charged. Try again or email info@entretienlaval.ca.",
+        "e_after": "Payment received, but the confirmation could not be sent. Note this number and email info@entretienlaval.ca: ",
         "note": "Pay online, get your bags within 5 days. Prices before tax. GST and QST added. No fee based on payment method.", "pay_h": "Payment"},
 }

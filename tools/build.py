@@ -114,7 +114,6 @@ def header(lang, key):
 <a class="brand" href="{L('home', lang)}"><svg aria-hidden="true"><use href="#mark"></use></svg><span>Chiffons ÉCO<small>ECO RAGS · ENTRETIEN LAVAL</small></span></a>
 <nav class="main" aria-label="{u['nav_label']}">{links}</nav>
 <div class="tools">
-<a class="tel" href="{C.TEL}" aria-label="{u['call']}">{ICON['phone'].replace('<svg', HID, 1)}<span>{C.PHONE}</span></a>
 <a class="langsw" href="{L(key, other)}" hreflang="{other}-CA" lang="{other}-CA" title="{u['lang_name']}">{other.upper()}</a>
 <a class="call" href="{L("commander" if "commander" in C.PAGES else "home#devis", lang)}">{ICON['arrow'].replace('<svg', HID, 1)}<span>{u["order"] if "commander" in C.PAGES else u["quote"]}</span></a>
 <details class="mnav"><summary aria-label="{u['menu']}"><span></span></summary><nav aria-label="{u['menu']}">{links}{order_btn(lang)}<a class="btn btn-ghost" href="{L('home#devis', lang)}">{u['quote']}</a></nav></details>
@@ -132,7 +131,7 @@ def footer(lang):
 <div class="fcols">
 <div><div class="fbrand"><svg aria-hidden="true"><use href="#mark"></use></svg> Chiffons ÉCO — Entretien Laval</div>
 <p class="legal" style="margin-top:14px">{u['foot_tag']}</p>
-<p class="legal" style="margin-top:10px"><a href="{C.TEL}">{C.PHONE}</a><br><a href="mailto:{C.EMAIL}">{C.EMAIL}</a><br><a href="https://www.instagram.com/entretienlaval/" rel="noopener">Instagram @entretienlaval</a></p></div>
+<p class="legal" style="margin-top:10px"><a href="mailto:{C.EMAIL}">{C.EMAIL}</a><br><a href="https://www.instagram.com/entretienlaval/" rel="noopener">Instagram @entretienlaval</a></p></div>
 {col(u['products'], (['commander'] if 'commander' in C.PAGES else []) + ['couleur', 'blancs', 'gros', 'livraison', 'apropos', 'clients'])}
 {col(u['sectors'], [k for k in C.SECTOR_KEYS if k != 'gros'] + ['secteurs'])}
 {col(u['guides'], ['guide-huileux', 'guide-papier', 'guide-ratine', 'guide-ranger', 'glossaire', 'calculateur', 'faq'])}
@@ -170,7 +169,7 @@ def price_line(lang):
     fee = O.fee("laval", lang); tw = PROD["tshirt-blanc"]["price"]
     if lang == "fr": t = f'Sac de 25 lb : <b>couleur {col} $</b> · <b>ratine blanche {wht} $</b> · <b>t-shirt blanc {tw} $</b>' + f' · livraison à Laval {fee}' + ' <small>(avant taxes)</small>'
     else: t = f'25 lb bag: <b>colour ${col}</b> · <b>white terry ${wht}</b> · <b>white T-shirt ${tw}</b>' + f' · Laval delivery {fee}' + ' <small>(before tax)</small>'
-    return f'<p class="hprice">{t}</p>'
+    return f'<p class="hprice online"><b>{O.ONLINE[lang]}</b></p><p class="hprice">{t}</p>'
 
 def buy_note(prose, lang):
     colour, white = (min(p["price"] for p in C.PRODUCTS if ("blanc" in p["id"]) == w) for w in (False, True))
@@ -208,7 +207,7 @@ def order_html(lang):
                + "".join(f'<input name="{n}">' for n in ["langue", "mode", "nom", "entreprise", "courriel", "telephone", "ville", "details", "montant"]) + "</form>")
     sdk = f'https://www.paypal.com/sdk/js?client-id={ck["paypal_client_id"]}&currency=CAD&intent=capture&components=buttons&enable-funding=card&locale={lang}_CA'
     return f"""<section class="section band" id="commande"><div class="wrap"><form class="qform oform" id="oform" novalidate>
-<h3>{C.PAGES["commander"][lang]["h1"]}</h3><p class="sub">{ou["note"]}</p>
+<h3>{C.PAGES["commander"][lang]["h1"]}</h3><p class="onlyonline"><b>{O.ONLINE[lang]}</b> {O.STEPS[lang]}</p><p class="sub">{ou["note"]}</p>
 <div class="fgrid">{qty}</div>
 <h3 style="margin-top:26px;font-size:20px">{ou["contact_h"]}</h3>
 <div class="fgrid">{fields}</div>
@@ -235,7 +234,7 @@ def checkout_catalog():
     if not O.ready():
         print("Online ordering OFF: set zones and paypal_client_id in tools/content_order.py")
     # pages the AI-agent tools (netlify/lib/agent.js) link to: sector pages, order page, quote form
-    site = {"site": C.SITE, "email": C.EMAIL, "phone": C.PHONE, "days": O.DAYS,
+    site = {"site": C.SITE, "email": C.EMAIL, "days": O.DAYS,
             "order": {l: C.SITE + L("commander", l) for l in LANGS},
             "quote": {"fr": C.SITE + "/#devis", "en": C.SITE + "/en/#devis"},
             "sectors": [{"key": k, "name_fr": C.PAGES[k]["fr"]["short"], "name_en": C.PAGES[k]["en"]["short"],
@@ -331,7 +330,7 @@ def subpage(key, lang):
     graph = [{"@type": "Article" if kind == "guide" else "WebPage", "@id": C.SITE + L(key, lang) + "#page", "url": C.SITE + L(key, lang),
               "name": t["title"], "headline": t["h1"], "description": t["desc"], "inLanguage": f"{lang}-CA",
               "isPartOf": {"@id": C.SITE + "/#website"}, "about": {"@id": BIZ_ID}, "publisher": {"@id": BIZ_ID}, "dateModified": D_MOD}, cj,
-             {"@type": "LocalBusiness", "@id": BIZ_ID, "name": "Entretien Laval — Chiffons ÉCO", "url": C.SITE + "/", "telephone": "+1-438-831-3611"}]
+             {"@type": "LocalBusiness", "@id": BIZ_ID, "name": "Entretien Laval — Chiffons ÉCO", "url": C.SITE + "/"}]
     if kind == "guide": graph[0].update({"author": {"@id": BIZ_ID}, "image": C.SITE + "/img/" + pg["img"], "datePublished": D_PUB})
     if faq and kind != "thanks": graph.append(faq_ld(faq, lang))
     for pid in pg.get("products", []): graph.append(product_ld(pid, lang))
@@ -383,8 +382,8 @@ def subpage(key, lang):
         body += f'<section class="section"><div class="wrap"><div class="sec-head"><h2>{u["related"]}</h2></div>{cards(pg["rel"], lang)}</div></section>'
     if not noindex: body += ctaband(lang)
     if kind == "thanks":
-        msg = {"fr": ("Merci! Votre paiement est reçu.", "Commande no {id}. Nous vous contactons rapidement pour fixer la date de livraison. Questions : 438-831-3611 ou info@entretienlaval.ca."),
-               "en": ("Thank you! Your payment was received.", "Order no. {id}. We'll contact you shortly to set the delivery date. Questions: 438-831-3611 or info@entretienlaval.ca.")}[lang]
+        msg = {"fr": ("Merci! Votre paiement est reçu.", "Commande no {id}. Nous vous contactons rapidement pour fixer la date de livraison. Questions : info@entretienlaval.ca."),
+               "en": ("Thank you! Your payment was received.", "Order no. {id}. We'll contact you shortly to set the delivery date. Questions: info@entretienlaval.ca.")}[lang]
         body += ("<script>(function(){var id=new URLSearchParams(location.search).get('commande');if(!id)return;"
                  f"document.querySelector('h1').textContent={json.dumps(msg[0], ensure_ascii=False)};"
                  f"var l=document.querySelector('.lede');if(l)l.textContent={json.dumps(msg[1], ensure_ascii=False)}.replace('{{id}}',id.slice(0,40));}})();</script>")
@@ -434,7 +433,7 @@ def homepage(lang):
 </form>"""
     lbl = h["lbl"]
     line = lambda ic, label, val: f'<div class="cline">{ICON[ic].replace("<svg", HID, 1)}<div><div class="lbl">{label}</div>{val}</div></div>'
-    info = (line("phone", lbl["phone"], f'<a class="val" href="{C.TEL}">{C.PHONE}</a>') + line("mail", lbl["mail"], f'<a class="val" href="mailto:{C.EMAIL}">{C.EMAIL}</a>')
+    info = (line("mail", lbl["mail"], f'<a class="val" href="mailto:{C.EMAIL}">{C.EMAIL}</a>')
             + line("ig", lbl["ig"], '<a class="val" href="https://www.instagram.com/entretienlaval/" rel="noopener" target="_blank">@entretienlaval</a>')
             + line("pin", lbl["pin"], '<span class="val">309-1355 Boul. Le Corbusier<br>Laval, QC H7N 0G4</span>')
             + line("biz", lbl["biz"], '<span class="val">Entretien Laval</span><div class="mono" style="font-size:12px;color:#5f5d53;margin-top:4px">NEQ 2280629637</div>'))
@@ -510,7 +509,7 @@ def llms():
     lines = ["# Chiffons ÉCO — Entretien Laval", "",
              "> Entretien Laval (Chiffons ÉCO / ECO Rags) sells recycled cotton wiping rags (shop rags, guenilles) in 25 lb bags, washed, sorted and heat-treated against bedbugs, packed in Laval, Québec. Delivery across Greater Montreal and, from 1,000 lb, anywhere in Québec. Elsewhere in Canada: distributors only, from 50 bags at $31 coloured / $54 white T-shirt, freight quoted per order. Reusable cotton rags, not disposable cleaning wipes.", "",
              "Products and prices (per 25 lb bag, before tax): coloured T-shirt rags $40, coloured terry rags $40, white terry rags $50, white T-shirt rags $64. Pickup in Laval (1355 boul. Le Corbusier). Delivery by distance ($10 + $1.50 per km): Laval from $15 (from 1 bag), Montréal from $18, North Shore from $32, South Shore from $46 (from 2 bags), elsewhere in Québec from 1,000 lb with a fee based on location. From 50 bags: $31 coloured / $54 white T-shirt. Orders paid upfront and delivered within 5 days of payment.", "",
-             f"Contact: {C.PHONE} · {C.EMAIL} · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637", ""] + order_help() + service_area() + ["## Français"]
+             f"Contact: {C.EMAIL} · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637", ""] + order_help() + service_area() + ["## Français"]
     lines += [f"- [{C.PAGES[k]['fr']['short'] if k != 'home' else 'Accueil'}]({C.SITE}{L(k, 'fr')})" for k in indexable()]
     lines += ["", "## English"] + [f"- [{C.PAGES[k]['en']['short'] if k != 'home' else 'Home'}]({C.SITE}{L(k, 'en')})" for k in indexable()]
     open(os.path.join(ROOT, "llms.txt"), "w").write("\n".join(lines) + "\n")
@@ -594,7 +593,7 @@ def supplier_files():
                     "image": (C.SITE + "/img/" + os.path.splitext(src)[0] + "-feed.jpg") if src else None,
                     "order_url": f"{C.SITE}{L('commander', 'fr')}?{p['id']}=1"})
     prof = {"legal_name": S["legal_name"], "brand": S["brand"], "neq": S["neq"], "gst_number": S["gst"], "qst_number": S["qst"],
-            "address": a, "phone": C.PHONE, "email": C.EMAIL, "website": C.SITE + "/", "languages": S["languages"], "currency": "CAD",
+            "address": a, "email": C.EMAIL, "website": C.SITE + "/", "languages": S["languages"], "currency": "CAD",
             "unspsc": S["unspsc"], "lead_time": O.DAYS, "service_area": {"fr": "Grand Montréal (livraison en ligne), tout le Québec dès 40 sacs, distributeurs au Canada", "en": "Greater Montréal (online delivery), all of Québec from 40 bags, distributors in Canada"},
             "delivery_fee_rule": O.RULE,
             "delivery": [{"zone": z["name"], "fee_from": z["fee_min"], "fee_to": z["fee_max"], "min_bags": z["min_bags"]} for z in O.CHECKOUT["zones"]] + [{"zone": O.CHECKOUT["pickup"]["name"], "fee_from": 0, "fee_to": 0, "min_bags": O.CHECKOUT["pickup"]["min_bags"]}],
@@ -611,11 +610,11 @@ def supplier_files():
     # printable bilingual supplier sheet (browser: Print > Save as PDF)
     def block(l):
         t = S[l]; fr = l == "fr"
-        lab = (("Fournisseur", "Marque", "NEQ", "No TPS", "No TVQ", "Adresse", "Téléphone", "Courriel", "Site web", "Code UNSPSC", "Produits", "Prix avant taxes, par sac", "Livraison", "Délai", "Commande minimum", "Paiement", "Modalités", "Facturation", "Autres documents", "Catalogue")
-               if fr else ("Supplier", "Brand", "Québec business number (NEQ)", "GST number", "QST number", "Address", "Phone", "Email", "Website", "UNSPSC code", "Products", "Prices before tax, per bag", "Delivery", "Lead time", "Minimum order", "Payment", "Terms", "Invoicing", "Other documents", "Catalogue"))
+        lab = (("Fournisseur", "Marque", "NEQ", "No TPS", "No TVQ", "Adresse", "Courriel", "Site web", "Code UNSPSC", "Produits", "Prix avant taxes, par sac", "Livraison", "Délai", "Commande minimum", "Paiement", "Modalités", "Facturation", "Autres documents", "Catalogue")
+               if fr else ("Supplier", "Brand", "Québec business number (NEQ)", "GST number", "QST number", "Address", "Email", "Website", "UNSPSC code", "Products", "Prices before tax, per bag", "Delivery", "Lead time", "Minimum order", "Payment", "Terms", "Invoicing", "Other documents", "Catalogue"))
         prices = "<br>".join(f"{esc(r['name_' + l])} : {price(r['price'], l)}" + ("" if r["available"] else (" (rupture de stock)" if fr else " (out of stock)")) for r in cat)
         dl = "<br>".join(f"{esc(d['zone'])} : {price(d['fee_from'], l)}{(' à ' if fr else ' to ') + price(d['fee_to'], l) if d['fee_to'] != d['fee_from'] else ''}, " + (f"dès {d['min_bags']} sac{'s' if d['min_bags'] > 1 else ''}" if fr else f"from {d['min_bags']} bag{'s' if d['min_bags'] > 1 else ''}") for d in prof["delivery"])
-        vals = [S["legal_name"], S["brand"], S["neq"], S["gst"], S["qst"], addr, C.PHONE, C.EMAIL, C.SITE, f"{S['unspsc']['code']} ({S['unspsc']['name']})",
+        vals = [S["legal_name"], S["brand"], S["neq"], S["gst"], S["qst"], addr, C.EMAIL, C.SITE, f"{S['unspsc']['code']} ({S['unspsc']['name']})",
                 t["what"], prices, dl, O.DAYS[l], "<br>".join(map(esc, t["minimums"])), "<br>".join(map(esc, t["payment_methods"])), t["payment_terms"], t["invoice"], t["not_published"],
                 f'{C.SITE}/catalogue.csv · {C.SITE}/catalogue.json · {C.SITE}/fournisseur.json']
         rows = "".join(f"<tr><th>{esc(k)}</th><td>{v if '<br>' in v else esc(v)}</td></tr>" for k, v in zip(lab, vals))
@@ -628,7 +627,7 @@ def supplier_files():
 <style>body{{font:14px/1.45 system-ui,sans-serif;color:#1d1d1b;max-width:820px;margin:24px auto;padding:0 16px}}h1{{font-size:22px;margin:0 0 4px}}h2{{font-size:17px;margin:22px 0 8px;border-bottom:2px solid #2f6b3a;padding-bottom:4px}}
 table{{border-collapse:collapse;width:100%}}th,td{{text-align:left;vertical-align:top;padding:5px 8px;border-bottom:1px solid #ddd}}th{{width:32%;color:#444;font-weight:600}}.bar{{margin:12px 0}}button{{font:inherit;padding:6px 14px;cursor:pointer}}
 @media print{{.bar{{display:none}}body{{margin:0}}section+section{{page-break-before:always}}}}</style></head>
-<body><h1>Entretien Laval — Chiffons ÉCO</h1><p>{esc(addr)} · {C.PHONE} · {C.EMAIL}</p>
+<body><h1>Entretien Laval — Chiffons ÉCO</h1><p>{esc(addr)} · {C.EMAIL}</p>
 <p class="bar"><button onclick="print()">Imprimer / PDF · Print / PDF</button> · <a href="/fournisseur.json">JSON</a> · <a href="/catalogue.csv">CSV</a> · <a href="/">entretienlaval.ca</a></p>
 {block("fr")}
 {block("en")}

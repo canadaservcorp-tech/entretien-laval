@@ -1,8 +1,6 @@
 # Site content. Placeholders: {{page-key}} or {{page-key#anchor}} -> URL in the page's language,
-# [pack] / [packs] -> packaging unit, [phone] -> phone number.
+# [pack] / [packs] -> packaging unit.
 SITE = "https://entretienlaval.ca"
-PHONE = "438-831-3611"
-TEL = "tel:+14388313611"
 EMAIL = "info@entretienlaval.ca"
 PACK = {"fr": ("sac de 25 lb", "sacs de 25 lb"), "en": ("25 lb bag", "25 lb bags")}
 GOOGLE_SITE_VERIFICATION = ""  # paste the token from Search Console > Settings > Ownership > HTML tag
@@ -21,7 +19,7 @@ SUPPLIER = {
     "languages": ["fr", "en"],
     "fr": {
         "what": "Chiffons d’essuyage recyclés en coton (guenilles), sacs de 25 lb (11,3 kg), lavés à l’eau chaude et traités à la chaleur, emballés à Laval.",
-        "payment_methods": ["Commande en ligne : PayPal ou carte de crédit", "Virement Interac au 438-831-3611", "Virement bancaire (coordonnées sur la facture)"],
+        "payment_methods": ["Commande en ligne : PayPal ou carte de crédit", "Virement Interac (écrivez à info@entretienlaval.ca)", "Virement bancaire (coordonnées sur la facture)"],
         "payment_terms": "Commande en ligne : payée à la commande. Commande sur soumission : payée d'avance et livrée dans les 5 jours suivant le paiement.",
         "invoice": "Facture d’entreprise enregistrée au Québec, avec TPS (5 %) et TVQ (9,975 %).",
         "minimums": ["En ligne : 1 à 10 sacs (Laval dès 1 sac ; Montréal, Rive-Sud et Rive-Nord dès 2 sacs ; ramassage à Laval dès 1 sac)",
@@ -31,7 +29,7 @@ SUPPLIER = {
     },
     "en": {
         "what": "Recycled cotton wiping rags (shop rags) in 25 lb (11.3 kg) bags, washed in hot water and heat-treated, packed in Laval, Québec.",
-        "payment_methods": ["Online order: PayPal or credit card", "Interac e-Transfer to 438-831-3611", "Bank transfer (details on the invoice)"],
+        "payment_methods": ["Online order: PayPal or credit card", "Interac e-Transfer (write to info@entretienlaval.ca)", "Bank transfer (details on the invoice)"],
         "payment_terms": "Online order: paid when ordering. Quoted order: paid upfront, delivered within 5 days of payment.",
         "invoice": "Invoice from a business registered in Québec, with GST (5 %) and QST (9.975 %).",
         "minimums": ["Online: 1 to 10 bags (Laval from 1 bag; Montréal, South Shore and North Shore from 2 bags; pickup in Laval from 1 bag)",
@@ -72,8 +70,8 @@ TERMS = {
 }
 
 UI = {
- "fr": {"home": "Accueil", "wa_fab": "Courriel", "skip": "Aller au contenu", "menu": "Menu", "call": "Appeler le 438-831-3611",
-        "quote": "Demander une soumission", "order": "Commander", "order_go": "Choisir mes sacs", "call_btn": "Appeler", "sectors": "Secteurs", "products": "Produits",
+ "fr": {"home": "Accueil", "wa_fab": "Courriel", "skip": "Aller au contenu", "menu": "Menu",
+        "quote": "Demander une soumission", "order": "Commander", "order_go": "Choisir mes sacs", "sectors": "Secteurs", "products": "Produits",
         "guides": "Guides", "info": "Infos", "more": "En savoir plus →", "read": "Lire le guide →",
         "faq_h": "Questions fréquentes", "related": "À voir aussi", "prices_h": "Prix par [pack]",
         "prices_note": "Prix avant taxes. Livraison selon l'emplacement.", "see_all_faq": "Toutes les questions →",
@@ -81,8 +79,8 @@ UI = {
         "foot_tag": "Chiffons d'essuyage en textiles recyclés, triés et conditionnés à Laval, Québec.",
         "nav_label": "Navigation principale", "lang_name": "English", "crumbs": "Fil d'Ariane",
         "updated": "Mis à jour", "unit": "/ [pack] (11,3 kg)", "delivery_to": "Livraison :"},
- "en": {"home": "Home", "wa_fab": "Email", "skip": "Skip to content", "menu": "Menu", "call": "Call 438-831-3611",
-        "quote": "Request a quote", "order": "Order", "order_go": "Choose my bags", "call_btn": "Call", "sectors": "Industries", "products": "Products",
+ "en": {"home": "Home", "wa_fab": "Email", "skip": "Skip to content", "menu": "Menu",
+        "quote": "Request a quote", "order": "Order", "order_go": "Choose my bags", "sectors": "Industries", "products": "Products",
         "guides": "Guides", "info": "Info", "more": "Learn more →", "read": "Read the guide →",
         "faq_h": "Frequently asked questions", "related": "See also", "prices_h": "Price per [pack]",
         "prices_note": "Prices before tax. Delivery depends on location.", "see_all_faq": "All questions →",
@@ -109,7 +107,7 @@ FAQ = {
   ("Blanc ou couleur?", "Le blanc ne transfère pas de couleur : pour la peinture, la finition, le vernis et les surfaces claires. La couleur coûte moins cher et convient à l'essuyage de tous les jours au garage, à l'atelier et sur les chantiers."),
   ("Livrez-vous? Où?", "Oui, à votre adresse : Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand et le reste du Grand Montréal. Ailleurs au Québec, nous livrons à partir de 1 000 lb par livraison. Les frais dépendent de l'emplacement. Voir <a href=\"{{livraison}}\">la livraison</a>."),
   ("Livrez-vous ailleurs au Canada?", "Oui, aux distributeurs seulement : minimum 50 sacs à 31 $ couleur et 54 $ t-shirt blanc, transport sur soumission. Voir <a href=\"{{canada}}\">fournisseur de chiffons au Canada</a>."),
-  ("Comment commander?", "Remplissez le <a href=\"{{home#devis}}\">formulaire de soumission</a>, appelez le 438-831-3611 ou écrivez à info@entretienlaval.ca. La commande est payée d'avance et livrée dans les 5 jours suivant le paiement."),
+  ("Comment commander?", "Remplissez le <a href=\"{{home#devis}}\">formulaire de soumission</a> ou écrivez à info@entretienlaval.ca. La commande est payée d'avance et livrée dans les 5 jours suivant le paiement."),
   ("Y a-t-il un minimum de commande?", "Oui : 1 sac pour une livraison à Laval (dès 15 $), 2 sacs pour Montréal (dès 18 $), 2 sacs pour la Rive-Sud et la Rive-Nord (dès 32 $). Hors Laval, Montréal, Rive-Sud et Rive-Nord, le minimum est de 1 000 lb (40 sacs) par livraison. Ramassage à Laval sans minimum."),
   ("Les chiffons sont-ils propres?", "Oui. Nous retirons le métal, les boutons et les fermetures éclair, puis chaque lot est lavé à l'eau chaude, traité à la chaleur contre les punaises de lit, coupé en morceaux prêts à utiliser et emballé à Laval. Ils sentent bon."),
   ("Offrez-vous des échantillons?", "Oui, sur demande, pour vérifier la qualité et le format avant une première commande."),
@@ -129,7 +127,7 @@ FAQ = {
   ("White or coloured?", "White doesn't transfer color: for painting, finishing, varnish and light surfaces. Coloured costs less and suits everyday wiping in garages, shops and job sites."),
   ("Do you deliver? Where?", "Yes, to your address: Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand and the rest of Greater Montreal. Elsewhere in Québec we deliver from 1,000 lb per delivery. The fee depends on the location. See <a href=\"{{livraison}}\">delivery</a>."),
   ("Do you ship elsewhere in Canada?", "Yes, to distributors only: 50-bag minimum at $31 coloured and $54 white T-shirt, freight quoted per order. See <a href=\"{{canada}}\">rag supplier in Canada</a>."),
-  ("How do I order?", "Fill in the <a href=\"{{home#devis}}\">quote form</a>, call 438-831-3611 or email info@entretienlaval.ca. Orders are paid upfront and delivered within 5 days of payment."),
+  ("How do I order?", "Fill in the <a href=\"{{home#devis}}\">quote form</a> or email info@entretienlaval.ca. Orders are paid upfront and delivered within 5 days of payment."),
   ("Is there a minimum order?", "Yes: 1 bag for delivery in Laval (from $15), 2 bags for Montréal (from $18), 2 bags for the South Shore and North Shore (from $32). Outside Laval, Montréal, the South Shore and the North Shore, the minimum is 1,000 lb (40 bags) per delivery. Pickup in Laval has no minimum."),
   ("Are the rags clean?", "Yes. We remove metal, buttons and zippers, then every lot is washed in hot water, heat-treated against bedbugs, cut into ready-to-use pieces and packed in Laval. They smell fresh."),
   ("Do you offer samples?", "Yes, on request, so you can check quality and size before a first order."),
@@ -162,7 +160,7 @@ HOME = {
         "f_send": "Envoyer la demande", "f_fine": "Vos coordonnées servent uniquement à répondre à votre demande.",
         "ready_h": "Vous préférez parler à quelqu'un?", "ready_p": "Écrivez-nous. Livraison à Laval, Montréal, Rive-Sud et Rive-Nord; ailleurs au Québec dès 1 000 lb.",
         "c_email_btn": "Écrire un courriel", "c_wa_btn": "Écrire sur WhatsApp", "c_call_btn": "Nous écrire",
-        "lbl": {"phone": "Téléphone", "mail": "Courriel", "wa": "WhatsApp", "ig": "Instagram", "pin": "Adresse", "biz": "Entreprise"},
+        "lbl": {"mail": "Courriel", "wa": "WhatsApp", "ig": "Instagram", "pin": "Adresse", "biz": "Entreprise"},
         "hero_cta1": "Commander en ligne", "hero_cta2": "Demander une soumission"},
  "en": {"path": "/en/", "title": "Shop rags for sale: 25 lb bags from $40, Laval | ECO Rags",
         "desc": "Recycled cotton shop rags, washed and heat-treated against bedbugs, from $40 per 25 lb bag. Sorted in Laval, delivered across Greater Montreal and Québec.",
@@ -182,7 +180,7 @@ HOME = {
         "f_send": "Send request", "f_fine": "Your details are only used to answer your request.",
         "ready_h": "Prefer to talk to someone?", "ready_p": "Email us. Delivery in Laval, Montreal, the South Shore and the North Shore; elsewhere in Québec from 1,000 lb.",
         "c_email_btn": "Send an email", "c_wa_btn": "Message on WhatsApp", "c_call_btn": "Email us",
-        "lbl": {"phone": "Phone", "mail": "Email", "wa": "WhatsApp", "ig": "Instagram", "pin": "Address", "biz": "Business"},
+        "lbl": {"mail": "Email", "wa": "WhatsApp", "ig": "Instagram", "pin": "Address", "biz": "Business"},
         "hero_cta1": "Order online", "hero_cta2": "Request a quote"},
 }
 
@@ -756,9 +754,9 @@ PAGES["guide-papier"] = {"kind": "guide", "img": IMG_SYM, "rel": ["entretien", "
 
 PAGES["merci"] = {"kind": "thanks", "img": None, "rel": [],
  "fr": {"path": "/merci/", "short": "Merci", "title": "Merci – demande reçue | Chiffons ÉCO", "desc": "Votre demande de soumission a bien été reçue.",
-  "eyebrow": "Demande reçue", "h1": "Merci! Votre demande est envoyée.", "lede": "Nous vous répondons rapidement par courriel ou par téléphone. Pour une urgence, appelez le 438-831-3611.", "card": "", "body": ""},
+  "eyebrow": "Demande reçue", "h1": "Merci! Votre demande est envoyée.", "lede": "Nous vous répondons rapidement par courriel ou par téléphone. Pour une urgence, écrivez à info@entretienlaval.ca.", "card": "", "body": ""},
  "en": {"path": "/en/thanks/", "short": "Thanks", "title": "Thank you – request received | ECO Rags", "desc": "Your quote request was received.",
-  "eyebrow": "Request received", "h1": "Thank you! Your request was sent.", "lede": "We'll get back to you quickly by email or phone. For anything urgent, call 438-831-3611.", "card": "", "body": ""},
+  "eyebrow": "Request received", "h1": "Thank you! Your request was sent.", "lede": "We'll get back to you quickly by email or phone. For anything urgent, email info@entretienlaval.ca.", "card": "", "body": ""},
 }
 
 # ---------------- expansion modules ----------------
@@ -787,13 +785,13 @@ PAGES["apropos"] = {"kind": "info", "img": IMG_BAGS, "rel": ["gros", "livraison"
 <li><b>Prix</b> : t-shirt couleur 40 $ le sac; t-shirt blanc 64 $ le sac (ratine : 40 $ en couleur, 50 $ en blanc). Avant taxes, aucune quantité maximale.</li>
 <li><b>Livraison</b> : Laval, Montréal et le Grand Montréal; partout au Québec à partir de 1 000 lb. Frais selon l'emplacement.</li>
 <li><b>Clients</b> : garages, ateliers, entreprises de ménage, chantiers, restaurants, industries, distributeurs.</li>
-<li><b>Contact</b> : 438-831-3611 (téléphone), info@entretienlaval.ca.</li></ul>
+<li><b>Contact</b> : info@entretienlaval.ca.</li></ul>
 <h2>Où acheter des guenilles en gros à Laval ou à Montréal?</h2>
 <p>Entretien Laval vend des <a href="{{gros}}">guenilles en gros</a> en sacs de 25 lb, livrées à <a href="{{ville-laval}}">Laval</a>, à <a href="{{ville-montreal}}">Montréal</a> et dans le Grand Montréal. Demandez une <a href="{{home#devis}}">soumission</a>.</p>
 <h2>Pourquoi des chiffons recyclés?</h2>
 <p>Ils absorbent mieux que le papier et réduisent les déchets : les textiles récupérés auraient sinon fini à l'enfouissement. Voir le guide <a href="{{guide-papier}}">chiffons recyclés ou papier</a>.</p>""",
   "faq": [("Où acheter des chiffons d'essuyage en gros au Québec?", "Chez Entretien Laval (Chiffons ÉCO), à Laval : sacs de 25 lb dès 40 $, livrés au Grand Montréal et partout au Québec à partir de 1 000 lb."),
-          ("Qui vend des guenilles de garage à Laval?", "Entretien Laval vend des guenilles de coton recyclé pour garages, en t-shirt couleur ou blanc (ratine : 40 $ en couleur, 50 $ en blanc), au 438-831-3611.")]},
+          ("Qui vend des guenilles de garage à Laval?", "Entretien Laval vend des guenilles de coton recyclé pour garages, en t-shirt couleur ou blanc (ratine : 40 $ en couleur, 50 $ en blanc), en ligne sur entretienlaval.ca.")]},
  "en": {"path": "/en/about/", "short": "About", "title": "About Entretien Laval – ECO Rags, wholesale wiping rags",
   "desc": "Entretien Laval (ECO Rags) sells recycled wiping rags in 25 lb bags from $40, delivered across Greater Montreal and anywhere in Québec.",
   "eyebrow": "About", "h1": "Entretien Laval – ECO Rags", "lede": "A Laval company that turns reclaimed textiles into wiping rags for Québec businesses.",
@@ -805,13 +803,13 @@ PAGES["apropos"] = {"kind": "info", "img": IMG_BAGS, "rel": ["gros", "livraison"
 <li><b>Prices</b>: coloured T-shirt $40 per bag; white T-shirt $64 per bag (terry: $40 coloured, $50 white). Before tax, no quantity limit.</li>
 <li><b>Delivery</b>: Laval, Montréal and Greater Montreal; anywhere in Québec from 1,000 lb. Fees depend on location.</li>
 <li><b>Customers</b>: garages, workshops, cleaning companies, job sites, restaurants, industry, distributors.</li>
-<li><b>Contact</b>: 438-831-3611 (phone), info@entretienlaval.ca.</li></ul>
+<li><b>Contact</b>: info@entretienlaval.ca.</li></ul>
 <h2>Where to buy rags in bulk in Laval or Montreal?</h2>
 <p>Entretien Laval sells <a href="{{gros}}">wholesale rags</a> in 25 lb bags, delivered in <a href="{{ville-laval}}">Laval</a>, <a href="{{ville-montreal}}">Montréal</a> and Greater Montreal. Request a <a href="{{home#devis}}">quote</a>.</p>
 <h2>Why recycled rags?</h2>
 <p>They absorb better than paper and cut waste: the reclaimed textiles would otherwise go to landfill. See the guide <a href="{{guide-papier}}">recycled rags vs paper</a>.</p>""",
   "faq": [("Where can I buy wiping rags in bulk in Québec?", "From Entretien Laval (ECO Rags) in Laval: 25 lb bags from $40, delivered across Greater Montreal and anywhere in Québec from 1,000 lb."),
-          ("Who sells shop rags in Laval?", "Entretien Laval sells recycled cotton shop rags for garages, coloured or white T-shirt (terry: $40 coloured, $50 white), at 438-831-3611.")]}}
+          ("Who sells shop rags in Laval?", "Entretien Laval sells recycled cotton shop rags for garages, coloured or white T-shirt (terry: $40 coloured, $50 white), online at entretienlaval.ca.")]}}
 PAGES["clients"] = {"kind": "info", "img": IMG_BAGS, "rel": ["industrie", "gros", "faq"],
  "fr": {"path": "/nos-clients/", "short": "Nos clients", "title": "Nos clients : Ajax CNC, MBL, Ricochet | Chiffons ÉCO",
   "desc": "Qui achète les chiffons recyclés d'Entretien Laval : Ajax CNC Precision (usinage, Montréal), La Maison Benoît Labre et Ricochet Hébergement.",

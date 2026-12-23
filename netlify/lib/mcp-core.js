@@ -110,7 +110,7 @@ async function handle(msg, ctx) {
       } catch (e) {
         if (e.status === 400) return ok(msg.id, { content: [{ type: 'text', text: e.message }], isError: true });
         console.error('mcp tool', tool.name, e.message);
-        return ok(msg.id, { content: [{ type: 'text', text: 'Internal error. Contact info@entretienlaval.ca or 438-831-3611.' }], isError: true });
+        return ok(msg.id, { content: [{ type: 'text', text: 'Internal error. Contact info@entretienlaval.ca.' }], isError: true });
       }
     }
     default:

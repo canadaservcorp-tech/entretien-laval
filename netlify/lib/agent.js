@@ -28,7 +28,7 @@ function about(lang) {
     for: lang === 'en'
       ? 'Garages, body shops, painters, cleaning companies, construction, restaurants, factories, print shops, distributors.'
       : 'Garages, carrosseries, peintres, entretien ménager, construction, restaurants, usines, imprimeries, distributeurs.',
-    contact: { email: SITE.email, phone: SITE.phone, address: '309-1355 boul. Le Corbusier, Laval QC H7N 0G4' },
+    contact: { email: SITE.email, address: '309-1355 boul. Le Corbusier, Laval QC H7N 0G4' },
     order_online: SITE.order[lang],
     quote_form: SITE.quote[lang],
     how_to_buy: lang === 'en'
@@ -190,8 +190,8 @@ async function requestQuote(input = {}, meta = {}, post = postForm) {
   return {
     success: true, received: true,
     next: lang === 'en'
-      ? `Entretien Laval will reply to ${email} with a quote. Questions: ${SITE.email} or ${SITE.phone}.`
-      : `Entretien Laval répondra à ${email} avec une soumission. Questions : ${SITE.email} ou ${SITE.phone}.`,
+      ? `Entretien Laval will reply to ${email} with a quote. Questions: ${SITE.email}.`
+      : `Entretien Laval répondra à ${email} avec une soumission. Questions : ${SITE.email}.`,
   };
 }
 

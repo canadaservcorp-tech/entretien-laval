@@ -352,3 +352,6 @@ footer{background:#0B2238}
 .tel{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap}.tel svg{width:18px;height:18px}
 @media(max-width:700px){.tel span{display:none}}
 .oos{display:inline-block;font-size:12px;font-weight:700;color:#9a3b1f;background:#fbe9e2;border-radius:6px;padding:2px 6px;vertical-align:middle}
+
+.hprice.online{font-size:20px;margin-bottom:6px}
+.onlyonline{border:2px solid currentColor;border-radius:10px;padding:12px 14px;margin:12px 0;font-size:17px}

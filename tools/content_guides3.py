@@ -295,7 +295,7 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <h2>6. Le prix de volume</h2>
 <p>Dès 50 sacs, le prix distributeur s'applique : 31 $ en couleur et 54 $ en t-shirt blanc le [pack], avant taxes, en <b>ramassage seulement</b> à Laval. Une palette compte 45 sacs. Si vous revendez les chiffons, voir <a href="{{guide-revendeur}}">démarrer une entreprise de revente</a>.</p>""",
   "faq": [("Quel est le prix des guenilles en gros pour une entreprise?", "40 $ le [pack] en t-shirt couleur et 64 $ en t-shirt blanc, avant taxes. Dès 50 sacs : 31 $ et 54 $, en ramassage seulement à Laval."),
-          ("Livrez-vous les entreprises hors du Grand Montréal?", "La livraison en ligne couvre Laval, Montréal, la Rive-Nord et la Rive-Sud. Ailleurs, contactez-nous au 438-831-3611 ou à info@entretienlaval.ca pour savoir ce qui est possible."),
+          ("Livrez-vous les entreprises hors du Grand Montréal?", "La livraison en ligne couvre Laval, Montréal, la Rive-Nord et la Rive-Sud. Ailleurs, contactez-nous à info@entretienlaval.ca pour savoir ce qui est possible."),
           ("Puis-je avoir un échantillon avant une grosse commande?", "Oui, sur demande, pour vérifier la qualité et la taille des morceaux.")]},
  "en": {"path": "/en/guides/buying-rags-in-bulk-for-business/", "short": "Buying rags in bulk for a business",
   "title": "Buying rags in bulk for your business: a guide",
@@ -327,7 +327,7 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <h2>6. The volume price</h2>
 <p>From 50 bags, the distributor price applies: $31 coloured and $54 white T-shirt per [pack], before tax, <b>pickup only</b> in Laval. A pallet holds 45 bags. If you resell the rags, see <a href="{{guide-revendeur}}">start a rag resale business</a>.</p>""",
   "faq": [("What do bulk rags cost for a business?", "$40 per [pack] for coloured T-shirt and $64 for white T-shirt, before tax. From 50 bags: $31 and $54, pickup only in Laval."),
-          ("Do you deliver to businesses outside Greater Montreal?", "Online delivery covers Laval, Montréal, the North Shore and the South Shore. Elsewhere, contact us at 438-831-3611 or info@entretienlaval.ca to find out what's possible."),
+          ("Do you deliver to businesses outside Greater Montreal?", "Online delivery covers Laval, Montréal, the North Shore and the South Shore. Elsewhere, contact us at info@entretienlaval.ca to find out what's possible."),
           ("Can I get a sample before a large order?", "Yes, on request, to check the quality and piece size.")]}}
 
 P["guide-deversement"] = {"kind": "guide", "img": BAGS, "rel": ["p-tshirt-couleur", "guide-souilles", "guide-huileux"],

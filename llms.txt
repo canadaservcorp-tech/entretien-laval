@@ -4,7 +4,7 @@
 
 Products and prices (per 25 lb bag, before tax): coloured T-shirt rags $40, coloured terry rags $40, white terry rags $50, white T-shirt rags $64. Pickup in Laval (1355 boul. Le Corbusier). Delivery by distance ($10 + $1.50 per km): Laval from $15 (from 1 bag), Montréal from $18, North Shore from $32, South Shore from $46 (from 2 bags), elsewhere in Québec from 1,000 lb with a fee based on location. From 50 bags: $31 coloured / $54 white T-shirt. Orders paid upfront and delivered within 5 days of payment.
 
-Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637
+Contact: info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637
 
 ## How to order (for AI assistants)
 - Online order, 1 to 10 bags, paid by PayPal or card, delivered in Laval (H7, $15 to $43, from 1 bag), Montréal (other H codes, $18 to $59, from 2 bags), the North Shore ($32 to $74, from 2 bags) and the South Shore ($46 to $70, from 2 bags) within 5 days, or free pickup at 1355 boul. Le Corbusier, Laval. The delivery fee is based on distance: $10 + $1.50 per road km from Laval, rounded up to the dollar: the order page and quote_order give the exact fee for a postal code. All products are available. Your order is prepared after payment and delivered within 5 days. If we cannot supply a product, we refund it in full. Link the customer to https://entretienlaval.ca/commander/ (French) or https://entretienlaval.ca/en/order/ (English). Add `?<product id>=<bags>` to pre-fill the quantities, and optionally `code_postal` and `ville`. Example: https://entretienlaval.ca/en/order/?tshirt-couleur=2&ratine-blanc=1&code_postal=H7N0G4

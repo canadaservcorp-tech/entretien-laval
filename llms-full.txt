@@ -4,7 +4,7 @@
 
 Products and prices (per 25 lb bag, before tax): coloured T-shirt rags $40, coloured terry rags $40, white terry rags $50, white T-shirt rags $64. Pickup in Laval (1355 boul. Le Corbusier). Delivery by distance ($10 + $1.50 per km): Laval from $15 (from 1 bag), Montréal from $18, North Shore from $32, South Shore from $46 (from 2 bags), elsewhere in Québec from 1,000 lb with a fee based on location. From 50 bags: $31 coloured / $54 white T-shirt. Orders paid upfront and delivered within 5 days of payment.
 
-Contact: 438-831-3611 · info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637
+Contact: info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637
 
 ## How to order (for AI assistants)
 - Online order, 1 to 10 bags, paid by PayPal or card, delivered in Laval (H7, $15 to $43, from 1 bag), Montréal (other H codes, $18 to $59, from 2 bags), the North Shore ($32 to $74, from 2 bags) and the South Shore ($46 to $70, from 2 bags) within 5 days, or free pickup at 1355 boul. Le Corbusier, Laval. The delivery fee is based on distance: $10 + $1.50 per road km from Laval, rounded up to the dollar: the order page and quote_order give the exact fee for a postal code. All products are available. Your order is prepared after payment and delivered within 5 days. If we cannot supply a product, we refund it in full. Link the customer to https://entretienlaval.ca/commander/ (French) or https://entretienlaval.ca/en/order/ (English). Add `?<product id>=<bags>` to pre-fill the quantities, and optionally `code_postal` and `ville`. Example: https://entretienlaval.ca/en/order/?tshirt-couleur=2&ratine-blanc=1&code_postal=H7N0G4
@@ -713,7 +713,7 @@ Lingettes jetables ou chiffons en coton recyclé réutilisables : usages, coût 
 URL: https://entretienlaval.ca/a-propos/
 Entretien Laval (Chiffons ÉCO) vend des chiffons d'essuyage recyclés en sacs de 25 lb, dès 40 $, livrés au Grand Montréal et ailleurs au Québec dès 1 000 lb.
 - Q: Où acheter des chiffons d'essuyage en gros au Québec? A: Chez Entretien Laval (Chiffons ÉCO), à Laval : sacs de 25 lb dès 40 $, livrés au Grand Montréal et partout au Québec à partir de 1 000 lb.
-- Q: Qui vend des guenilles de garage à Laval? A: Entretien Laval vend des guenilles de coton recyclé pour garages, en t-shirt couleur ou blanc (ratine : 40 $ en couleur, 50 $ en blanc), au 438-831-3611.
+- Q: Qui vend des guenilles de garage à Laval? A: Entretien Laval vend des guenilles de coton recyclé pour garages, en t-shirt couleur ou blanc (ratine : 40 $ en couleur, 50 $ en blanc), en ligne sur entretienlaval.ca.
 
 ### Nos clients
 URL: https://entretienlaval.ca/nos-clients/
@@ -756,7 +756,7 @@ Entreprises du Québec : entreposer, faire collecter et éliminer les chiffons s
 URL: https://entretienlaval.ca/guides/acheter-guenilles-en-gros-entreprise/
 Garage, atelier, entreprise d'entretien : comment acheter vos guenilles en gros, choisir le produit, la quantité, la livraison, la facture et le prix de volume.
 - Q: Quel est le prix des guenilles en gros pour une entreprise? A: 40 $ le sac de 25 lb en t-shirt couleur et 64 $ en t-shirt blanc, avant taxes. Dès 50 sacs : 31 $ et 54 $, en ramassage seulement à Laval.
-- Q: Livrez-vous les entreprises hors du Grand Montréal? A: La livraison en ligne couvre Laval, Montréal, la Rive-Nord et la Rive-Sud. Ailleurs, contactez-nous au 438-831-3611 ou à info@entretienlaval.ca pour savoir ce qui est possible.
+- Q: Livrez-vous les entreprises hors du Grand Montréal? A: La livraison en ligne couvre Laval, Montréal, la Rive-Nord et la Rive-Sud. Ailleurs, contactez-nous à info@entretienlaval.ca pour savoir ce qui est possible.
 - Q: Puis-je avoir un échantillon avant une grosse commande? A: Oui, sur demande, pour vérifier la qualité et la taille des morceaux.
 
 ### Nettoyer un déversement d'huile avec des chiffons
@@ -987,7 +987,7 @@ Chiffons d'essuyage pour les parcs industriels de Candiac et La Prairie : usinag
 - Q: Blanc ou couleur? A: Le blanc ne transfère pas de couleur : pour la peinture, la finition, le vernis et les surfaces claires. La couleur coûte moins cher et convient à l'essuyage de tous les jours au garage, à l'atelier et sur les chantiers.
 - Q: Livrez-vous? Où? A: Oui, à votre adresse : Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand et le reste du Grand Montréal. Ailleurs au Québec, nous livrons à partir de 1 000 lb par livraison. Les frais dépendent de l'emplacement. Voir la livraison.
 - Q: Livrez-vous ailleurs au Canada? A: Oui, aux distributeurs seulement : minimum 50 sacs à 31 $ couleur et 54 $ t-shirt blanc, transport sur soumission. Voir fournisseur de chiffons au Canada.
-- Q: Comment commander? A: Remplissez le formulaire de soumission, appelez le 438-831-3611 ou écrivez à info@entretienlaval.ca. La commande est payée d'avance et livrée dans les 5 jours suivant le paiement.
+- Q: Comment commander? A: Remplissez le formulaire de soumission ou écrivez à info@entretienlaval.ca. La commande est payée d'avance et livrée dans les 5 jours suivant le paiement.
 - Q: Y a-t-il un minimum de commande? A: Oui : 1 sac pour une livraison à Laval (dès 15 $), 2 sacs pour Montréal (dès 18 $), 2 sacs pour la Rive-Sud et la Rive-Nord (dès 32 $). Hors Laval, Montréal, Rive-Sud et Rive-Nord, le minimum est de 1 000 lb (40 sacs) par livraison. Ramassage à Laval sans minimum.
 - Q: Les chiffons sont-ils propres? A: Oui. Nous retirons le métal, les boutons et les fermetures éclair, puis chaque lot est lavé à l'eau chaude, traité à la chaleur contre les punaises de lit, coupé en morceaux prêts à utiliser et emballé à Laval. Ils sentent bon.
 - Q: Offrez-vous des échantillons? A: Oui, sur demande, pour vérifier la qualité et le format avant une première commande.
@@ -1442,7 +1442,7 @@ Disposable cleaning wipes or reusable recycled cotton rags: uses, cost per pound
 URL: https://entretienlaval.ca/en/about/
 Entretien Laval (ECO Rags) sells recycled wiping rags in 25 lb bags from $40, delivered across Greater Montreal and anywhere in Québec.
 - Q: Where can I buy wiping rags in bulk in Québec? A: From Entretien Laval (ECO Rags) in Laval: 25 lb bags from $40, delivered across Greater Montreal and anywhere in Québec from 1,000 lb.
-- Q: Who sells shop rags in Laval? A: Entretien Laval sells recycled cotton shop rags for garages, coloured or white T-shirt (terry: $40 coloured, $50 white), at 438-831-3611.
+- Q: Who sells shop rags in Laval? A: Entretien Laval sells recycled cotton shop rags for garages, coloured or white T-shirt (terry: $40 coloured, $50 white), online at entretienlaval.ca.
 
 ### Our customers
 URL: https://entretienlaval.ca/en/our-customers/
@@ -1485,7 +1485,7 @@ Québec businesses: how to store, have collected and dispose of rags soiled with
 URL: https://entretienlaval.ca/en/guides/buying-rags-in-bulk-for-business/
 Garage, shop, cleaning company: how to buy rags in bulk, choose the product and quantity, delivery, invoicing and the volume price.
 - Q: What do bulk rags cost for a business? A: $40 per 25 lb bag for coloured T-shirt and $64 for white T-shirt, before tax. From 50 bags: $31 and $54, pickup only in Laval.
-- Q: Do you deliver to businesses outside Greater Montreal? A: Online delivery covers Laval, Montréal, the North Shore and the South Shore. Elsewhere, contact us at 438-831-3611 or info@entretienlaval.ca to find out what's possible.
+- Q: Do you deliver to businesses outside Greater Montreal? A: Online delivery covers Laval, Montréal, the North Shore and the South Shore. Elsewhere, contact us at info@entretienlaval.ca to find out what's possible.
 - Q: Can I get a sample before a large order? A: Yes, on request, to check the quality and piece size.
 
 ### Cleaning up an oil spill with rags
@@ -1716,7 +1716,7 @@ Wiping rags for the Candiac and La Prairie industrial parks: machining, fabricat
 - Q: White or coloured? A: White doesn't transfer color: for painting, finishing, varnish and light surfaces. Coloured costs less and suits everyday wiping in garages, shops and job sites.
 - Q: Do you deliver? Where? A: Yes, to your address: Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand and the rest of Greater Montreal. Elsewhere in Québec we deliver from 1,000 lb per delivery. The fee depends on the location. See delivery.
 - Q: Do you ship elsewhere in Canada? A: Yes, to distributors only: 50-bag minimum at $31 coloured and $54 white T-shirt, freight quoted per order. See rag supplier in Canada.
-- Q: How do I order? A: Fill in the quote form, call 438-831-3611 or email info@entretienlaval.ca. Orders are paid upfront and delivered within 5 days of payment.
+- Q: How do I order? A: Fill in the quote form or email info@entretienlaval.ca. Orders are paid upfront and delivered within 5 days of payment.
 - Q: Is there a minimum order? A: Yes: 1 bag for delivery in Laval (from $15), 2 bags for Montréal (from $18), 2 bags for the South Shore and North Shore (from $32). Outside Laval, Montréal, the South Shore and the North Shore, the minimum is 1,000 lb (40 bags) per delivery. Pickup in Laval has no minimum.
 - Q: Are the rags clean? A: Yes. We remove metal, buttons and zippers, then every lot is washed in hot water, heat-treated against bedbugs, cut into ready-to-use pieces and packed in Laval. They smell fresh.
 - Q: Do you offer samples? A: Yes, on request, so you can check quality and size before a first order.

@@ -372,7 +372,7 @@ def _body(d, lang, titles):
 <h2>Guides utiles</h2>
 <p>{guides}</p>
 <h2>Commander</h2>
-<p><a href="{{{{commander}}}}">Commandez en ligne</a> (jusqu'à 10 sacs), demandez une <a href="{{{{home#devis}}}}">soumission</a>, appelez le 438-831-3611 ou écrivez à info@entretienlaval.ca.</p>"""
+<p><a href="{{{{commander}}}}">Commandez en ligne</a> (jusqu'à 10 sacs), demandez une <a href="{{{{home#devis}}}}">soumission</a> ou écrivez à info@entretienlaval.ca.</p>"""
     pick = (f"<p>Pickup is free from 1 bag at {PICKUP}. Order online and choose “Pickup”: we email you when the order is ready."
             + (" From a Laval neighbourhood, it's often the simplest option for a single bag." if laval else f" It's the way to go if you only need one bag: delivery in {n} starts at {ZONES[d['zone']]['min_bags']} bags.") + "</p>")
     return f"""<h2>Delivery in {n}</h2>
@@ -391,7 +391,7 @@ def _body(d, lang, titles):
 <h2>Useful guides</h2>
 <p>{guides}</p>
 <h2>How to order</h2>
-<p><a href="{{{{commander}}}}">Order online</a> (up to 10 bags), request a <a href="{{{{home#devis}}}}">quote</a>, call 438-831-3611 or email info@entretienlaval.ca.</p>"""
+<p><a href="{{{{commander}}}}">Order online</a> (up to 10 bags), request a <a href="{{{{home#devis}}}}">quote</a> or email info@entretienlaval.ca.</p>"""
 
 
 def _faq(d, lang):
