@@ -8,7 +8,7 @@ exports.handler = async (event) => {
   try { b = JSON.parse(event.body || '{}'); } catch { return json(400, { error: 'json' }); }
   const v = validate(b);
   if (v.error) return json(400, { error: v.error });
-  if (v.mode === 'delivery' && b.fee_shown !== undefined) {
+  if (b.fee_shown !== undefined) {
     // Same calculation as the page. The client never pays a delivery fee different from the one shown.
     const d = await deliveryFee(v.contact, v.zone);
     if (Number(b.fee_shown) !== d.fee) return json(409, { error: 'fee', ...d });

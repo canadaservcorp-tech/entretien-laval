@@ -1311,13 +1311,6 @@
   45.5561375
  ],
  "per_km": 1.5,
- "pickup": {
-  "address": "1355 boul. Le Corbusier, Laval",
-  "fee": 0,
-  "id": "pickup",
-  "min_bags": 1,
-  "name": "Ramassage à Laval"
- },
  "postal": "^[HJ]\\d[A-Z] ?\\d[A-Z]\\d$",
  "products": {
   "ratine-blanc": {

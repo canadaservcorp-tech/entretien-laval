@@ -283,7 +283,7 @@ S("soudure", SHOP, ["usinage", "blancs", "guide-metal"],
 <p>Nos chiffons sont sans boutons, fermetures éclair ni pièces de métal, pour ne pas rayer les pièces.</p>
 <h2>Sécurité près des étincelles</h2>
 <p>Gardez les chiffons, propres ou souillés, loin de la zone de soudure et de meulage. Les chiffons imbibés de solvant ou d'huile vont dans un contenant métallique fermé. Voir le guide <a href="{{guide-huileux}}">chiffons huileux et risque d'incendie</a>.</p>""",
-  "faq": [("Où acheter des chiffons pour un atelier de soudure à Laval ou Montréal?", "Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : [pack] de 25 lb à 40 $ en couleur ou 64 $ en t-shirt blanc, avant taxes. Ramassage à Laval, livraison à Laval (dès 15 $, dès 4 [packs]) et à Montréal (dès 18 $, dès 4 [packs])."),
+  "faq": [("Où acheter des chiffons pour un atelier de soudure à Laval ou Montréal?", "Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : [pack] de 25 lb à 40 $ en couleur ou 64 $ en t-shirt blanc, avant taxes. Livraison à Laval (dès 15 $, dès 4 [packs]) et à Montréal (dès 18 $, dès 4 [packs])."),
           ("Quel chiffon pour dégraisser l'acier avant la soudure?", "Le t-shirt blanc : mince, il laisse peu de peluches et ne transfère pas de teinture sur la pièce. Utilisez-le avec votre solvant habituel."),
           ("Avez-vous un prix pour les gros ateliers?", "Oui : 31 $ en couleur et 54 $ en t-shirt blanc à partir de 50 [packs], avant taxes. Voir <a href=\"{{gros}}\">guenilles en gros</a>.")]},
  {"path": "/en/welding-metal-fabrication-rags/", "short": "Welding and metal fabrication",
@@ -306,7 +306,7 @@ S("soudure", SHOP, ["usinage", "blancs", "guide-metal"],
 <p>Our rags have no buttons, zippers or metal parts, so they don't scratch parts.</p>
 <h2>Safety near sparks</h2>
 <p>Keep rags, clean or dirty, away from the welding and grinding area. Rags soaked with solvent or oil go in a closed metal container. See the guide <a href="{{guide-huileux}}">oily rags and fire risk</a>.</p>""",
-  "faq": [("Where can I buy rags for a welding shop in Laval or Montréal?", "From Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: 25 lb [pack] at $40 coloured or $64 white T-shirt, before tax. Pickup in Laval, delivery in Laval (from $15, from 4 [packs]) and Montréal (from $18, from 4 [packs])."),
+  "faq": [("Where can I buy rags for a welding shop in Laval or Montréal?", "From Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: 25 lb [pack] at $40 coloured or $64 white T-shirt, before tax. Delivery in Laval (from $15, from 4 [packs]) and Montréal (from $18, from 4 [packs])."),
           ("Which rag should I use to degrease steel before welding?", "White T-shirt: it's thin, leaves little lint and doesn't transfer dye to the part. Use it with your usual solvent."),
           ("Do you have pricing for large shops?", "Yes: $31 coloured and $54 white T-shirt from 50 [packs], before tax. See <a href=\"{{gros}}\">wholesale rags</a>.")]})
 
@@ -434,11 +434,11 @@ S("pieces-auto", BAGS, ["gros", "garage", "couleur"],
 <p>Les garages et les carrossiers qui viennent chercher leurs pièces utilisent aussi des chiffons tous les jours. Nos sacs de 25 lb scellés se placent au comptoir ou en entrepôt.</p>
 <h2>Prix distributeur</h2>
 <ul><li>Au détail : 40 $ couleur, 64 $ t-shirt blanc le [pack].</li>
-<li>Dès 50 [packs] : 31 $ couleur, 54 $ t-shirt blanc, ramassage à Laval.</li></ul>
+<li>Dès 50 [packs] : 31 $ couleur, 54 $ t-shirt blanc, livraison sur soumission.</li></ul>
 <p>Prix avant taxes. Voir les conditions des <a href="{{gros}}">commandes en gros</a>.</p>
 <h2>Pour votre propre atelier</h2>
 <p>Si votre magasin a un atelier ou un service de livraison de pièces, le <a href="{{couleur}}">chiffon couleur</a> sert aussi à l'interne.</p>""",
-  "faq": [("Offrez-vous un prix pour la revente?", "Oui : dès 50 sacs de 25 lb, 31 $ couleur et 54 $ t-shirt blanc, avec ramassage à Laval."),
+  "faq": [("Offrez-vous un prix pour la revente?", "Oui : dès 50 sacs de 25 lb, 31 $ couleur et 54 $ t-shirt blanc, livraison sur soumission."),
           ("Les sacs sont-ils prêts à vendre?", "Oui. Ce sont des sacs de 25 lb scellés, faciles à entreposer.")]},
  {"path": "/en/auto-parts-store-rags-resale/", "short": "Auto parts stores",
   "title": "Rags for resale at auto parts stores – 25 lb bags",
@@ -451,11 +451,11 @@ S("pieces-auto", BAGS, ["gros", "garage", "couleur"],
 <p>Garages and body shops that pick up parts also use rags every day. Our sealed 25 lb bags fit at the counter or in the warehouse.</p>
 <h2>Distributor price</h2>
 <ul><li>Retail: $40 coloured, $64 white T-shirt per [pack].</li>
-<li>From 50 [packs]: $31 coloured, $54 white T-shirt, pickup in Laval.</li></ul>
+<li>From 50 [packs]: $31 coloured, $54 white T-shirt, delivery by quote.</li></ul>
 <p>Prices before tax. See our <a href="{{gros}}">bulk order</a> terms.</p>
 <h2>For your own shop</h2>
 <p>If your store has a shop or a parts delivery service, <a href="{{couleur}}">coloured rags</a> work in-house too.</p>""",
-  "faq": [("Do you offer a resale price?", "Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt, with pickup in Laval."),
+  "faq": [("Do you offer a resale price?", "Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt, delivery by quote."),
           ("Are the bags ready to sell?", "Yes. They are sealed 25 lb bags, easy to store.")]})
 
 SECTOR2_PAGES = P

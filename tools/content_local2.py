@@ -13,7 +13,6 @@ PRICE = {"tshirt-couleur": 40, "tshirt-blanc": 64}
 NAME = {"fr": {"tshirt-couleur": "t-shirt couleur", "tshirt-blanc": "t-shirt blanc"},
         "en": {"tshirt-couleur": "coloured T-shirt", "tshirt-blanc": "white T-shirt"}}
 ZONES = {z["id"]: z for z in O.CHECKOUT["zones"]}
-PICKUP = O.CHECKOUT["pickup"]["address"]
 DAYS = O.DAYS
 ZONE_NAME = {"laval": ("Laval", "Laval"), "rive-nord": ("Rive-Nord", "North Shore"), "rive-sud": ("Rive-Sud", "South Shore")}
 
@@ -23,9 +22,9 @@ L = []  # one dict per page
 L.append(dict(key="ville-chomedey", name="Chomedey", zone="laval", img=BAG,
  fr="/chiffons-guenilles-chomedey/", en="/en/rags-chomedey/", rel=["carrosserie", "p-tshirt-couleur", "guide-garage-mois"],
  title_fr="Chiffons et guenilles à Chomedey (Laval) – livraison [fee]",
- desc_fr="Guenilles recyclées livrées à Chomedey : sac de 25 lb, t-shirt couleur 40 $ ou blanc 64 $, livraison [fee], dès 4 sacs ou ramassage gratuit à Laval.",
+ desc_fr="Guenilles recyclées livrées à Chomedey : sac de 25 lb, t-shirt couleur 40 $ ou blanc 64 $, livraison [fee], dès 4 sacs.",
  title_en="Shop rags in Chomedey, Laval – delivery [fee]",
- desc_en="Recycled cotton rags delivered in Chomedey: 25 lb bag, coloured T-shirt $40 or white $64, delivery [fee], from 4 bags, or free pickup in Laval.",
+ desc_en="Recycled cotton rags delivered in Chomedey: 25 lb bag, coloured T-shirt $40 or white $64, delivery [fee], from 4 bags.",
  intro_fr="Chomedey est l'un des grands quartiers de Laval. Le long de ses boulevards commerciaux, comme Curé-Labelle, Chomedey et Saint-Martin, on trouve beaucoup d'entreprises de l'automobile : garages, ateliers de mécanique, carrosseries et concessionnaires. Ce sont les entreprises qui passent le plus de chiffons, chaque jour.",
  intro_en="Chomedey is one of Laval's large districts. Along its commercial boulevards, such as Curé-Labelle, Chomedey and Saint-Martin, there are many automotive businesses: garages, repair shops, body shops and dealerships. They go through more rags than anyone, every day.",
  uses_h_fr="Pour les garages et ateliers de Chomedey", uses_h_en="For Chomedey garages and shops",
@@ -71,9 +70,9 @@ L.append(dict(key="ville-laval-des-rapides", name="Laval-des-Rapides", zone="lav
 L.append(dict(key="ville-sainte-rose", name="Sainte-Rose", zone="laval", img=WHITE,
  fr="/chiffons-guenilles-sainte-rose/", en="/en/rags-sainte-rose/", rel=["peinture", "ebenisterie", "p-tshirt-blanc"],
  title_fr="Chiffons blancs à Sainte-Rose, Laval : peinture et teinture",
- desc_fr="Chiffons de coton blanc pour peintres, ébénistes et rénovation à Sainte-Rose (Laval) : 64 $ le sac de 25 lb, livraison [fee], dès 4 sacs ou ramassage gratuit.",
+ desc_fr="Chiffons de coton blanc pour peintres, ébénistes et rénovation à Sainte-Rose (Laval) : 64 $ le sac de 25 lb, livraison [fee], dès 4 sacs.",
  title_en="White rags in Sainte-Rose, Laval: painting and staining",
- desc_en="White cotton rags for painters, woodworkers and renovators in Sainte-Rose, Laval: $64 per 25 lb bag, delivery [fee], from 4 bags, or free pickup.",
+ desc_en="White cotton rags for painters, woodworkers and renovators in Sainte-Rose, Laval: $64 per 25 lb bag, delivery [fee], from 4 bags.",
  intro_fr="Sainte-Rose, dans le nord de Laval au bord de la rivière des Mille Îles, est surtout résidentiel, avec le Vieux-Sainte-Rose et ses maisons anciennes. Les entreprises qui y travaillent sont souvent des peintres, des entrepreneurs en rénovation et des ébénistes : des métiers où le chiffon blanc compte.",
  intro_en="Sainte-Rose, in the north of Laval on the Rivière des Mille Îles, is mostly residential, with Vieux-Sainte-Rose and its older homes. The businesses working there are often painters, renovation contractors and woodworkers: trades where a white rag matters.",
  uses_h_fr="Pour la peinture, la teinture et la rénovation", uses_h_en="For painting, staining and renovation",
@@ -88,16 +87,16 @@ L.append(dict(key="ville-sainte-rose", name="Sainte-Rose", zone="laval", img=WHI
  ex_en="A Sainte-Rose painter taking 4 bags of white T-shirt rags for a staining job",
  guides=["guide-teinture", "guide-huileux", "guide-solvants"],
  faq_fr=[("Quel chiffon pour teindre une galerie ou des boiseries?", "Le t-shirt blanc : mince, peu pelucheux et sans transfert de couleur. Après usage, étendez les chiffons imbibés d'huile ou de teinture à plat dehors, ou gardez-les dans un contenant métallique fermé avec de l'eau."),
-         ("Puis-je ramasser un seul sac?", f"Oui, gratuitement, au {PICKUP}. Commandez en ligne en choisissant « Ramassage » : nous vous écrivons quand c'est prêt.")],
+         ("Puis-je ramasser un seul sac?", "Non, nous offrons seulement la livraison, avec un minimum de 4 sacs.")],
  faq_en=[("Which rag for staining a deck or wood trim?", "White T-shirt rags: thin, low-lint and no colour transfer. After use, lay oil- or stain-soaked rags flat outdoors, or keep them in a closed metal container with water."),
-         ("Can I pick up a single bag?", f"Yes, for free, at {PICKUP}. Order online and choose “Pickup”: we email you when it's ready.")]))
+         ("Can I pick up a single bag?", "No, we only offer delivery, with a 4-bag minimum.")]))
 
 L.append(dict(key="ville-vimont", name="Vimont", zone="laval", img=BALE,
  fr="/chiffons-guenilles-vimont/", en="/en/rags-vimont/", rel=["plomberie-cvac", "construction", "guide-souilles"],
  title_fr="Guenilles à Vimont (Laval) pour plombiers et entrepreneurs",
- desc_fr="Guenilles recyclées pour plombiers, électriciens, frigoristes et entrepreneurs à Vimont : sac de 25 lb à 40 $, livré pour [fee] dès 4 sacs, ou ramassage.",
+ desc_fr="Guenilles recyclées pour plombiers, électriciens, frigoristes et entrepreneurs à Vimont : sac de 25 lb à 40 $, livré pour [fee] dès 4 sacs.",
  title_en="Shop rags in Vimont, Laval for plumbers and contractors",
- desc_en="Recycled rags for plumbers, electricians, HVAC techs and contractors in Vimont, Laval: $40 per 25 lb bag, delivery [fee], from 4 bags, or free pickup.",
+ desc_en="Recycled rags for plumbers, electricians, HVAC techs and contractors in Vimont, Laval: $40 per 25 lb bag, delivery [fee], from 4 bags.",
  intro_fr="Vimont, au centre-nord de Laval, compte beaucoup d'entrepreneurs qui travaillent à partir de leur camion : plombiers, électriciens, frigoristes, techniciens en chauffage et en climatisation. Pour eux, le bon réflexe est d'avoir un sac de chiffons dans chaque véhicule.",
  intro_en="Vimont, in north-central Laval, is home to many contractors who work out of their trucks: plumbers, electricians, refrigeration and HVAC technicians. For them, the habit that pays off is keeping a bag of rags in every vehicle.",
  uses_h_fr="Pour les entrepreneurs et les camions de service", uses_h_en="For contractors and service trucks",
@@ -119,9 +118,9 @@ L.append(dict(key="ville-vimont", name="Vimont", zone="laval", img=BALE,
 L.append(dict(key="ville-fabreville", name="Fabreville", zone="laval", img=BALE,
  fr="/chiffons-guenilles-fabreville/", en="/en/rags-fabreville/", rel=["guide-deversement", "p-tshirt-couleur", "commander"],
  title_fr="Guenilles à Fabreville (Laval) : flottes, équipement, déneigement",
- desc_fr="Guenilles recyclées pour flottes de véhicules, déneigement et entretien d'équipement à Fabreville : 40 $ le sac de 25 lb, livraison [fee] ou ramassage gratuit.",
+ desc_fr="Guenilles recyclées pour flottes de véhicules, déneigement et entretien d'équipement à Fabreville : 40 $ le sac de 25 lb, livraison [fee], minimum 4 sacs.",
  title_en="Shop rags in Fabreville, Laval: fleets, equipment, snow removal",
- desc_en="Recycled rags for vehicle fleets, snow removal and equipment maintenance in Fabreville, Laval: $40 per 25 lb bag, delivery [fee] or free pickup.",
+ desc_en="Recycled rags for vehicle fleets, snow removal and equipment maintenance in Fabreville, Laval: $40 per 25 lb bag, delivery [fee], 4-bag minimum.",
  intro_fr="Fabreville, dans l'ouest de Laval, accueille des entreprises qui entretiennent elles-mêmes leur équipement : transporteurs, entrepreneurs en déneigement et en aménagement paysager, propriétaires de petites flottes. Avant chaque saison, on vérifie les moteurs, l'hydraulique et les graisseurs : beaucoup d'essuyage.",
  intro_en="Fabreville, in western Laval, has businesses that maintain their own equipment: carriers, snow removal and landscaping contractors, small fleet owners. Before each season, engines, hydraulics and grease fittings get checked: lots of wiping.",
  uses_h_fr="Pour l'entretien des véhicules et de l'équipement", uses_h_en="For vehicle and equipment maintenance",
@@ -136,9 +135,9 @@ L.append(dict(key="ville-fabreville", name="Fabreville", zone="laval", img=BALE,
  ex_en="A Fabreville snow removal contractor taking 6 bags of coloured T-shirt rags before the season",
  guides=["guide-deversement", "guide-entreprise", "guide-souilles"],
  faq_fr=[("Puis-je commander plus de 10 sacs?", "En ligne, une commande compte jusqu'à 10 sacs. Au-delà, demandez une soumission ou écrivez à info@entretienlaval.ca."),
-         ("Y a-t-il un prix de volume?", "Oui, le prix distributeur dès 50 sacs : 31 $ couleur et 54 $ t-shirt blanc le [pack], avant taxes, en ramassage seulement à Laval.")],
+         ("Y a-t-il un prix de volume?", "Oui, le prix distributeur dès 50 sacs : 31 $ couleur et 54 $ t-shirt blanc le [pack], avant taxes, livraison sur soumission.")],
  faq_en=[("Can I order more than 10 bags?", "Online, an order holds up to 10 bags. Beyond that, request a quote or email info@entretienlaval.ca."),
-         ("Is there a volume price?", "Yes, the distributor price from 50 bags: $31 coloured and $54 white T-shirt per [pack], before tax, pickup only in Laval.")]))
+         ("Is there a volume price?", "Yes, the distributor price from 50 bags: $31 coloured and $54 white T-shirt per [pack], before tax, delivery by quote.")]))
 
 L.append(dict(key="ville-duvernay", name="Duvernay", zone="laval", img=BAGS,
  fr="/chiffons-guenilles-duvernay/", en="/en/rags-duvernay/", rel=["municipal", "entretien", "guide-papier"],
@@ -192,9 +191,9 @@ L.append(dict(key="ville-auteuil", name="Auteuil", zone="laval", img=WHITE,
 L.append(dict(key="ville-repentigny", name="Repentigny", zone="rive-nord", img=BAG,
  fr="/chiffons-guenilles-repentigny/", en="/en/rags-repentigny/", rel=["marine", "p-tshirt-couleur", "commander"],
  title_fr="Chiffons et guenilles à Repentigny – livraison [fee]",
- desc_fr="Guenilles recyclées livrées à Repentigny et Le Gardeur : sac de 25 lb, t-shirt couleur 40 $ ou blanc 64 $, livraison [fee], dès 4 sacs ou ramassage à Laval.",
+ desc_fr="Guenilles recyclées livrées à Repentigny et Le Gardeur : sac de 25 lb, t-shirt couleur 40 $ ou blanc 64 $, livraison [fee], dès 4 sacs.",
  title_en="Shop rags in Repentigny – delivery [fee]",
- desc_en="Recycled rags delivered in Repentigny and Le Gardeur: 25 lb bag, coloured T-shirt $40 or white $64, delivery [fee], from 4 bags, or pickup in Laval.",
+ desc_en="Recycled rags delivered in Repentigny and Le Gardeur: 25 lb bag, coloured T-shirt $40 or white $64, delivery [fee], from 4 bags.",
  intro_fr="Repentigny, avec son secteur Le Gardeur, est à l'est de Laval, là où la rivière L'Assomption rejoint le fleuve Saint-Laurent. Garages, concessionnaires, entrepreneurs et marinas du bord de l'eau y utilisent des chiffons pour l'huile, la graisse et l'entretien.",
  intro_en="Repentigny, including its Le Gardeur sector, lies east of Laval where the L'Assomption River meets the St. Lawrence. Garages, dealerships, contractors and waterfront marinas there use rags for oil, grease and upkeep.",
  uses_h_fr="Pour les entreprises de Repentigny", uses_h_en="For Repentigny businesses",
@@ -209,16 +208,16 @@ L.append(dict(key="ville-repentigny", name="Repentigny", zone="rive-nord", img=B
  ex_en="A Repentigny garage ordering the 4-bag minimum of coloured T-shirt rags",
  guides=["guide-garage-mois", "guide-deversement", "guide-prix"],
  faq_fr=[("Le secteur Le Gardeur est-il livré?", "Oui, Le Gardeur fait partie de Repentigny et de notre zone Rive-Nord, aux mêmes conditions."),
-         ("Je n'ai besoin que d'un sac, comment faire?", f"La livraison sur la Rive-Nord commence à 4 sacs. Pour 1 à 3 sacs, le ramassage est gratuit au {PICKUP}.")],
+         ("Je n'ai besoin que d'un sac, comment faire?", "Le minimum est de 4 sacs par livraison. Vous pouvez mélanger les produits, ou commander avec un atelier voisin.")],
  faq_en=[("Do you deliver to the Le Gardeur sector?", "Yes, Le Gardeur is part of Repentigny and of our North Shore zone, on the same terms."),
-         ("I only need one bag, what can I do?", f"North Shore delivery starts at 4 bags. For 1 to 3 bags, pickup is free at {PICKUP}.")]))
+         ("I only need one bag, what can I do?", "The minimum is 4 bags per delivery. You can mix products, or order together with a shop next door.")]))
 
 L.append(dict(key="ville-mascouche", name="Mascouche", zone="rive-nord", img=BALE,
  fr="/chiffons-guenilles-mascouche/", en="/en/rags-mascouche/", rel=["construction", "agriculture", "commander"],
  title_fr="Guenilles pour chantiers à Mascouche – livraison [fee]",
- desc_fr="Guenilles recyclées pour chantiers, transport et fermes à Mascouche : sac de 25 lb à 40 $, livraison [fee], dès 4 sacs ou ramassage gratuit à Laval.",
+ desc_fr="Guenilles recyclées pour chantiers, transport et fermes à Mascouche : sac de 25 lb à 40 $, livraison [fee], dès 4 sacs.",
  title_en="Shop rags for Mascouche job sites – delivery [fee]",
- desc_en="Recycled rags for job sites, excavation, trucking and farms in Mascouche: $40 per 25 lb bag, delivery [fee], from 4 bags, or free pickup in Laval.",
+ desc_en="Recycled rags for job sites, excavation, trucking and farms in Mascouche: $40 per 25 lb bag, delivery [fee], from 4 bags.",
  intro_fr="Mascouche, voisine de Terrebonne au nord-est de Laval, mêle quartiers en développement et terres agricoles. Entrepreneurs en construction et en excavation, transporteurs et fermes y entretiennent de la machinerie : huile hydraulique, graisse et boue.",
  intro_en="Mascouche, next to Terrebonne northeast of Laval, mixes growing neighbourhoods and farmland. Construction and excavation contractors, carriers and farms maintain machinery there: hydraulic oil, grease and mud.",
  uses_h_fr="Pour les chantiers, le transport et la machinerie", uses_h_en="For job sites, trucking and machinery",
@@ -240,9 +239,9 @@ L.append(dict(key="ville-mascouche", name="Mascouche", zone="rive-nord", img=BAL
 L.append(dict(key="ville-saint-eustache", name="Saint-Eustache", zone="rive-nord", img=SHOP,
  fr="/chiffons-guenilles-saint-eustache/", en="/en/rags-saint-eustache/", rel=["usinage", "soudure", "guide-solvants"],
  title_fr="Chiffons d'atelier à Saint-Eustache – livraison [fee]",
- desc_fr="Chiffons d'atelier recyclés pour usinage, fabrication et garages à Saint-Eustache : sac de 25 lb dès 40 $, livraison [fee], dès 4 sacs, ou ramassage à Laval.",
+ desc_fr="Chiffons d'atelier recyclés pour usinage, fabrication et garages à Saint-Eustache : sac de 25 lb dès 40 $, livraison [fee], dès 4 sacs.",
  title_en="Shop rags in Saint-Eustache – delivery [fee]",
- desc_en="Recycled shop rags for machining, fabrication and garages in Saint-Eustache: 25 lb bag from $40, delivery [fee], from 4 bags, or pickup in Laval.",
+ desc_en="Recycled shop rags for machining, fabrication and garages in Saint-Eustache: 25 lb bag from $40, delivery [fee], from 4 bags.",
  intro_fr="Saint-Eustache, juste à l'ouest de Laval de l'autre côté de la rivière des Mille Îles, a ses parcs industriels, ses ateliers de fabrication et ses garages. Dans un atelier, les chiffons servent à l'huile de coupe, aux solvants de nettoyage et à l'entretien des machines.",
  intro_en="Saint-Eustache, just west of Laval across the Rivière des Mille Îles, has industrial parks, fabrication shops and garages. In a shop, rags handle cutting oil, cleaning solvents and machine upkeep.",
  uses_h_fr="Pour les ateliers et les usines", uses_h_en="For shops and plants",
@@ -288,9 +287,9 @@ L.append(dict(key="ville-rosemere", name="Rosemère", zone="rive-nord", img=BAGS
 L.append(dict(key="ville-brossard", name="Brossard", zone="rive-sud", img=BAG,
  fr="/chiffons-guenilles-brossard/", en="/en/rags-brossard/", rel=["restauration", "carrosserie", "commander"],
  title_fr="Chiffons et guenilles à Brossard – livraison [fee]",
- desc_fr="Chiffons recyclés livrés à Brossard : restaurants du DIX30, garages, entretien. Sac de 25 lb dès 40 $, livraison [fee], dès 4 sacs ou ramassage à Laval.",
+ desc_fr="Chiffons recyclés livrés à Brossard : restaurants du DIX30, garages, entretien. Sac de 25 lb dès 40 $, livraison [fee], dès 4 sacs.",
  title_en="Rags and shop rags in Brossard – delivery [fee]",
- desc_en="Recycled rags delivered in Brossard: DIX30 restaurants, garages, cleaning crews. 25 lb bag from $40, delivery [fee], from 4 bags, or pickup in Laval.",
+ desc_en="Recycled rags delivered in Brossard: DIX30 restaurants, garages, cleaning crews. 25 lb bag from $40, delivery [fee], from 4 bags.",
  intro_fr="Brossard, sur la Rive-Sud face à Montréal, réunit un grand pôle commercial avec le Quartier DIX30, des bureaux et, le long du boulevard Taschereau, beaucoup de garages et de concessionnaires. Restaurants, équipes d'entretien et ateliers y utilisent des chiffons tous les jours.",
  intro_en="Brossard, on the South Shore facing Montréal, has a large retail hub with Quartier DIX30, offices and, along Taschereau Boulevard, many garages and dealerships. Restaurants, cleaning crews and shops there use rags every day.",
  uses_h_fr="Pour les entreprises de Brossard", uses_h_en="For Brossard businesses",
@@ -321,9 +320,9 @@ def _example(d, lang):
     fsa = O.CITY_FSA[d["key"]][0]; fee = O.fsa_fee(fsa); tot = goods + fee
     if lang == "fr":
         return (f"<p>{d['ex_fr']} paie {parts} + {_money(fee, lang)} de livraison (code postal {fsa}) = <b>{_money(tot, lang)} avant taxes</b>. "
-                f"En ramassage gratuit à Laval : {_money(goods, lang)} avant taxes. Exemple de calcul seulement; TPS et TVQ en sus.</p>")
+                f"Exemple de calcul seulement; TPS et TVQ en sus.</p>")
     return (f"<p>{d['ex_en']} pays {parts} + {_money(fee, lang)} delivery ({fsa} postal code) = <b>{_money(tot, lang)} before tax</b>. "
-            f"With free pickup in Laval: {_money(goods, lang)} before tax. Example calculation only; GST and QST extra.</p>")
+            f"Example calculation only; GST and QST extra.</p>")
 
 
 def _zone_text(d, lang):
@@ -352,10 +351,7 @@ def _body(d, lang, titles):
     fr = lang == "fr"; n = d["name"]
     uses = "".join(f"<li><b>{a}</b> : {b}</li>" if fr else f"<li><b>{a}</b>: {b}</li>" for a, b in d["uses_" + lang])
     guides = " · ".join(f'<a href="{{{{{g}}}}}">{titles[g][lang]}</a>' for g in d["guides"])
-    laval = d["zone"] == "laval"
     if fr:
-        pick = (f"<p>Le ramassage est gratuit dès 1 sac au {PICKUP}. Commandez en ligne en choisissant « Ramassage » : nous vous écrivons quand la commande est prête."
-                + (" La livraison commence à 4 sacs : pour 1 à 3 sacs, passez les prendre." if laval else f" C'est la solution si vous avez besoin de 1 à 3 sacs : la livraison à {n} commence à {ZONES[d['zone']]['min_bags']} sacs.") + "</p>")
         return f"""<h2>Livraison à {n}</h2>
 <p>{d['intro_fr']}</p>
 {_zone_text(d, 'fr')}
@@ -363,18 +359,14 @@ def _body(d, lang, titles):
 <ul>{uses}</ul>
 <h2>Exemple de commande</h2>
 {_example(d, 'fr')}
-<h2>Ramassage gratuit à Laval</h2>
-{pick}
 <h2>Nos chiffons et nos prix</h2>
 <ul><li><a href="{{{{p-tshirt-couleur}}}}">T-shirt couleur</a> : 40 $ le [pack] (11,3 kg), avant taxes.</li>
 <li><a href="{{{{p-tshirt-blanc}}}}">T-shirt blanc</a> : 64 $ le [pack], sans transfert de couleur.</li>{_stock('fr')}</ul>
-<p>Chiffons de coton recyclé lavés à l'eau chaude, triés et traités à la chaleur, sans boutons ni fermetures éclair. Distributeurs, dès 50 sacs : 31 $ couleur et 54 $ t-shirt blanc, en ramassage seulement (voir <a href="{{{{gros}}}}">guenilles en gros</a>).</p>
+<p>Chiffons de coton recyclé lavés à l'eau chaude, triés et traités à la chaleur, sans boutons ni fermetures éclair. Distributeurs, dès 50 sacs : 31 $ couleur et 54 $ t-shirt blanc, livraison sur soumission (voir <a href="{{{{gros}}}}">guenilles en gros</a>).</p>
 <h2>Guides utiles</h2>
 <p>{guides}</p>
 <h2>Commander</h2>
 <p><a href="{{{{commander}}}}">Commandez en ligne</a> (jusqu'à 10 sacs), demandez une <a href="{{{{home#devis}}}}">soumission</a> ou écrivez à info@entretienlaval.ca.</p>"""
-    pick = (f"<p>Pickup is free from 1 bag at {PICKUP}. Order online and choose “Pickup”: we email you when the order is ready."
-            + (" Delivery starts at 4 bags: for 1 to 3 bags, pick them up." if laval else f" It's the way to go if you need 1 to 3 bags: delivery in {n} starts at {ZONES[d['zone']]['min_bags']} bags.") + "</p>")
     return f"""<h2>Delivery in {n}</h2>
 <p>{d['intro_en']}</p>
 {_zone_text(d, 'en')}
@@ -382,12 +374,10 @@ def _body(d, lang, titles):
 <ul>{uses}</ul>
 <h2>Example order</h2>
 {_example(d, 'en')}
-<h2>Free pickup in Laval</h2>
-{pick}
 <h2>Our rags and prices</h2>
 <ul><li><a href="{{{{p-tshirt-couleur}}}}">Coloured T-shirt</a>: $40 per [pack] (11.3 kg), before tax.</li>
 <li><a href="{{{{p-tshirt-blanc}}}}">White T-shirt</a>: $64 per [pack], no colour transfer.</li>{_stock('en')}</ul>
-<p>Recycled cotton rags washed in hot water, sorted and heat-treated, with no buttons or zippers. Distributors, from 50 bags: $31 coloured and $54 white T-shirt, pickup only (see <a href="{{{{gros}}}}">wholesale rags</a>).</p>
+<p>Recycled cotton rags washed in hot water, sorted and heat-treated, with no buttons or zippers. Distributors, from 50 bags: $31 coloured and $54 white T-shirt, delivery by quote (see <a href="{{{{gros}}}}">wholesale rags</a>).</p>
 <h2>Useful guides</h2>
 <p>{guides}</p>
 <h2>How to order</h2>
@@ -398,10 +388,10 @@ def _faq(d, lang):
     z = ZONES[d["zone"]]; n = d["name"]
     if lang == "fr":
         mn = "dès 1 sac" if z["min_bags"] <= 1 else f"minimum {z['min_bags']} sacs"
-        base = [(f"Combien coûte la livraison à {n}?", f"La livraison coûte {O.fee_range(d['key'], 'fr')} par commande, {mn}, avant taxes. {O.RULE['fr']}. Livraison en {DAYS['fr']} après le paiement, ou ramassage gratuit au {PICKUP}.")]
+        base = [(f"Combien coûte la livraison à {n}?", f"La livraison coûte {O.fee_range(d['key'], 'fr')} par commande, {mn}, avant taxes. {O.RULE['fr']}. Livraison en {DAYS['fr']} après le paiement.")]
     else:
         mn = "from 1 bag" if z["min_bags"] <= 1 else f"minimum {z['min_bags']} bags"
-        base = [(f"How much is delivery in {n}?", f"Delivery is {O.fee_range(d['key'], 'en')} per order, {mn}, before tax. {O.RULE['en']}. Delivered within {DAYS['en']} of payment, or free pickup at {PICKUP}.")]
+        base = [(f"How much is delivery in {n}?", f"Delivery is {O.fee_range(d['key'], 'en')} per order, {mn}, before tax. {O.RULE['en']}. Delivered within {DAYS['en']} of payment.")]
     return base + d["faq_" + lang]
 
 
@@ -410,12 +400,12 @@ def _page(d, titles):
     pg = {"kind": "city", "img": d["img"], "rel": d["rel"], "city": n, "city_en": n, "core": d["zone"] == "laval",
      "fr": {"path": d["fr"], "short": n, "title": d["title_fr"], "desc": d["desc_fr"],
             "eyebrow": "Livraison · " + n, "h1": f"Guenilles et chiffons d'essuyage à {n}",
-            "lede": f"Chiffons de coton recyclé en [packs], lavés à l'eau chaude et traités à la chaleur, livrés à {n} ({ff}) ou à ramasser gratuitement à Laval.",
+            "lede": f"Chiffons de coton recyclé en [packs], lavés à l'eau chaude et traités à la chaleur, livrés à {n} ({ff}).",
             "card": f"Livraison {ff}" + (", dès 1 sac." if ZONES[d["zone"]]["min_bags"] <= 1 else f", dès {ZONES[d['zone']]['min_bags']} sacs."),
             "alt": f"Sac de chiffons recyclés de 25 lb livré à {n}", "body": _body(d, "fr", titles), "faq": _faq(d, "fr")},
      "en": {"path": d["en"], "short": n, "title": d["title_en"], "desc": d["desc_en"],
             "eyebrow": "Delivery · " + n, "h1": f"Rags and shop rags in {n}",
-            "lede": f"Recycled cotton rags in [packs], washed in hot water and heat-treated, delivered in {n} ({fe}) or free to pick up in Laval.",
+            "lede": f"Recycled cotton rags in [packs], washed in hot water and heat-treated, delivered in {n} ({fe}).",
             "card": f"Delivery {fe}" + (", from 1 bag." if ZONES[d["zone"]]["min_bags"] <= 1 else f", from {ZONES[d['zone']]['min_bags']} bags."),
             "alt": f"25 lb bag of recycled rags delivered in {n}", "body": _body(d, "en", titles), "faq": _faq(d, "en")}}
     return {k: _fees(v, d, k) if k in ("fr", "en") else v for k, v in pg.items()}

@@ -22,14 +22,14 @@ P["guide-garage-mois"] = {"kind": "guide", "img": BAG, "rel": ["calculateur", "g
   "body": """<h2>Pourquoi il n'y a pas de chiffre universel</h2>
 <p>Un atelier de mécanique générale, un centre de pneus et une carrosserie n'essuient pas la même chose. Un garage qui fait beaucoup de vidanges d'huile et de freins utilise plus de chiffons qu'un garage spécialisé en électronique. Plutôt qu'une moyenne inventée, mesurez votre propre consommation.</p>
 <h2>La méthode en 4 étapes</h2>
-<ol><li><b>Commandez une quantité de départ</b> : 2 à 4 [packs] de <a href="{{p-tshirt-couleur}}">t-shirt couleur</a> suffisent pour commencer.</li>
+<ol><li><b>Commandez une quantité de départ</b> : 4 [packs] (le minimum) de <a href="{{p-tshirt-couleur}}">t-shirt couleur</a> suffisent pour commencer.</li>
 <li><b>Notez la date d'ouverture</b> de chaque sac au marqueur, directement sur le sac.</li>
 <li><b>Notez la date où il est vide.</b> Après deux ou trois sacs, vous avez une moyenne fiable.</li>
 <li><b>Calculez</b> : livres par semaine = 25 lb × nombre de sacs utilisés ÷ nombre de semaines. Entrez ce chiffre dans le <a href="{{calculateur}}">calculateur</a> pour obtenir vos sacs par mois et votre budget avec taxes.</li></ol>
 <h2>Exemples chiffrés</h2>
 <p>Le calcul se fait avec un mois de 52 ÷ 12 semaines, arrondi au sac supérieur, au prix du t-shirt couleur (40 $ le [pack], avant taxes) :</p>
-<table><thead><tr><th>Si vous utilisez…</th><th>Sacs par mois</th><th>Ramassage à Laval</th><th>Livré à Laval (dès 15 $)</th></tr></thead><tbody>
-<tr><td>1 sac toutes les 2 semaines (12,5 lb/sem.)</td><td>3</td><td>120 $</td><td>Dès 4 sacs</td></tr>
+<table><thead><tr><th>Si vous utilisez…</th><th>Sacs par mois</th><th>Chiffons seulement</th><th>Livré à Laval (dès 15 $)</th></tr></thead><tbody>
+<tr><td>1 sac toutes les 2 semaines (12,5 lb/sem.)</td><td>3</td><td>120 $</td><td>Minimum 4 sacs : 175 $</td></tr>
 <tr><td>1 sac par semaine (25 lb/sem.)</td><td>5</td><td>200 $</td><td>215 $</td></tr>
 <tr><td>2 sacs par semaine (50 lb/sem.)</td><td>9</td><td>360 $</td><td>375 $</td></tr></tbody></table>
 <p>Ce sont des exemples de calcul, pas des moyennes de l'industrie. La livraison coûte à partir de 15 $ par commande à Laval, 18 $ à Montréal et 32 $ sur la Rive-Nord et 46 $ sur la Rive-Sud (dès 4 sacs), selon la distance. Ailleurs, <a href="{{home#devis}}">contactez-nous</a>.</p>
@@ -52,14 +52,14 @@ P["guide-garage-mois"] = {"kind": "guide", "img": BAG, "rel": ["calculateur", "g
   "body": """<h2>Why there's no universal number</h2>
 <p>A general repair shop, a tire centre and a body shop don't wipe the same things. A garage doing lots of oil changes and brake jobs uses more rags than one focused on electronics. Instead of a made-up average, measure your own usage.</p>
 <h2>The 4-step method</h2>
-<ol><li><b>Order a starting quantity</b>: 2 to 4 [packs] of <a href="{{p-tshirt-couleur}}">coloured T-shirt</a> rags are enough to start.</li>
+<ol><li><b>Order a starting quantity</b>: 4 [packs] (the minimum) of <a href="{{p-tshirt-couleur}}">coloured T-shirt</a> rags are enough to start.</li>
 <li><b>Write the opening date</b> on each bag with a marker.</li>
 <li><b>Write the date it's empty.</b> After two or three bags, you have a reliable average.</li>
 <li><b>Calculate</b>: pounds per week = 25 lb × bags used ÷ number of weeks. Enter that number in the <a href="{{calculateur}}">calculator</a> to get your bags per month and budget with tax.</li></ol>
 <h2>Worked examples</h2>
 <p>Calculated with a month of 52 ÷ 12 weeks, rounded up to the next bag, at the coloured T-shirt price ($40 per [pack], before tax):</p>
-<table><thead><tr><th>If you use…</th><th>Bags per month</th><th>Pickup in Laval</th><th>Delivered in Laval (from $15)</th></tr></thead><tbody>
-<tr><td>1 bag every 2 weeks (12.5 lb/week)</td><td>3</td><td>$120</td><td>From 4 bags</td></tr>
+<table><thead><tr><th>If you use…</th><th>Bags per month</th><th>Rags only</th><th>Delivered in Laval (from $15)</th></tr></thead><tbody>
+<tr><td>1 bag every 2 weeks (12.5 lb/week)</td><td>3</td><td>$120</td><td>4-bag minimum: $175</td></tr>
 <tr><td>1 bag a week (25 lb/week)</td><td>5</td><td>$200</td><td>$215</td></tr>
 <tr><td>2 bags a week (50 lb/week)</td><td>9</td><td>$360</td><td>$375</td></tr></tbody></table>
 <p>These are example calculations, not industry averages. Delivery is from $15 per order in Laval, from $18 in Montréal and $32 on the North Shore and $46 on the South Shore (from 4 bags). Elsewhere, <a href="{{home#devis}}">contact us</a>.</p>
@@ -278,13 +278,12 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <p>Tous les chiffons sont en coton recyclé, lavés à l'eau chaude, triés et traités à la chaleur, sans boutons ni fermetures éclair, en [packs] (11,3 kg). Échantillons sur demande.</p>
 <h2>2. Estimer la quantité</h2>
 <p>Commencez avec quelques sacs, notez combien de temps ils durent, puis utilisez le <a href="{{calculateur}}">calculateur</a>. Pour un garage, voir <a href="{{guide-garage-mois}}">combien de chiffons par mois</a>. Prévoyez de la place : un sac de 25 lb est compact, mais 20 sacs occupent un coin d'entrepôt.</p>
-<h2>3. Choisir la livraison ou le ramassage</h2>
+<h2>3. Prévoir la livraison</h2>
 <table><thead><tr><th>Zone</th><th>Frais par commande</th><th>Minimum</th></tr></thead><tbody>
 <tr><td>Laval</td><td>dès 15 $</td><td>4 sacs</td></tr>
 <tr><td>Montréal</td><td>dès 18 $</td><td>4 sacs</td></tr>
 <tr><td>Rive-Nord</td><td>dès 32 $</td><td>4 sacs</td></tr>
-<tr><td>Rive-Sud</td><td>dès 46 $</td><td>4 sacs</td></tr>
-<tr><td>Ramassage au 1355 boul. Le Corbusier, Laval</td><td>Gratuit</td><td>1 sac</td></tr></tbody></table>
+<tr><td>Rive-Sud</td><td>dès 46 $</td><td>4 sacs</td></tr></tbody></table>
 <p>Livraison en 5 jours après le paiement. Hors de ces zones, <a href="{{home#devis}}">contactez-nous</a> : nous vous dirons ce qui est possible pour votre adresse. Voir les villes desservies dans la page <a href="{{livraison}}">livraison</a>.</p>
 <h2>4. Commander et payer</h2>
 <ul><li><b>Jusqu'à 10 sacs</b> : <a href="{{commander}}">commande en ligne</a>, paiement par PayPal ou carte de crédit ou de débit.</li>
@@ -293,8 +292,8 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <h2>5. Pour la comptabilité</h2>
 <p>Vous recevez une facture d'entreprise enregistrée avec TPS et TVQ (Entretien Laval, NEQ 2280629637). Pour vos dossiers d'achat responsable, une fiche fournisseur est offerte dans la page <a href="{{gros}}">guenilles en gros</a>.</p>
 <h2>6. Le prix de volume</h2>
-<p>Dès 50 sacs, le prix distributeur s'applique : 31 $ en couleur et 54 $ en t-shirt blanc le [pack], avant taxes, en <b>ramassage seulement</b> à Laval. Une palette compte 45 sacs. Si vous revendez les chiffons, voir <a href="{{guide-revendeur}}">démarrer une entreprise de revente</a>.</p>""",
-  "faq": [("Quel est le prix des guenilles en gros pour une entreprise?", "40 $ le [pack] en t-shirt couleur et 64 $ en t-shirt blanc, avant taxes. Dès 50 sacs : 31 $ et 54 $, en ramassage seulement à Laval."),
+<p>Dès 50 sacs, le prix distributeur s'applique : 31 $ en couleur et 54 $ en t-shirt blanc le [pack], avant taxes, <b>livraison sur soumission</b>. Une palette compte 45 sacs. Si vous revendez les chiffons, voir <a href="{{guide-revendeur}}">démarrer une entreprise de revente</a>.</p>""",
+  "faq": [("Quel est le prix des guenilles en gros pour une entreprise?", "40 $ le [pack] en t-shirt couleur et 64 $ en t-shirt blanc, avant taxes. Dès 50 sacs : 31 $ et 54 $, livraison sur soumission."),
           ("Livrez-vous les entreprises hors du Grand Montréal?", "La livraison en ligne couvre Laval, Montréal, la Rive-Nord et la Rive-Sud. Ailleurs, contactez-nous à info@entretienlaval.ca pour savoir ce qui est possible."),
           ("Puis-je avoir un échantillon avant une grosse commande?", "Oui, sur demande, pour vérifier la qualité et la taille des morceaux.")]},
  "en": {"path": "/en/guides/buying-rags-in-bulk-for-business/", "short": "Buying rags in bulk for a business",
@@ -310,13 +309,12 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <p>All rags are recycled cotton, washed in hot water, sorted and heat-treated, with no buttons or zippers, in [packs] (11.3 kg). Samples on request.</p>
 <h2>2. Estimate the quantity</h2>
 <p>Start with a few bags, note how long they last, then use the <a href="{{calculateur}}">calculator</a>. For a garage, see <a href="{{guide-garage-mois}}">how many rags per month</a>. Plan the space: a 25 lb bag is compact, but 20 bags fill a corner of a warehouse.</p>
-<h2>3. Choose delivery or pickup</h2>
+<h2>3. Plan the delivery</h2>
 <table><thead><tr><th>Zone</th><th>Fee per order</th><th>Minimum</th></tr></thead><tbody>
 <tr><td>Laval</td><td>from $15</td><td>4 bags</td></tr>
 <tr><td>Montréal</td><td>from $18</td><td>4 bags</td></tr>
 <tr><td>North Shore</td><td>from $32</td><td>4 bags</td></tr>
-<tr><td>South Shore</td><td>from $46</td><td>4 bags</td></tr>
-<tr><td>Pickup at 1355 boul. Le Corbusier, Laval</td><td>Free</td><td>1 bag</td></tr></tbody></table>
+<tr><td>South Shore</td><td>from $46</td><td>4 bags</td></tr></tbody></table>
 <p>Delivered within 5 days of payment. Outside these zones, <a href="{{home#devis}}">contact us</a>: we'll tell you what's possible for your address. See the towns we serve on the <a href="{{livraison}}">delivery</a> page.</p>
 <h2>4. Order and pay</h2>
 <ul><li><b>Up to 10 bags</b>: <a href="{{commander}}">order online</a>, pay with PayPal or a credit or debit card.</li>
@@ -325,8 +323,8 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <h2>5. For your books</h2>
 <p>You get a registered business invoice with GST and QST (Entretien Laval, NEQ 2280629637). For responsible purchasing files, a supplier sheet is available on the <a href="{{gros}}">wholesale rags</a> page.</p>
 <h2>6. The volume price</h2>
-<p>From 50 bags, the distributor price applies: $31 coloured and $54 white T-shirt per [pack], before tax, <b>pickup only</b> in Laval. A pallet holds 45 bags. If you resell the rags, see <a href="{{guide-revendeur}}">start a rag resale business</a>.</p>""",
-  "faq": [("What do bulk rags cost for a business?", "$40 per [pack] for coloured T-shirt and $64 for white T-shirt, before tax. From 50 bags: $31 and $54, pickup only in Laval."),
+<p>From 50 bags, the distributor price applies: $31 coloured and $54 white T-shirt per [pack], before tax, <b>delivery by quote</b>. A pallet holds 45 bags. If you resell the rags, see <a href="{{guide-revendeur}}">start a rag resale business</a>.</p>""",
+  "faq": [("What do bulk rags cost for a business?", "$40 per [pack] for coloured T-shirt and $64 for white T-shirt, before tax. From 50 bags: $31 and $54, delivery by quote."),
           ("Do you deliver to businesses outside Greater Montreal?", "Online delivery covers Laval, Montréal, the North Shore and the South Shore. Elsewhere, contact us at info@entretienlaval.ca to find out what's possible."),
           ("Can I get a sample before a large order?", "Yes, on request, to check the quality and piece size.")]}}
 

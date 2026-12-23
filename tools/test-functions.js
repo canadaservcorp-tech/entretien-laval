@@ -14,8 +14,7 @@ const co = require(path.join(R,'netlify/functions/create-order.js')).handler;
 const cap = require(path.join(R,'netlify/functions/capture-order.js')).handler;
 const S = require(path.join(R,'netlify/lib/shared.js'));
 // test values (independent of the real settings in tools/content_order.py)
-Object.assign(S.CAT, {enabled: true, free: 10, max: 10, zones: [{id:'laval',name:'Laval',prefixes:['H7'],fees:{H7N:15},fee_min:15,fee_max:43,min_bags:1},{id:'montreal',name:'Montréal',prefixes:['H'],fees:{H2X:40},fee_min:18,fee_max:59,min_bags:2},{id:'rive-sud',name:'Rive-Sud',prefixes:['J4','J3Y'],fees:{J4K:50},fee_min:46,fee_max:70,min_bags:2}],
-  pickup: {id:'pickup',name:'Ramassage à Laval',fee:0,min_bags:1}});
+Object.assign(S.CAT, {enabled: true, free: 10, max: 10, zones: [{id:'laval',name:'Laval',prefixes:['H7'],fees:{H7N:15},fee_min:15,fee_max:43,min_bags:1},{id:'montreal',name:'Montréal',prefixes:['H'],fees:{H2X:40},fee_min:18,fee_max:59,min_bags:2},{id:'rive-sud',name:'Rive-Sud',prefixes:['J4','J3Y'],fees:{J4K:50},fee_min:46,fee_max:70,min_bags:2}]});
 S.CAT.products['ratine-blanc'].available = false;
 const contact = {nom:'Garage Test',entreprise:'Garage Test inc.',courriel:'a@b.ca',telephone:'4385551234',adresse:'100 boul. Test',ville:'Laval',code_postal:'h7n0g4'};
 const ev = b => ({httpMethod:'POST', body:JSON.stringify(b)});
@@ -56,9 +55,7 @@ const ok=(c,m)=>{console.log((c?'PASS ':'FAIL ')+m); if(!c) process.exitCode=1;}
   r = await co(ev({lang:'fr',lines:[{id:'tshirt-couleur',qty:2}],contact:{...rs,code_postal:'J4Z 1A1'}})); ok(r.statusCode===200 && sent.purchase_units[0].amount.breakdown.shipping.value==='70.00','postal area missing from the table -> highest fee of the zone');
   r = await co(ev({lang:'fr',lines:[{id:'tshirt-couleur',qty:1}],contact:rs})); ok(r.statusCode===400 && JSON.parse(r.body).error==='min','Rive-Sud 1 bag rejected (min 2)');
   r = await co(ev({lang:'fr',mode:'pickup',lines:[{id:'tshirt-couleur',qty:1}],contact:{nom:'Client',courriel:'a@b.ca',telephone:'4385551234'}}));
-  const pu=sent.purchase_units[0];
-  // 40 + 0 ; GST 2.00 ; QST 3.99 ; total 45.99
-  ok(r.statusCode===200 && pu.amount.breakdown.shipping.value==='0.00' && pu.amount.value==='45.99' && !pu.shipping && sent.application_context.shipping_preference==='NO_SHIPPING','pickup 1 bag, no address -> free, NO_SHIPPING, total 45.99');
+  ok(r.statusCode===400,'old pickup request without an address refused ('+JSON.parse(r.body).error+')');
   r = await co(ev({lang:'fr',lines:[{id:'tshirt-couleur',qty:1}],contact})); ok(sent.application_context.shipping_preference==='SET_PROVIDED_ADDRESS' && sent.purchase_units[0].shipping,'delivery keeps the provided address');
   // --- fee from the client's address ---
   const df = require(path.join(R,'netlify/functions/delivery-fee.js')).handler;

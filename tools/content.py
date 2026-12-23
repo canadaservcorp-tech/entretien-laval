@@ -22,9 +22,9 @@ SUPPLIER = {
         "payment_methods": ["Commande en ligne : PayPal ou carte de crédit", "Virement Interac (écrivez à info@entretienlaval.ca)", "Virement bancaire (coordonnées sur la facture)"],
         "payment_terms": "Commande en ligne : payée à la commande. Commande sur soumission : payée d'avance et livrée dans les 5 jours suivant le paiement.",
         "invoice": "Facture d’entreprise enregistrée au Québec, avec TPS (5 %) et TVQ (9,975 %).",
-        "minimums": ["En ligne : 1 à 10 sacs (livraison dès 4 sacs ; ramassage à Laval dès 1 sac)",
+        "minimums": ["En ligne : 4 à 10 sacs (livraison seulement)",
                      "Plus de 10 sacs : sur soumission", "Ailleurs au Québec : dès 1 000 lb (40 sacs) par livraison",
-                     "Distributeurs (Canada) : dès 50 sacs, 31 $ couleur / 54 $ t-shirt blanc le sac, ramassage ou transport sur soumission"],
+                     "Distributeurs (Canada) : dès 50 sacs, 31 $ couleur / 54 $ t-shirt blanc le sac, transport sur soumission"],
         "not_published": "Certificat d’assurance, certifications et conditions de crédit : non publiés. Écrivez à info@entretienlaval.ca.",
     },
     "en": {
@@ -32,9 +32,9 @@ SUPPLIER = {
         "payment_methods": ["Online order: PayPal or credit card", "Interac e-Transfer (write to info@entretienlaval.ca)", "Bank transfer (details on the invoice)"],
         "payment_terms": "Online order: paid when ordering. Quoted order: paid upfront, delivered within 5 days of payment.",
         "invoice": "Invoice from a business registered in Québec, with GST (5 %) and QST (9.975 %).",
-        "minimums": ["Online: 1 to 10 bags (delivery from 4 bags; pickup in Laval from 1 bag)",
+        "minimums": ["Online: 4 to 10 bags (delivery only)",
                      "More than 10 bags: by quote", "Elsewhere in Québec: from 1,000 lb (40 bags) per delivery",
-                     "Distributors (Canada): from 50 bags, $31 coloured / $54 white T-shirt per bag, pickup or freight by quote"],
+                     "Distributors (Canada): from 50 bags, $31 coloured / $54 white T-shirt per bag, freight by quote"],
         "not_published": "Insurance certificate, certifications and credit terms: not published. Write to info@entretienlaval.ca.",
     },
 }
@@ -60,11 +60,11 @@ CITIES = ["Laval", "Montréal", "Longueuil", "Terrebonne", "Blainville", "Boisbr
 
 TERMS = {
  "fr": [("Prix avant taxes", "TPS et TVQ en sus, facture d'entreprise enregistrée."),
-        ("Livraison à votre adresse", "Laval : dès 15 $, dès 4 sacs. Montréal : dès 18 $, dès 4 sacs. Rive-Nord : dès 32 $, Rive-Sud : dès 46 $, dès 4 sacs. Ramassage gratuit à Laval, dès 1 sac."),
+        ("Livraison à votre adresse", "Laval : dès 15 $, dès 4 sacs. Montréal : dès 18 $, dès 4 sacs. Rive-Nord : dès 32 $, Rive-Sud : dès 46 $, dès 4 sacs."),
         ("Hors Laval, Montréal, Rive-Sud et Rive-Nord", "Minimum de 1 000 lb (40 sacs) par livraison."),
         ("Aucune quantité maximale", "Commande payée d'avance et livrée dans les 5 jours suivant le paiement.")],
  "en": [("Prices before tax", "GST and QST extra, invoiced by a registered business."),
-        ("Delivered to your address", "Laval: from $15, from 4 bags. Montréal: from $18, from 4 bags. North Shore: from $32, South Shore: from $46, from 4 bags. Free pickup in Laval, from 1 bag."),
+        ("Delivered to your address", "Laval: from $15, from 4 bags. Montréal: from $18, from 4 bags. North Shore: from $32, South Shore: from $46, from 4 bags."),
         ("Outside Laval, Montréal, the South Shore and the North Shore", "1,000 lb minimum (40 bags) per delivery."),
         ("No maximum quantity", "Order paid upfront and delivered within 5 days of payment.")],
 }
@@ -100,7 +100,7 @@ SECTOR_KEYS = ["garage", "peinture", "entretien", "construction", "restauration"
 # ---------------- FAQ (shared: /faq/ page, first 6 on homepage) ----------------
 FAQ = {
  "fr": [
-  ("Où acheter des guenilles en gros à Laval?", "Chez Entretien Laval (Chiffons ÉCO) : guenilles et chiffons d'essuyage en coton recyclé, lavés et traités à la chaleur contre les punaises, en [packs]. 40 $ couleur, 64 $ t-shirt blanc, avant taxes. Livraison à Laval dès 4 sacs (dès 15 $), à Montréal dès 4 sacs (dès 18 $), ramassage à Laval possible. Voir <a href=\"{{gros}}\">guenilles en gros</a>."),
+  ("Où acheter des guenilles en gros à Laval?", "Chez Entretien Laval (Chiffons ÉCO) : guenilles et chiffons d'essuyage en coton recyclé, lavés et traités à la chaleur contre les punaises, en [packs]. 40 $ couleur, 64 $ t-shirt blanc, avant taxes. Livraison à Laval dès 4 sacs (dès 15 $), à Montréal dès 4 sacs (dès 18 $). Voir <a href=\"{{gros}}\">guenilles en gros</a>."),
   ("Combien coûte un sac de chiffons de 25 lb?", "40 $ le [pack] pour le t-shirt couleur et 64 $ pour le t-shirt blanc, avant taxes (ratine : 40 $ en couleur, 50 $ en blanc). La livraison est en sus et dépend de votre emplacement. Voir <a href=\"{{home#produits}}\">les produits</a>."),
   ("Qu'y a-t-il dans un [pack]?", "25 lb de chiffons de coton recyclé d'un seul type : t-shirt blanc ou t-shirt couleur (ratine : 40 $ en couleur, 50 $ en blanc). Les chiffons sont lavés, triés et traités à la chaleur contre les punaises de lit."),
   ("Quelle est la différence entre ratine et t-shirt?", "Le t-shirt (jersey) est mince, doux et souple : idéal pour l'usage général, les mains et les surfaces délicates. La ratine (tissu éponge) est plus épaisse. Ratine : 40 $ en couleur, 50 $ en blanc; prenez le t-shirt couleur ou blanc à la place."),
@@ -108,7 +108,7 @@ FAQ = {
   ("Livrez-vous? Où?", "Oui, à votre adresse : Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand et le reste du Grand Montréal. Ailleurs au Québec, nous livrons à partir de 1 000 lb par livraison. Les frais dépendent de l'emplacement. Voir <a href=\"{{livraison}}\">la livraison</a>."),
   ("Livrez-vous ailleurs au Canada?", "Oui, aux distributeurs seulement : minimum 50 sacs à 31 $ couleur et 54 $ t-shirt blanc, transport sur soumission. Voir <a href=\"{{canada}}\">fournisseur de chiffons au Canada</a>."),
   ("Comment commander?", "Remplissez le <a href=\"{{home#devis}}\">formulaire de soumission</a> ou écrivez à info@entretienlaval.ca. La commande est payée d'avance et livrée dans les 5 jours suivant le paiement."),
-  ("Y a-t-il un minimum de commande?", "Oui : 4 sacs pour une livraison à Laval (dès 15 $), à Montréal (dès 18 $), sur la Rive-Nord (dès 32 $) ou la Rive-Sud (dès 46 $). Hors Laval, Montréal, Rive-Sud et Rive-Nord, le minimum est de 1 000 lb (40 sacs) par livraison. Ramassage à Laval sans minimum."),
+  ("Y a-t-il un minimum de commande?", "Oui : 4 sacs pour une livraison à Laval (dès 15 $), à Montréal (dès 18 $), sur la Rive-Nord (dès 32 $) ou la Rive-Sud (dès 46 $). Hors Laval, Montréal, Rive-Sud et Rive-Nord, le minimum est de 1 000 lb (40 sacs) par livraison. Nous n'offrons pas le ramassage."),
   ("Les chiffons sont-ils propres?", "Oui. Nous retirons le métal, les boutons et les fermetures éclair, puis chaque lot est lavé à l'eau chaude, traité à la chaleur contre les punaises de lit, coupé en morceaux prêts à utiliser et emballé à Laval. Ils sentent bon."),
   ("Offrez-vous des échantillons?", "Oui, sur demande, pour vérifier la qualité et le format avant une première commande."),
   ("Pouvez-vous livrer automatiquement chaque mois?", "Oui. Choisissez la quantité et le rythme (toutes les 2 semaines ou chaque mois) et nous livrons sans que vous ayez à appeler, au même prix, payé à la livraison avec facture. Vous changez ou arrêtez quand vous voulez, par courriel."),
@@ -120,7 +120,7 @@ FAQ = {
   ("Acceptez-vous les retours?", "Non, toutes les ventes sont finales. Si vous recevez un mauvais produit ou un [pack] endommagé, écrivez à info@entretienlaval.ca et nous le remplaçons."),
  ],
  "en": [
-  ("Where can I buy rags in bulk in Laval?", "From Entretien Laval (ECO Rags): recycled cotton wiping rags and shop rags, washed and heat-treated against bedbugs, in [packs]. $40 coloured, $64 white T-shirt, before tax. Delivery in Laval from 4 bags (from $15), Montréal from 4 bags (from $18), pickup in Laval available. See <a href=\"{{gros}}\">wholesale rags</a>."),
+  ("Where can I buy rags in bulk in Laval?", "From Entretien Laval (ECO Rags): recycled cotton wiping rags and shop rags, washed and heat-treated against bedbugs, in [packs]. $40 coloured, $64 white T-shirt, before tax. Delivery in Laval from 4 bags (from $15), Montréal from 4 bags (from $18). See <a href=\"{{gros}}\">wholesale rags</a>."),
   ("How much does a 25 lb bag of rags cost?", "$40 per [pack] for coloured T-shirt rags and $64 for white T-shirt rags, before tax (terry: $40 coloured, $50 white). Delivery is extra and depends on your location. See <a href=\"{{home#produits}}\">products</a>."),
   ("What's in a [pack]?", "25 lb of recycled cotton rags of a single type: white or coloured T-shirt (terry: $40 coloured, $50 white). The rags are washed, sorted and heat-treated against bedbugs."),
   ("What's the difference between terry and T-shirt rags?", "T-shirt (jersey) is thin, soft and flexible: ideal for general use, hands and delicate surfaces. Terry (towel cloth) is thicker. Terry: $40 coloured, $50 white; use coloured or white T-shirt rags instead."),
@@ -128,7 +128,7 @@ FAQ = {
   ("Do you deliver? Where?", "Yes, to your address: Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand and the rest of Greater Montreal. Elsewhere in Québec we deliver from 1,000 lb per delivery. The fee depends on the location. See <a href=\"{{livraison}}\">delivery</a>."),
   ("Do you ship elsewhere in Canada?", "Yes, to distributors only: 50-bag minimum at $31 coloured and $54 white T-shirt, freight quoted per order. See <a href=\"{{canada}}\">rag supplier in Canada</a>."),
   ("How do I order?", "Fill in the <a href=\"{{home#devis}}\">quote form</a> or email info@entretienlaval.ca. Orders are paid upfront and delivered within 5 days of payment."),
-  ("Is there a minimum order?", "Yes: 4 bags for delivery in Laval (from $15), Montréal (from $18), the North Shore (from $32) or the South Shore (from $46). Outside Laval, Montréal, the South Shore and the North Shore, the minimum is 1,000 lb (40 bags) per delivery. Pickup in Laval has no minimum."),
+  ("Is there a minimum order?", "Yes: 4 bags for delivery in Laval (from $15), Montréal (from $18), the North Shore (from $32) or the South Shore (from $46). Outside Laval, Montréal, the South Shore and the North Shore, the minimum is 1,000 lb (40 bags) per delivery. We do not offer pickup."),
   ("Are the rags clean?", "Yes. We remove metal, buttons and zippers, then every lot is washed in hot water, heat-treated against bedbugs, cut into ready-to-use pieces and packed in Laval. They smell fresh."),
   ("Do you offer samples?", "Yes, on request, so you can check quality and size before a first order."),
   ("Can you deliver automatically every month?", "Yes. Choose the quantity and the schedule (every 2 weeks or every month) and we deliver without you having to call, at the same price, paid on delivery with an invoice. Change or stop anytime by email."),
@@ -478,7 +478,7 @@ PAGES["gros"] = {"kind": "sector", "img": IMG_WAREHOUSE, "rel": ["livraison", "i
 <p>Pour vos dossiers d'achat : entreprise québécoise, textile réutilisé (environ 11 kg détournés de l'enfouissement par sac), prix et inscriptions fournisseur sur une page. <a href="/docs/fiche-approvisionnement-responsable-chiffons-eco.pdf" download>Télécharger la fiche (PDF)</a></p>
 <h2>Demander une soumission</h2>
 <p>Indiquez le produit, la quantité et la ville de livraison dans le <a href="{{home#devis}}">formulaire</a> : nous vous répondons avec un prix livré.</p>""",
-  "faq": [("Offrez-vous des prix de volume?", "Oui : à partir de 50 sacs de 25 lb, 31 $ en couleur et 54 $ en t-shirt blanc, avant taxes, ramassage à Laval. Une palette compte 45 sacs (environ 1 125 lb, 510 kg). Pour une livraison, demandez une soumission."),
+  "faq": [("Offrez-vous des prix de volume?", "Oui : à partir de 50 sacs de 25 lb, 31 $ en couleur et 54 $ en t-shirt blanc, avant taxes, livraison sur soumission. Une palette compte 45 sacs (environ 1 125 lb, 510 kg). Demandez une soumission."),
           ("Puis-je mélanger les produits dans une livraison?", "Oui, le minimum de 1 000 lb s'applique au total de la livraison."),
           ("Livrez-vous en région?", "Oui, partout au Québec à partir de 1 000 lb, avec des frais selon la distance.")]},
  "en": {"path": "/en/wholesale-rags/", "short": "Wholesale rags",
@@ -502,7 +502,7 @@ PAGES["gros"] = {"kind": "sector", "img": IMG_WAREHOUSE, "rel": ["livraison", "i
 <p>For your purchasing file: Québec company, reused textile (about 11 kg kept out of landfill per bag), prices and supplier registrations on one page. <a href="/docs/fiche-approvisionnement-responsable-chiffons-eco.pdf" download>Download the sheet (PDF, French)</a></p>
 <h2>Request a quote</h2>
 <p>Tell us the product, quantity and delivery city in the <a href="{{home#devis}}">form</a> and we'll reply with a delivered price.</p>""",
-  "faq": [("Do you offer volume pricing?", "Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt, before tax, pickup in Laval. A pallet holds 45 bags (about 1,125 lb, 510 kg). For delivery, request a quote."),
+  "faq": [("Do you offer volume pricing?", "Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt, before tax, delivery by quote. A pallet holds 45 bags (about 1,125 lb, 510 kg). Request a quote."),
           ("Can I mix products in one delivery?", "Yes, the 1,000 lb minimum applies to the delivery total."),
           ("Do you deliver to the regions?", "Yes, anywhere in Québec from 1,000 lb, with a fee based on distance.")]},
 }
@@ -816,7 +816,7 @@ PAGES["clients"] = {"kind": "info", "img": IMG_BAGS, "rel": ["industrie", "gros"
   "eyebrow": "Nos clients", "h1": "Nos clients", "lede": "Des entreprises et des organismes du Grand Montréal achètent nos chiffons d'essuyage recyclés en sacs de 25 lb. En voici trois, nommés avec leur accord.",
   "card": "Ajax CNC Precision, La Maison Benoît Labre, Ricochet Hébergement.", "alt": "Sacs de chiffons recyclés Chiffons ÉCO",
   "body": """<h2>Ajax CNC Precision, atelier d'usinage CNC à Montréal</h2>
-<p>Le propriétaire d'Ajax CNC Precision cherchait des guenilles pour son atelier. Il a demandé à ChatGPT où en acheter, et la réponse l'a dirigé vers Entretien Laval. Il a acheté un sac de 25 lb de ratine blanche à 42 $ et l'a ramassé à Laval. Dans un atelier d'usinage, les chiffons servent surtout à essuyer l'huile de coupe, les pièces et les machines. Voir <a href="{{industrie}}">chiffons industriels</a>.</p>
+<p>Le propriétaire d'Ajax CNC Precision cherchait des guenilles pour son atelier. Il a demandé à ChatGPT où en acheter, et la réponse l'a dirigé vers Entretien Laval. Il a acheté un sac de 25 lb de ratine blanche à 42 $. Dans un atelier d'usinage, les chiffons servent surtout à essuyer l'huile de coupe, les pièces et les machines. Voir <a href="{{industrie}}">chiffons industriels</a>.</p>
 <h2>La Maison Benoît Labre, Montréal</h2>
 <p>La Maison Benoît Labre est un organisme montréalais qui vient en aide aux personnes en situation d'itinérance. Elle commande nos chiffons environ tous les deux à trois mois.</p>
 <h2>Ricochet Hébergement, Montréal</h2>
@@ -829,7 +829,7 @@ PAGES["clients"] = {"kind": "info", "img": IMG_BAGS, "rel": ["industrie", "gros"
   "eyebrow": "Our customers", "h1": "Our customers", "lede": "Businesses and non-profits in Greater Montreal buy our recycled wiping rags in 25 lb bags. Here are three of them, named with their consent.",
   "card": "Ajax CNC Precision, La Maison Benoît Labre, Ricochet Hébergement.", "alt": "Bags of ECO Rags recycled rags",
   "body": """<h2>Ajax CNC Precision, CNC machine shop in Montreal</h2>
-<p>The owner of Ajax CNC Precision was looking for shop rags. He asked ChatGPT where to buy them, and the answer pointed him to Entretien Laval. He bought a 25 lb bag of white terry rags for $42 and picked it up in Laval. In a machine shop, rags are mostly used to wipe cutting oil, parts and machines. See <a href="{{industrie}}">industrial rags</a>.</p>
+<p>The owner of Ajax CNC Precision was looking for shop rags. He asked ChatGPT where to buy them, and the answer pointed him to Entretien Laval. He bought a 25 lb bag of white terry rags for $42. In a machine shop, rags are mostly used to wipe cutting oil, parts and machines. See <a href="{{industrie}}">industrial rags</a>.</p>
 <h2>La Maison Benoît Labre, Montreal</h2>
 <p>La Maison Benoît Labre is a Montreal non-profit that helps people experiencing homelessness. It orders our rags about every two to three months.</p>
 <h2>Ricochet Hébergement, Montreal</h2>
@@ -867,8 +867,8 @@ def _links(keys, lang): return " · ".join(f'<a href="{{{{{k}}}}}">{PAGES[k][lan
 # Links from nearby existing pages to the new ones (appended, nothing removed).
 _ADD = {
  "ville-laval": ({"fr": "Quartiers de Laval", "en": "Laval neighbourhoods"}, LOC.LAVAL_KEYS,
-                 {"fr": "Partout à Laval (codes postaux H7) : livraison dès 15 $ par commande, dès 4 sacs, ou ramassage gratuit au 1355 boul. Le Corbusier.",
-                  "en": "Anywhere in Laval (H7 postal codes): delivery from $15 per order, from 4 bags, or free pickup at 1355 boul. Le Corbusier."}),
+                 {"fr": "Partout à Laval (codes postaux H7) : livraison dès 15 $ par commande, dès 4 sacs.",
+                  "en": "Anywhere in Laval (H7 postal codes): delivery from $15 per order, from 4 bags."}),
  "ville-rive-nord": ({"fr": "Pages par ville", "en": "Pages by town"}, ["ville-repentigny", "ville-mascouche", "ville-saint-eustache", "ville-rosemere", "ville-terrebonne", "ville-blainville"],
                      {"fr": "Zone Rive-Nord : livraison dès 32 $ par commande, dès 4 sacs.", "en": "North Shore zone: delivery from $32 per order, from 4 bags."}),
  "ville-terrebonne": ({"fr": "Mascouche", "en": "Mascouche"}, ["ville-mascouche"], {"fr": "Mascouche a sa propre page, avec les mêmes conditions Rive-Nord.", "en": "Mascouche has its own page, with the same North Shore terms."}),
