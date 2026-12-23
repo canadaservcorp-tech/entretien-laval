@@ -213,7 +213,7 @@ def order_html(lang):
 <div class="fgrid">{fields}</div>
 <h3 style="margin-top:26px;font-size:20px">{ou["mode_h"]}</h3>
 <div class="omodes" role="radiogroup">{modes}</div>
-<div class="fgrid" id="o-addr">{addr}</div>
+<div class="fgrid" id="o-addr">{addr}<p class="fine full" id="o-dist" aria-live="polite" style="margin:-8px 0 0">{ou["dist_help"]}</p></div>
 <div class="fgrid">{fld("instructions", ou["notes"], "textarea", req=False, full=True)}</div>
 <h3 style="margin-top:26px;font-size:20px">{ou["sum_h"]}</h3>
 <table class="osum">{rows}<tr class="tot"><th scope="row">{ou["total"]}</th><td id="o-total">–</td></tr></table>
@@ -227,7 +227,7 @@ def order_html(lang):
 def checkout_catalog():
     ck = O.CHECKOUT
     os.makedirs(os.path.join(ROOT, "netlify", "lib"), exist_ok=True)
-    cat = {"enabled": O.ready(), "zones": [{k: z[k] for k in ("id", "name", "prefixes", "fees", "fee_min", "fee_max", "min_bags")} for z in ck["zones"]], "fee_rule": O.RULE, "pickup": ck["pickup"], "free": ck["free_delivery_from"], "max": ck["max_bags"],
+    cat = {"enabled": O.ready(), "zones": [{k: z[k] for k in ("id", "name", "prefixes", "fees", "fee_min", "fee_max", "min_bags")} for z in ck["zones"]], "fee_rule": O.RULE, "base_fee": O.BASE_FEE, "per_km": O.PER_KM, "origin": O.ORIGIN, "areas": O.AREAS, "pickup": ck["pickup"], "free": ck["free_delivery_from"], "max": ck["max_bags"],
            "gst": ck["gst"], "qst": ck["qst"], "postal": ck["postal_regex"],
            "products": {p["id"]: {"price": p["price"], "name_fr": p["fr"][0], "name_en": p["en"][0], "available": p["id"] not in ck["unavailable"]} for p in C.PRODUCTS}}
     json.dump(cat, open(os.path.join(ROOT, "netlify", "lib", "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)

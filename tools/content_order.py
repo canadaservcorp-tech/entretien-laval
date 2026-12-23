@@ -15,6 +15,12 @@ import json, math, os
 BASE_FEE, PER_KM = 10, 1.50
 KM = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fsa_km.json"), encoding="utf-8"))
 
+# The order page refines this with the client's own address (netlify/lib/distance.js), starting from the shop.
+ORIGIN = [-73.723653, 45.5561375]  # 1355 boul. Le Corbusier, Laval
+_PTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fsa_points.json"), encoding="utf-8"))
+# "far": an address found farther than this (km) from its postal area is ignored (wrong town or wrong postal code).
+AREAS = {f: {"at": _PTS[f], "km": KM[f], "far": 6 if f[0] == "H" else 14} for f in sorted(KM)}
+
 def fsa_fee(fsa): return math.ceil(BASE_FEE + PER_KM * KM[fsa])
 
 CHECKOUT = {
@@ -79,11 +85,11 @@ def fee(key, lang):
 
 def fee_range(key, lang):
     a, b = bounds(key)
-    if lang == "fr": return f"{a} $" if a == b else f"de {a} $ à {b} $"
-    return f"${a}" if a == b else f"${a} to ${b}"
+    if lang == "fr": return ("" if key in _ZONE else "environ ") + f"{a} $" if a == b else ("de " if key in _ZONE else "environ ") + f"{a} $ à {b} $"
+    return ("" if key in _ZONE else "about ") + (f"${a}" if a == b else f"${a} to ${b}")
 
-RULE = {"fr": f"Les frais de livraison sont calculés selon la distance : {BASE_FEE} $ + {PER_KM:.2f} $ par km de route depuis Laval, arrondis au dollar".replace("1.50", "1,50"),
-        "en": f"The delivery fee is based on distance: ${BASE_FEE} + ${PER_KM:.2f} per road km from Laval, rounded up to the dollar"}
+RULE = {"fr": f"Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : {BASE_FEE} $ + {PER_KM:.2f} $ par km de route, arrondis au dollar".replace("1.50", "1,50"),
+        "en": f"The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: ${BASE_FEE} + ${PER_KM:.2f} per road km, rounded up to the dollar"}
 
 def ready():
     return bool(CHECKOUT["zones"]) and bool(CHECKOUT["paypal_client_id"])
@@ -181,14 +187,14 @@ for _l in ("fr", "en"):
 UI = {
  "fr": {"qty": "Nombre de sacs", "contact_h": "Vos coordonnées et l'adresse de livraison", "mail_note": "Si votre commande n'est pas terminée, nous pourrions vous écrire une seule fois pour savoir ce qui a bloqué.", "mode_h": "Livraison ou ramassage", "m_del": "Livraison à mon adresse", "m_pick": "Ramassage gratuit à Laval", "pickup": "Ramassage", "oos": "rupture de stock", "name": "Nom", "company": "Entreprise", "email": "Courriel",
         "phone": "Téléphone", "address": "Adresse (numéro, rue, local)", "city": "Ville", "postal": "Code postal", "notes": "Instructions de livraison",
-        "sum_h": "Votre commande", "goods": "Produits", "delivery": "Livraison", "fee_hint": "Entrez votre code postal", "free": "Gratuite", "gst": "TPS (5 %)", "qst": "TVQ (9,975 %)", "total": "Total",
+        "sum_h": "Votre commande", "goods": "Produits", "delivery": "Livraison", "fee_hint": "Entrez votre adresse", "dist_help": "Entrez votre adresse complète : la distance et les frais de livraison se calculent tout seuls. Seule l'adresse est envoyée au service de localisation du gouvernement du Canada.", "dist_wait": "Calcul de la distance…", "dist_ok": "Distance estimée : environ {km} km. Livraison : {fee}.", "dist_pc": "Adresse non trouvée : frais estimés avec votre code postal, environ {km} km. Livraison : {fee}.", "e_fee": "Les frais de livraison ont été recalculés : {fee}. Vérifiez le total, puis cliquez de nouveau pour payer.", "free": "Gratuite", "gst": "TPS (5 %)", "qst": "TVQ (9,975 %)", "total": "Total",
         "e_bags": "Choisissez entre 1 et {max} sacs.", "e_fields": "Remplissez les champs obligatoires.", "e_min": "Minimum {min} sacs pour une livraison à {zone}.", "e_stock": "Ce produit est en rupture de stock pour le moment.", "e_postal": "La livraison en ligne est offerte à Laval, Montréal, sur la Rive-Sud et la Rive-Nord (voir les villes plus bas). Vérifiez le code postal, choisissez le ramassage gratuit à Laval ou demandez une soumission.",
         "e_pay": "Le paiement n'a pas pu être complété. Aucun montant n'a été prélevé. Réessayez ou écrivez à info@entretienlaval.ca.",
         "e_after": "Paiement reçu, mais la confirmation n'a pas pu être envoyée. Notez ce numéro et écrivez à info@entretienlaval.ca : ",
         "note": "Payez en ligne, recevez vos sacs en 5 jours. Prix avant taxes. TPS et TVQ ajoutées. Aucuns frais selon le mode de paiement.", "pay_h": "Paiement"},
  "en": {"qty": "Number of bags", "contact_h": "Your details and delivery address", "mail_note": "If your order is not completed, we may email you once to ask what went wrong.", "mode_h": "Delivery or pickup", "m_del": "Delivery to my address", "m_pick": "Free pickup in Laval", "pickup": "Pickup", "oos": "out of stock", "name": "Name", "company": "Company", "email": "Email",
         "phone": "Phone", "address": "Address (number, street, unit)", "city": "City", "postal": "Postal code", "notes": "Delivery instructions",
-        "sum_h": "Your order", "goods": "Products", "delivery": "Delivery", "fee_hint": "Enter your postal code", "free": "Free", "gst": "GST (5%)", "qst": "QST (9.975%)", "total": "Total",
+        "sum_h": "Your order", "goods": "Products", "delivery": "Delivery", "fee_hint": "Enter your address", "dist_help": "Enter your full address: the distance and delivery fee are worked out for you. Only the address is sent to the Government of Canada location service.", "dist_wait": "Working out the distance…", "dist_ok": "Estimated distance: about {km} km. Delivery: {fee}.", "dist_pc": "Address not found: fee estimated from your postal code, about {km} km. Delivery: {fee}.", "e_fee": "The delivery fee was recalculated: {fee}. Check the total, then click again to pay.", "free": "Free", "gst": "GST (5%)", "qst": "QST (9.975%)", "total": "Total",
         "e_bags": "Choose between 1 and {max} bags.", "e_fields": "Please fill in the required fields.", "e_min": "Minimum {min} bags for delivery in {zone}.", "e_stock": "This product is out of stock for now.", "e_postal": "Online delivery is for Laval, Montréal, the South Shore and the North Shore (see the towns below). Check the postal code, choose free pickup in Laval or request a quote.",
         "e_pay": "The payment could not be completed. Nothing was charged. Try again or email info@entretienlaval.ca.",
         "e_after": "Payment received, but the confirmation could not be sent. Note this number and email info@entretienlaval.ca: ",

@@ -2,7 +2,9 @@
 const path = require('path'); const R = process.argv[2];
 process.env.PAYPAL_CLIENT_ID='id'; process.env.PAYPAL_CLIENT_SECRET='sec';
 let sent=null, calls=[];
+let geo = null; // answer of the location service
 global.fetch = async (url, opt) => { calls.push(url);
+  if (url.includes('geolocator')) { if (geo === 'down') throw new Error('down'); return {ok:true,status:200,json:async()=>geo||[]}; }
   if (url.endsWith('/v1/oauth2/token')) return {ok:true, status:200, json:async()=>({access_token:'T'})};
   if (url.endsWith('/v2/checkout/orders')) { sent = JSON.parse(opt.body); return {ok:true,status:201,json:async()=>({id:'5O190127TN364715T'})}; }
   if (url.includes('/capture')) { if (url.includes('DECLINED1')) return {ok:false,status:422,json:async()=>({details:[{issue:'INSTRUMENT_DECLINED'}]})};
@@ -58,6 +60,22 @@ const ok=(c,m)=>{console.log((c?'PASS ':'FAIL ')+m); if(!c) process.exitCode=1;}
   // 40 + 0 ; GST 2.00 ; QST 3.99 ; total 45.99
   ok(r.statusCode===200 && pu.amount.breakdown.shipping.value==='0.00' && pu.amount.value==='45.99' && !pu.shipping && sent.application_context.shipping_preference==='NO_SHIPPING','pickup 1 bag, no address -> free, NO_SHIPPING, total 45.99');
   r = await co(ev({lang:'fr',lines:[{id:'tshirt-couleur',qty:1}],contact})); ok(sent.application_context.shipping_preference==='SET_PROVIDED_ADDRESS' && sent.purchase_units[0].shipping,'delivery keeps the provided address');
+  // --- fee from the client's address ---
+  const df = require(path.join(R,'netlify/functions/delivery-fee.js')).handler;
+  const at = (x,y,q='INTERPOLATED_POSITION',t='555 Boulevard Des Laurentides, Laval, Quebec') => [{qualifier:q,title:t,geometry:{coordinates:[x,y]}}];
+  const ask = async c => { const q = await df(ev(c)); return {code:q.statusCode, ...JSON.parse(q.body)}; };
+  geo = at(-73.6935,45.5717); let d1 = await ask({adresse:'555 boul. des Laurentides, app. 12',ville:'Laval',code_postal:'H7G 2V6'});
+  ok(d1.source==='address' && d1.km>=3 && d1.km<=5 && d1.fee>=15 && d1.fee<=17,'address located -> fee from its own distance ('+d1.km+' km, '+d1.fee+' $)');
+  ok(!decodeURIComponent(calls[calls.length-1]).includes('app.'),'apartment number not sent');
+  geo = at(-71.95,46.06,undefined,'275 Rue Notre-Dame Est, Victoriaville, Quebec'); let d2 = await ask({adresse:'275 rue Notre-Dame Est',ville:'Montréal',code_postal:'H2X 1Y4'});
+  ok(d2.source==='postal' && d2.fee===40,'result in another town ignored -> postal-code fee');
+  geo = at(-73.57,45.51,'INTERPOLATED_CENTROID','1 Rue Vague, Montréal, Quebec'); ok((await ask({adresse:'1 rue Vague',ville:'Montréal',code_postal:'H2X 1Y4'})).source==='postal','street centre (no house number) ignored');
+  geo = at(-73.57,45.51,undefined,'999 Rue Autre, Montréal, Quebec'); ok((await ask({adresse:'999 rue Inexistante',ville:'Montréal',code_postal:'H2X 1Y4'})).source==='postal','another street with the same number ignored');
+  geo = 'down'; ok((await ask({adresse:'9 rue Panne',ville:'Montréal',code_postal:'H2X 1Y4'})).fee===40,'location service down -> postal-code fee');
+  ok((await ask({adresse:'1 rue X',ville:'Ottawa',code_postal:'K1A 0B1'})).code===400,'fee refused outside zones');
+  geo = at(-73.6935,45.5717); const lc = {...contact,adresse:'555 boul. des Laurentides',code_postal:'H7G 2V6'}; const L4=[{id:'tshirt-couleur',qty:4}];
+  r = await co(ev({lang:'fr',lines:L4,contact:lc,fee_shown:99})); ok(r.statusCode===409 && JSON.parse(r.body).fee===d1.fee,'fee shown differs -> 409 with the right fee, nothing charged');
+  r = await co(ev({lang:'fr',lines:L4,contact:lc,fee_shown:d1.fee})); ok(r.statusCode===200 && +sent.purchase_units[0].amount.breakdown.shipping.value===d1.fee,'fee shown matches -> charged exactly that');
   r = await co({httpMethod:'GET'}); ok(r.statusCode===405,'GET rejected');
   r = await cap(ev({orderID:'5O190127TN364715T'})); const d=JSON.parse(r.body); ok(r.statusCode===200 && d.status==='COMPLETED' && d.capture_id==='CAP1','capture ok');
   r = await cap(ev({orderID:'DECLINED1XYZ'})); ok(r.statusCode===422 && JSON.parse(r.body).issue==='INSTRUMENT_DECLINED','declined card -> restart signal');

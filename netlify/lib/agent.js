@@ -155,7 +155,7 @@ function quoteOrder(input = {}) {
   return {
     ok: true,
     lines: lines.map(l => ({ id: l.id, name: CAT.products[l.id]['name_' + lang], bags: l.qty, price_per_bag: CAT.products[l.id].price, subtotal: r2(CAT.products[l.id].price * l.qty) })),
-    delivery: { mode: pickup ? 'pickup' : 'delivery', zone: zone.name, fee: t.del, delay: pickup ? null : SITE.days[lang] },
+    delivery: { mode: pickup ? 'pickup' : 'delivery', zone: zone.name, fee: t.del, ...(pickup ? {} : { fee_note: lang === 'en' ? 'Estimated from the postal code. The order page recalculates it from the full address before payment.' : 'Estimé avec le code postal. La page de commande le recalcule avec l’adresse complète avant le paiement.' }), delay: pickup ? null : SITE.days[lang] },
     totals: { goods: t.goods, delivery: t.del, gst: t.gst, qst: t.qst, total: t.total, currency: 'CAD' },
     order_link: `${SITE.order[lang]}?${q.toString()}`,
     next_step: lang === 'en'

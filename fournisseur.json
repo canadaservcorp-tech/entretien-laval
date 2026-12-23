@@ -31,8 +31,8 @@
   "en": "Greater Montréal (online delivery), all of Québec from 40 bags, distributors in Canada"
  },
  "delivery_fee_rule": {
-  "fr": "Les frais de livraison sont calculés selon la distance : 10 $ + 1,50 $ par km de route depuis Laval, arrondis au dollar",
-  "en": "The delivery fee is based on distance: $10 + $1.50 per road km from Laval, rounded up to the dollar"
+  "fr": "Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar",
+  "en": "The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar"
  },
  "delivery": [
   {
