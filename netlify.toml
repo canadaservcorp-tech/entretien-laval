@@ -74,6 +74,12 @@
   force = true
 
 [[redirects]]
+  from = "/.well-known/agent.json"
+  to = "/.netlify/functions/agent-api/.well-known/agent.json"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/.well-known/mcp.json"
   to = "/.netlify/functions/agent-api/.well-known/mcp.json"
   status = 200
