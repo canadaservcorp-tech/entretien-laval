@@ -22,7 +22,7 @@
    "url_fr": "https://entretienlaval.ca/chiffons-t-shirt-couleur/",
    "url_en": "https://entretienlaval.ca/en/colored-t-shirt-rags/",
    "image": "https://entretienlaval.ca/img/sac-chiffons-t-shirt-couleur-25-lb-feed.jpg",
-   "order_url": "https://entretienlaval.ca/commander/?tshirt-couleur=1"
+   "order_url": "https://entretienlaval.ca/commander/?tshirt-couleur=4"
   },
   {
    "sku": "ratine-couleur",
@@ -43,7 +43,7 @@
    "url_fr": "https://entretienlaval.ca/chiffons-ratine-couleur/",
    "url_en": "https://entretienlaval.ca/en/colored-terry-rags/",
    "image": "https://entretienlaval.ca/img/sac-chiffons-t-shirt-couleur-25-lb-feed.jpg",
-   "order_url": "https://entretienlaval.ca/commander/?ratine-couleur=1"
+   "order_url": "https://entretienlaval.ca/commander/?ratine-couleur=4"
   },
   {
    "sku": "ratine-blanc",
@@ -64,7 +64,7 @@
    "url_fr": "https://entretienlaval.ca/chiffons-ratine-blanc/",
    "url_en": "https://entretienlaval.ca/en/white-terry-rags/",
    "image": "https://entretienlaval.ca/img/sacs-chiffons-blancs-25-lb-feed.jpg",
-   "order_url": "https://entretienlaval.ca/commander/?ratine-blanc=1"
+   "order_url": "https://entretienlaval.ca/commander/?ratine-blanc=4"
   },
   {
    "sku": "tshirt-blanc",
@@ -85,7 +85,7 @@
    "url_fr": "https://entretienlaval.ca/chiffons-t-shirt-blanc/",
    "url_en": "https://entretienlaval.ca/en/white-t-shirt-rags/",
    "image": "https://entretienlaval.ca/img/sacs-chiffons-blancs-25-lb-feed.jpg",
-   "order_url": "https://entretienlaval.ca/commander/?tshirt-blanc=1"
+   "order_url": "https://entretienlaval.ca/commander/?tshirt-blanc=4"
   }
  ]
 }

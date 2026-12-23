@@ -137,9 +137,9 @@ _p("ville-montreal-nord", "Montréal-Nord", "montreal", BAGS,
    "Un garage de Montréal-Nord qui prend 3 sacs de t-shirt couleur et 1 sac de blanc",
    "A Montréal-North garage taking 3 bags of coloured T-shirt rags and 1 white bag",
    ["guide-garage-mois", "guide-deversement", "guide-huileux"],
-   [("Puis-je ramasser à Laval?", "Oui, gratuitement dès 1 sac au 1355 boul. Le Corbusier, à quelques minutes de Montréal-Nord par le pont Pie-IX."),
+   [("Puis-je ramasser à Laval?", "Non, nous offrons seulement la livraison, avec un minimum de 4 sacs."),
     ("Combien de sacs pour un garage par mois?", "Souvent 2 à 4 sacs pour un petit garage. Notre guide donne une méthode simple pour l'estimer.")],
-   [("Can I pick up in Laval?", "Yes, free from 1 bag at 1355 boul. Le Corbusier, a few minutes from Montréal-North over the Pie-IX bridge."),
+   [("Can I pick up in Laval?", "No, we only offer delivery, with a 4-bag minimum."),
     ("How many bags does a garage need per month?", "Often 2 to 4 bags for a small garage. Our guide gives a simple way to estimate it.")])
 
 _p("ville-lachine", "Lachine", "montreal", SHOP,
@@ -234,9 +234,9 @@ _p("ville-ahuntsic", "Ahuntsic-Cartierville", "montreal", WHITE,
    "An Ahuntsic print shop taking 3 bags of white T-shirt rags for the presses and 1 coloured bag for upkeep",
    ["guide-peluches", "guide-solvants", "guide-vitres"],
    [("Quel chiffon pour une presse d'imprimerie?", "Le t-shirt blanc : il ne déteint pas et laisse peu de peluches sur les rouleaux et les plaques."),
-    ("Est-ce près de votre entrepôt?", "Oui, de l'autre côté de la rivière des Prairies. Le ramassage gratuit à Laval est une option dès 1 sac.")],
+    ("Est-ce près de votre entrepôt?", "Oui, de l'autre côté de la rivière des Prairies. Nous livrons, minimum 4 sacs.")],
    [("Which rag for a printing press?", "White T-shirt rags: they don't bleed and leave little lint on rollers and plates."),
-    ("Is it close to your warehouse?", "Yes, just across the Rivière des Prairies. Free pickup in Laval is an option from 1 bag.")])
+    ("Is it close to your warehouse?", "Yes, just across the Rivière des Prairies. We deliver, 4-bag minimum.")])
 
 _p("ville-centre-ville", "Ville-Marie (centre-ville)", "montreal", BAGS,
    "/chiffons-guenilles-centre-ville-montreal/", "/en/rags-downtown-montreal/", ["entretien", "restauration", "municipal"],
@@ -307,9 +307,9 @@ _p("ville-saint-hubert", "Saint-Hubert", "rive-sud", BAG,
    "A Saint-Hubert garage taking 2 coloured bags and 2 white bags",
    ["guide-garage-mois", "guide-teinture", "guide-deversement"],
    [("Saint-Hubert est-il livré?", "Oui, avec la zone Rive-Sud (codes postaux J3Y et J4T) : [feer] par commande, dès 4 sacs."),
-    ("Puis-je commander un seul sac?", "Pour la livraison sur la Rive-Sud, c'est 4 sacs minimum. Pour 1 à 3 sacs : ramassage gratuit à Laval.")],
+    ("Puis-je commander un seul sac?", "Non, c'est 4 sacs minimum par livraison. Vous pouvez mélanger les produits.")],
    [("Do you deliver to Saint-Hubert?", "Yes, with the South Shore zone (J3Y and J4T postal codes): [feer] per order, from 4 bags."),
-    ("Can I order a single bag?", "South Shore delivery starts at 4 bags. For 1 to 3 bags: free pickup in Laval.")])
+    ("Can I order a single bag?", "No, it's 4 bags minimum per delivery. You can mix products.")])
 
 _p("ville-chateauguay", "Châteauguay", "rive-sud", BAGS,
    "/chiffons-guenilles-chateauguay/", "/en/rags-chateauguay/", ["construction", "plomberie-cvac", "entretien"],

@@ -186,13 +186,13 @@ def _page(d):
         mn_en = "from 1 bag" if z["min_bags"] <= 1 else f"from {z['min_bags']} bags"
         out_fr = (" Pour une adresse hors de ces villes, <a href=\"{{home#devis}}\">contactez-nous</a>." if d.get("partial") else "")
         out_en = (" For an address outside these towns, <a href=\"{{home#devis}}\">contact us</a>." if d.get("partial") else "")
-        terms_fr = (f"Livraison {a_fr} : <b>{ff} par commande, {mn_fr}</b>, avant taxes. <a href=\"{{{{commander}}}}\">Commandez en ligne</a> et payez par PayPal ou carte, "
-                    f"ou choisissez le ramassage gratuit à Laval. Zone {zn_fr} : {z['fr']}.{out_fr}")
-        terms_en = (f"Delivery {a_en}: <b>{fe} per order, {mn_en}</b>, before tax. <a href=\"{{{{commander}}}}\">Order online</a> and pay with PayPal or card, "
-                    f"or choose free pickup in Laval. {zn_en} zone: {z['en']}.{out_en}")
+        terms_fr = (f"Livraison {a_fr} : <b>{ff} par commande, {mn_fr}</b>, avant taxes. <a href=\"{{{{commander}}}}\">Commandez en ligne</a> et payez par PayPal ou carte. "
+                    f"Zone {zn_fr} : {z['fr']}.{out_fr}")
+        terms_en = (f"Delivery {a_en}: <b>{fe} per order, {mn_en}</b>, before tax. <a href=\"{{{{commander}}}}\">Order online</a> and pay with PayPal or card. "
+                    f"{zn_en} zone: {z['en']}.{out_en}")
         fee_fr, fee_en = f"Livraison {ff} {mn_fr}.", f"Delivery {fe} {mn_en}."
-        cost_fr = f"{ff} par commande avant taxes, {mn_fr}, pour une adresse de la zone {zn_fr} ({z['fr']}). Le ramassage à Laval est gratuit." + out_fr
-        cost_en = f"{fe} per order before tax, {mn_en}, for an address in the {zn_en} zone ({z['en']}). Pickup in Laval is free." + out_en
+        cost_fr = f"{ff} par commande avant taxes, {mn_fr}, pour une adresse de la zone {zn_fr} ({z['fr']})." + out_fr
+        cost_en = f"{fe} per order before tax, {mn_en}, for an address in the {zn_en} zone ({z['en']})." + out_en
     elif "terms_fr" in d:
         terms_fr, terms_en = d["terms_fr"], d["terms_en"]
     elif core:

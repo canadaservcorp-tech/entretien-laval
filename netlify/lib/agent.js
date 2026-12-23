@@ -13,6 +13,8 @@ const BAG = { fr: 'sac de 25 lb (11,3 kg)', en: '25 lb (11.3 kg) bag' };
 // Published bulk terms (tools/content.py FAQ and llms.txt)
 const BULK = { quebec_min_bags: 40, distributor_min_bags: 50, distributor_price: { 'couleur': 31, 'blanc': 54 } };
 
+const MIN = Math.min(...CAT.zones.map(z => z.min_bags)); // smallest order: delivery only, no pickup
+
 const products = lang => Object.entries(CAT.products).map(([id, p]) => ({
   id, name: p['name_' + lang], price_per_bag: p.price, currency: 'CAD', unit: BAG[lang], available: p.available !== false,
   taxes: lang === 'en' ? 'plus GST 5 % and QST 9.975 %' : 'plus TPS 5 % et TVQ 9,975 %',
@@ -32,8 +34,8 @@ function about(lang) {
     order_online: SITE.order[lang],
     quote_form: SITE.quote[lang],
     how_to_buy: lang === 'en'
-      ? `1) recommend_rags for the client's use; 2) quote_order for the exact total (1 to ${CAT.max} bags in Greater Montréal, or pickup in Laval); 3) give the client the order link: the client enters their own details and pays. Larger orders, other regions or distributors: request_quote.`
-      : `1) recommend_rags selon l’usage du client ; 2) quote_order pour le total exact (1 à ${CAT.max} sacs dans le Grand Montréal, ou ramassage à Laval) ; 3) donnez au client le lien de commande : il entre ses coordonnées et paie lui-même. Grosses commandes, autres régions ou distributeurs : request_quote.`,
+      ? `1) recommend_rags for the client's use; 2) quote_order for the exact total (up to ${CAT.max} bags, minimum ${MIN} for delivery in Greater Montréal; delivery only, no pickup); 3) give the client the order link: the client enters their own details and pays. Larger orders, other regions or distributors: request_quote.`
+      : `1) recommend_rags selon l’usage du client ; 2) quote_order pour le total exact (jusqu’à ${CAT.max} sacs, minimum ${MIN} pour la livraison dans le Grand Montréal ; livraison seulement, pas de ramassage) ; 3) donnez au client le lien de commande : il entre ses coordonnées et paie lui-même. Grosses commandes, autres régions ou distributeurs : request_quote.`,
   };
 }
 
@@ -43,7 +45,7 @@ function delivery(lang) {
     zones: CAT.zones.map(z => ({ zone: z.name, fee_from: z.fee_min, fee_to: z.fee_max, currency: 'CAD', min_bags: z.min_bags })),
     fee_rule: CAT.fee_rule[lang],
     postal_codes: lang === 'en' ? 'Laval = H7; Montréal = other H codes; South and North Shore = listed J codes. quote_order checks a postal code.' : 'Laval = H7 ; Montréal = autres codes H ; Rive-Sud et Rive-Nord = codes J de la liste. quote_order vérifie un code postal.',
-    pickup: { where: CAT.pickup.address, fee: 0, min_bags: CAT.pickup.min_bags },
+    pickup: false,
     delay: SITE.days[lang],
     rest_of_quebec: lang === 'en'
       ? `From 1,000 lb (${BULK.quebec_min_bags} bags) per delivery; delivery fee depends on location (request_quote).`
@@ -114,8 +116,8 @@ function recommend(input = {}) {
     alternative: pick(white ? 'tshirt-couleur' : 'tshirt-blanc'),
     sector_page: sector ? { name: sector['name_' + lang], url: sector['url_' + lang] } : null,
     next_step: lang === 'en'
-      ? 'Call quote_order with the number of bags and the client’s postal code (or pickup) for the exact total and an order link.'
-      : 'Appelez quote_order avec le nombre de sacs et le code postal du client (ou ramassage) pour le total exact et un lien de commande.',
+      ? 'Call quote_order with the number of bags and the client’s postal code for the exact total and an order link.'
+      : 'Appelez quote_order avec le nombre de sacs et le code postal du client pour le total exact et un lien de commande.',
   };
 }
 
@@ -135,27 +137,23 @@ function quoteOrder(input = {}) {
   if (!lines.length) errors.push('lines: at least one product with qty >= 1');
   if (errors.length) return { ok: false, errors };
   const bags = lines.reduce((s, l) => s + l.qty, 0);
-  const pickup = input.pickup === true;
   const pc = str(input.postal_code, 7).toUpperCase().replace(/\s+/g, '');
   const bulk = lang === 'en'
-    ? `Online orders are 1 to ${CAT.max} bags. For ${bags} bags, use request_quote${bags >= BULK.distributor_min_bags ? ` (from ${BULK.distributor_min_bags} bags: $${BULK.distributor_price.couleur} coloured / $${BULK.distributor_price.blanc} white T-shirt)` : ''}.`
-    : `La commande en ligne va de 1 à ${CAT.max} sacs. Pour ${bags} sacs, utilisez request_quote${bags >= BULK.distributor_min_bags ? ` (dès ${BULK.distributor_min_bags} sacs : ${BULK.distributor_price.couleur} $ couleur / ${BULK.distributor_price.blanc} $ t-shirt blanc)` : ''}.`;
+    ? `Online orders are ${MIN} to ${CAT.max} bags. For ${bags} bags, use request_quote${bags >= BULK.distributor_min_bags ? ` (from ${BULK.distributor_min_bags} bags: $${BULK.distributor_price.couleur} coloured / $${BULK.distributor_price.blanc} white T-shirt)` : ''}.`
+    : `La commande en ligne va de ${MIN} à ${CAT.max} sacs. Pour ${bags} sacs, utilisez request_quote${bags >= BULK.distributor_min_bags ? ` (dès ${BULK.distributor_min_bags} sacs : ${BULK.distributor_price.couleur} $ couleur / ${BULK.distributor_price.blanc} $ t-shirt blanc)` : ''}.`;
   if (bags > CAT.max) return { ok: false, bags, use: 'request_quote', message: bulk };
-  let zone;
-  if (pickup) zone = CAT.pickup;
-  else {
-    if (!new RegExp(CAT.postal).test(pc.length === 6 ? pc.slice(0, 3) + ' ' + pc.slice(3) : pc)) return { ok: false, errors: ['postal_code: a Québec postal code (H… or J…) is needed, or pickup: true'] };
-    zone = zoneFor(pc);
-    if (!zone) return { ok: false, use: 'request_quote', message: lang === 'en' ? `${pc} is outside online delivery zones. Elsewhere in Québec: from ${BULK.quebec_min_bags} bags, fee by location (request_quote), or free pickup in Laval.` : `${pc} est hors des zones de livraison en ligne. Ailleurs au Québec : dès ${BULK.quebec_min_bags} sacs, frais selon l’emplacement (request_quote), ou ramassage gratuit à Laval.` };
-    if (bags < zone.min_bags) return { ok: false, use: 'quote_order', message: lang === 'en' ? `${zone.name}: minimum ${zone.min_bags} bags for delivery (or pickup in Laval).` : `${zone.name} : minimum ${zone.min_bags} sacs pour la livraison (ou ramassage à Laval).` };
-  }
+  if (input.pickup === true) return { ok: false, errors: [lang === 'en' ? 'Pickup is no longer offered: delivery only (give a postal_code).' : 'Le ramassage n’est plus offert : livraison seulement (donnez un postal_code).'] };
+  if (!new RegExp(CAT.postal).test(pc.length === 6 ? pc.slice(0, 3) + ' ' + pc.slice(3) : pc)) return { ok: false, errors: ['postal_code: a Québec postal code (H… or J…) is needed'] };
+  const zone = zoneFor(pc);
+  if (!zone) return { ok: false, use: 'request_quote', message: lang === 'en' ? `${pc} is outside online delivery zones. Elsewhere in Québec: from ${BULK.quebec_min_bags} bags, fee by location (request_quote).` : `${pc} est hors des zones de livraison en ligne. Ailleurs au Québec : dès ${BULK.quebec_min_bags} sacs, frais selon l’emplacement (request_quote).` };
+  if (bags < zone.min_bags) return { ok: false, use: 'quote_order', message: lang === 'en' ? `${zone.name}: minimum ${zone.min_bags} bags for delivery.` : `${zone.name} : minimum ${zone.min_bags} sacs pour la livraison.` };
   const t = totals(lines, zone);
   const q = new URLSearchParams(lines.map(l => [l.id, String(l.qty)]));
-  if (!pickup) q.set('code_postal', pc);
+  q.set('code_postal', pc);
   return {
     ok: true,
     lines: lines.map(l => ({ id: l.id, name: CAT.products[l.id]['name_' + lang], bags: l.qty, price_per_bag: CAT.products[l.id].price, subtotal: r2(CAT.products[l.id].price * l.qty) })),
-    delivery: { mode: pickup ? 'pickup' : 'delivery', zone: zone.name, fee: t.del, ...(pickup ? {} : { fee_note: lang === 'en' ? 'Estimated from the postal code. The order page recalculates it from the full address before payment.' : 'Estimé avec le code postal. La page de commande le recalcule avec l’adresse complète avant le paiement.' }), delay: pickup ? null : SITE.days[lang] },
+    delivery: { mode: 'delivery', zone: zone.name, fee: t.del, fee_note: lang === 'en' ? 'Estimated from the postal code. The order page recalculates it from the full address before payment.' : 'Estimé avec le code postal. La page de commande le recalcule avec l’adresse complète avant le paiement.', delay: SITE.days[lang] },
     totals: { goods: t.goods, delivery: t.del, gst: t.gst, qst: t.qst, total: t.total, currency: 'CAD' },
     order_link: `${SITE.order[lang]}?${q.toString()}`,
     next_step: lang === 'en'
@@ -209,11 +207,10 @@ const PIDS = Object.keys(CAT.products);
 const LANG_ONLY = { type: 'object', properties: { ...LANG } };
 const RECOMMEND_SCHEMA = { type: 'object', properties: { industry: { type: 'string', description: 'e.g. "garage", "body shop", "cleaning company".' }, use: { type: 'string', description: 'e.g. "oil and grease", "paint and varnish".' }, ...LANG } };
 const ORDER_SCHEMA = {
-  type: 'object', required: ['lines'],
+  type: 'object', required: ['lines', 'postal_code'],
   properties: {
     lines: { type: 'array', items: { type: 'object', required: ['id', 'qty'], properties: { id: { type: 'string', enum: PIDS }, qty: { type: 'integer', minimum: 1 } } }, description: 'Products and number of 25 lb bags.' },
     postal_code: { type: 'string', description: 'Delivery postal code in Québec, e.g. H7N 0G4.' },
-    pickup: { type: 'boolean', description: 'Free pickup in Laval instead of delivery.' },
     ...LANG,
   },
 };
@@ -231,9 +228,9 @@ const TOOLS = [
   { name: 'about', title: 'About Chiffons ÉCO', description: 'Who sells the rags, what they are, contact and how to buy.', inputSchema: LANG_ONLY, run: a => about(a.lang), readOnly: true },
   { name: 'supplier_profile', title: 'Supplier profile (procurement)', description: 'Supplier onboarding facts for a purchasing department or procurement agent: legal name, NEQ, GST/QST numbers, address, payment methods and terms, invoicing, minimums, lead time, UNSPSC code, catalogue (CSV/JSON) and printable supplier sheet.', inputSchema: LANG_ONLY, run: a => supplierProfile(a.lang), readOnly: true },
   { name: 'get_products', title: 'Products and prices', description: 'Recycled cotton rags (T-shirt, terry; white or coloured) per 25 lb bag, price before tax and availability.', inputSchema: LANG_ONLY, run: a => ({ products: products(L(a.lang)) }), readOnly: true },
-  { name: 'get_delivery', title: 'Delivery and pickup', description: 'Delivery zones, fees and minimums in Greater Montréal, pickup in Laval, rest of Québec, distributors in Canada, payment.', inputSchema: LANG_ONLY, run: a => delivery(a.lang), readOnly: true },
+  { name: 'get_delivery', title: 'Delivery', description: 'Delivery zones, fees and minimums in Greater Montréal (no pickup), rest of Québec, distributors in Canada, payment.', inputSchema: LANG_ONLY, run: a => delivery(a.lang), readOnly: true },
   { name: 'recommend_rags', title: 'Recommend rags', description: 'Which rag (white or coloured) for the client’s trade or use, with the matching page.', inputSchema: RECOMMEND_SCHEMA, run: a => recommend(a), readOnly: true },
-  { name: 'quote_order', title: 'Exact order total', description: 'Exact total (bags + delivery + GST + QST) for 1 to 10 bags delivered in Greater Montréal or picked up in Laval, and a pre-filled order link the client pays on.', inputSchema: ORDER_SCHEMA, run: a => quoteOrder(a), readOnly: true },
+  { name: 'quote_order', title: 'Exact order total', description: 'Exact total (bags + delivery + GST + QST) for 4 to 10 bags delivered in Greater Montréal, and a pre-filled order link the client pays on.', inputSchema: ORDER_SCHEMA, run: a => quoteOrder(a), readOnly: true },
   { name: 'request_quote', title: 'Request a quote', description: 'For more than 10 bags, other regions, distributors or Interac payment: send the client’s request (with consent); Entretien Laval replies by email.', inputSchema: QUOTE_SCHEMA, run: (a, meta) => requestQuote(a, meta), readOnly: false },
 ];
 

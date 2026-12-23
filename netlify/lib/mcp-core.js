@@ -20,7 +20,7 @@ const INSTRUCTIONS = 'Chiffons ÉCO (Entretien Laval) sells recycled cotton wipi
 // Resources: read-only data an agent can attach as context (same data as the read-only tools).
 const RESOURCES = [
   { uri: 'chiffons-eco://products', name: 'products', title: 'Products and prices', tool: 'get_products', description: 'Recycled cotton rags per 25 lb bag: price before tax (CAD) and availability.' },
-  { uri: 'chiffons-eco://delivery', name: 'delivery', title: 'Delivery zones and fees', tool: 'get_delivery', description: 'Delivery fees and minimums in Laval, Montréal, North and South Shore, pickup in Laval, rest of Québec, Canada.' },
+  { uri: 'chiffons-eco://delivery', name: 'delivery', title: 'Delivery zones and fees', tool: 'get_delivery', description: 'Delivery fees and minimums in Laval, Montréal, North and South Shore, rest of Québec, Canada.' },
   { uri: 'chiffons-eco://supplier-profile', name: 'supplier-profile', title: 'Supplier profile (procurement)', tool: 'supplier_profile', description: 'NEQ, GST/QST numbers, address, payment terms, minimums, lead time, UNSPSC 47131501, catalogue links.' },
   { uri: 'chiffons-eco://about', name: 'about', title: 'About Chiffons ÉCO', tool: 'about', description: 'Who sells the rags, contact and how to buy.' },
 ];
@@ -33,7 +33,7 @@ const PROMPTS = [
     arguments: [{ name: 'industry', description: 'Trade or use, e.g. garage, print shop, cleaning company, factory.', required: true },
       { name: 'postal_code', description: 'Delivery postal code in Québec, e.g. H7N 0G4.' }, { name: 'bags', description: 'Number of 25 lb bags.' }],
     text: a => `I need recycled wiping rags (guenilles) for ${a.industry || 'my business'}${a.postal_code ? `, delivered to ${a.postal_code}` : ''}${a.bags ? `, about ${a.bags} bags of 25 lb` : ''}. `
-      + 'Use the Chiffons ÉCO tools: recommend_rags to choose white or coloured, then quote_order for the exact total with delivery and taxes (1 to 10 bags), '
+      + 'Use the Chiffons ÉCO tools: recommend_rags to choose white or coloured, then quote_order for the exact total with delivery and taxes (4 to 10 bags), '
       + 'or request_quote with my consent for more bags or other regions. Do not invent prices.' },
   { name: 'supplier_onboarding', title: 'Set up Entretien Laval as a rag supplier',
     description: 'For purchasing departments and procurement agents: everything needed to add the vendor and compare prices.',

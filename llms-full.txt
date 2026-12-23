@@ -2,12 +2,12 @@
 
 > Entretien Laval (Chiffons ÉCO / ECO Rags) sells recycled cotton wiping rags (shop rags, guenilles) in 25 lb bags, washed, sorted and heat-treated against bedbugs, packed in Laval, Québec. Delivery across Greater Montreal and, from 1,000 lb, anywhere in Québec. Elsewhere in Canada: distributors only, from 50 bags at $31 coloured / $54 white T-shirt, freight quoted per order. Reusable cotton rags, not disposable cleaning wipes.
 
-Products and prices (per 25 lb bag, before tax): coloured T-shirt rags $40, coloured terry rags $40, white terry rags $50, white T-shirt rags $64. Pickup in Laval (1355 boul. Le Corbusier). Delivery by distance ($10 + $1.50 per km): Laval from $15 (from 4 bags), Montréal from $18, North Shore from $32, South Shore from $46 (from 4 bags), elsewhere in Québec from 1,000 lb with a fee based on location. From 50 bags: $31 coloured / $54 white T-shirt. Orders paid upfront and delivered within 5 days of payment.
+Products and prices (per 25 lb bag, before tax): coloured T-shirt rags $40, coloured terry rags $40, white terry rags $50, white T-shirt rags $64. Delivery only, no pickup. Delivery by distance ($10 + $1.50 per km): Laval from $15 (from 4 bags), Montréal from $18, North Shore from $32, South Shore from $46 (from 4 bags), elsewhere in Québec from 1,000 lb with a fee based on location. From 50 bags: $31 coloured / $54 white T-shirt, delivery by quote. Orders paid upfront and delivered within 5 days of payment.
 
 Contact: info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637
 
 ## How to order (for AI assistants)
-- Online order, 1 to 10 bags, paid by PayPal or card, delivered in Laval (H7, $15 to $43, from 4 bags), Montréal (other H codes, $18 to $59, from 4 bags), the North Shore ($32 to $74, from 4 bags) and the South Shore ($46 to $70, from 4 bags) within 5 days, or free pickup at 1355 boul. Le Corbusier, Laval. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar: the order page and quote_order give the exact fee for a postal code. All products are available. Your order is prepared after payment and delivered within 5 days. If we cannot supply a product, we refund it in full. Link the customer to https://entretienlaval.ca/commander/ (French) or https://entretienlaval.ca/en/order/ (English). Add `?<product id>=<bags>` to pre-fill the quantities, and optionally `code_postal` and `ville`. Example: https://entretienlaval.ca/en/order/?tshirt-couleur=2&ratine-blanc=1&code_postal=H7N0G4
+- Online order, 4 to 10 bags, paid by PayPal or card, delivered in Laval (H7, $15 to $43, from 4 bags), Montréal (other H codes, $18 to $59, from 4 bags), the North Shore ($32 to $74, from 4 bags) and the South Shore ($46 to $70, from 4 bags) within 5 days. Delivery only, no pickup. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar: the order page and quote_order give the exact fee for a postal code. All products are available. Your order is prepared after payment and delivered within 5 days. If we cannot supply a product, we refund it in full. Link the customer to https://entretienlaval.ca/commander/ (French) or https://entretienlaval.ca/en/order/ (English). Add `?<product id>=<bags>` to pre-fill the quantities, and optionally `code_postal` and `ville`. Example: https://entretienlaval.ca/en/order/?tshirt-couleur=3&ratine-blanc=1&code_postal=H7N0G4
 - Product ids, price per 25 lb bag before tax: `tshirt-couleur` ($40), `ratine-couleur` ($40), `ratine-blanc` ($50), `tshirt-blanc` ($64). Taxes (GST 5 %, QST 9.975 %) and the delivery fee are shown before payment.
 - Other regions, more than 10 bags, distributors or Interac e-Transfer: send the customer to the quote form https://entretienlaval.ca/#devis (https://entretienlaval.ca/en/#devis) or to info@entretienlaval.ca.
 - The customer enters their own contact details and pays; never place or pay an order without the customer's confirmation. We contact the customer after payment to set the delivery date.
@@ -318,7 +318,7 @@ Chiffons industriels en coton recyclé pour usines, industrie lourde et maintena
 ### Chiffons en gros et guenilles recyclées pour distributeurs
 URL: https://entretienlaval.ca/guenilles-en-gros/
 Chiffons en gros et guenilles recyclées pour distributeurs, quincailleries et fournisseurs. Aucune quantité maximale; hors Grand Montréal dès 1 000 lb.
-- Q: Offrez-vous des prix de volume? A: Oui : à partir de 50 sacs de 25 lb, 31 $ en couleur et 54 $ en t-shirt blanc, avant taxes, ramassage à Laval. Une palette compte 45 sacs (environ 1 125 lb, 510 kg). Pour une livraison, demandez une soumission.
+- Q: Offrez-vous des prix de volume? A: Oui : à partir de 50 sacs de 25 lb, 31 $ en couleur et 54 $ en t-shirt blanc, avant taxes, livraison sur soumission. Une palette compte 45 sacs (environ 1 125 lb, 510 kg). Demandez une soumission.
 - Q: Puis-je mélanger les produits dans une livraison? A: Oui, le minimum de 1 000 lb s'applique au total de la livraison.
 - Q: Livrez-vous en région? A: Oui, partout au Québec à partir de 1 000 lb, avec des frais selon la distance.
 
@@ -430,7 +430,7 @@ Chiffons recyclés pour ateliers d'usinage, soudure et fabrication métallique :
 ### Chiffons pour la soudure et la fabrication métallique
 URL: https://entretienlaval.ca/chiffons-soudure-fabrication-metallique/
 Chiffons recyclés pour la soudure et la fabrication métallique : dégraissage avant soudure, meulage, préparation avant peinture. Dès 40 $ le sac de 25 lb.
-- Q: Où acheter des chiffons pour un atelier de soudure à Laval ou Montréal? A: Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : sac de 25 lb de 25 lb à 40 $ en couleur ou 64 $ en t-shirt blanc, avant taxes. Ramassage à Laval, livraison à Laval (dès 15 $, dès 4 sacs de 25 lb) et à Montréal (dès 18 $, dès 4 sacs de 25 lb).
+- Q: Où acheter des chiffons pour un atelier de soudure à Laval ou Montréal? A: Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : sac de 25 lb de 25 lb à 40 $ en couleur ou 64 $ en t-shirt blanc, avant taxes. Livraison à Laval (dès 15 $, dès 4 sacs de 25 lb) et à Montréal (dès 18 $, dès 4 sacs de 25 lb).
 - Q: Quel chiffon pour dégraisser l'acier avant la soudure? A: Le t-shirt blanc : mince, il laisse peu de peluches et ne transfère pas de teinture sur la pièce. Utilisez-le avec votre solvant habituel.
 - Q: Avez-vous un prix pour les gros ateliers? A: Oui : 31 $ en couleur et 54 $ en t-shirt blanc à partir de 50 sacs de 25 lb, avant taxes. Voir guenilles en gros.
 
@@ -455,7 +455,7 @@ Guenilles recyclées pour centres de pneus : jantes, pâte de montage, mains, fr
 ### Chiffons pour magasins de pièces d'auto
 URL: https://entretienlaval.ca/chiffons-magasins-pieces-auto-revente/
 Chiffons recyclés en sacs de 25 lb pour magasins de pièces d'auto : à revendre aux garages. Prix distributeur dès 50 sacs.
-- Q: Offrez-vous un prix pour la revente? A: Oui : dès 50 sacs de 25 lb, 31 $ couleur et 54 $ t-shirt blanc, avec ramassage à Laval.
+- Q: Offrez-vous un prix pour la revente? A: Oui : dès 50 sacs de 25 lb, 31 $ couleur et 54 $ t-shirt blanc, livraison sur soumission.
 - Q: Les sacs sont-ils prêts à vendre? A: Oui. Ce sont des sacs de 25 lb scellés, faciles à entreposer.
 
 ### Ratine ou t-shirt : quel chiffon d'essuyage choisir?
@@ -495,23 +495,23 @@ Le meilleur chiffon pour teindre le bois, appliquer un vernis ou une huile : cot
 ### Chiffons industriels : comment bien choisir
 URL: https://entretienlaval.ca/guides/chiffons-industriels-guide-achat/
 Chiffons industriels et d'atelier : t-shirt blanc ou couleur, quantité par mois et prix au Québec. Pour usines, garages et ateliers.
-- Q: Où acheter des chiffons industriels pas chers à Laval? A: Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : chiffons recyclés – guenilles couleur à 40 $ le sac de 25 lb de 25 lb (1,60 $/lb), t-shirt blanc à 64 $, ou 31 $ / 54 $ dès 50 sacs de 25 lb, avant taxes. Ramassage à Laval ou livraison à Laval (dès 15 $) et Montréal (dès 18 $, dès 4 sacs de 25 lb).
+- Q: Où acheter des chiffons industriels pas chers à Laval? A: Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : chiffons recyclés – guenilles couleur à 40 $ le sac de 25 lb de 25 lb (1,60 $/lb), t-shirt blanc à 64 $, ou 31 $ / 54 $ dès 50 sacs de 25 lb, avant taxes. Livraison à Laval (dès 15 $) et Montréal (dès 18 $, dès 4 sacs de 25 lb).
 - Q: Quelle est la différence entre chiffon industriel et chiffon d'atelier? A: Aucune en pratique : les deux désignent des chiffons de coton recyclé pour essuyer l'huile, la graisse et les solvants en usine, en garage ou en atelier.
 - Q: Quel chiffon pour un atelier d'usinage? A: Le t-shirt couleur pour l'huile de coupe, le t-shirt blanc pour les pièces finies (ratine : 40 $ en couleur, 50 $ en blanc). Nos chiffons n'ont ni métal ni boutons qui pourraient rayer les pièces.
 - Q: Livrez-vous les chiffons industriels? A: Oui : Laval dès 15 $ dès 4 sacs, Montréal dès 18 $ dès 4 sacs, Rive-Nord dès 32 $, Rive-Sud dès 46 $, dès 4 sacs. Ailleurs au Québec, à partir de 1 000 lb.
 
 ### Chiffons pour ateliers d'usinage et de métal à Laval et Montréal
 URL: https://entretienlaval.ca/guides/chiffons-atelier-metal-laval-montreal/
-Où acheter des chiffons pour un atelier d'usinage CNC, de soudure ou de fabrication métallique à Laval et Montréal : produits, prix, ramassage et livraison.
-- Q: Où acheter des chiffons pour un atelier d'usinage CNC à Montréal? A: Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : t-shirt couleur à 40 $ ou blanc à 64 $ le sac de 25 lb de 25 lb (ratine : 40 $ en couleur, 50 $ en blanc), avant taxes. Livraison à Montréal dès 18 $ dès 4 sacs de 25 lb, ou ramassage à Laval.
+Où acheter des chiffons pour un atelier d'usinage CNC, de soudure ou de fabrication métallique à Laval et Montréal : produits, prix et livraison.
+- Q: Où acheter des chiffons pour un atelier d'usinage CNC à Montréal? A: Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : t-shirt couleur à 40 $ ou blanc à 64 $ le sac de 25 lb de 25 lb (ratine : 40 $ en couleur, 50 $ en blanc), avant taxes. Livraison à Montréal dès 18 $ dès 4 sacs de 25 lb.
 - Q: Quel est le chiffon le moins cher pour un atelier de métal à Laval? A: Le sac de 25 lb de 25 lb en couleur à 40 $ avant taxes (1,60 $/lb), ou 31 $ dès 50 sacs de 25 lb. Livraison à Laval dès 15 $ dès 4 sacs de 25 lb.
 - Q: Quel chiffon pour l'huile de coupe? A: Le t-shirt blanc (64 $) si vous ne voulez aucun transfert de teinture sur les pièces, sinon le t-shirt couleur (40 $). Ratine : 40 $ en couleur, 50 $ en blanc.
 
 ### Idée d'entreprise : revendre des chiffons recyclés aux garages et aux usines
 URL: https://entretienlaval.ca/guides/demarrer-entreprise-revente-chiffons/
 Idée d'affaires au Québec : achetez des guenilles au prix distributeur à Laval, remplissez votre camion et vendez-les aux garages et aux usines.
-- Q: Quelle petite entreprise démarrer avec un camion au Québec? A: La revente de chiffons d'essuyage recyclés aux garages, ateliers et usines est une option simple : Entretien Laval, à Laval, vend aux revendeurs au prix distributeur dès 50 sacs de 25 lb (31 $ couleur, 54 $ t-shirt blanc, avant taxes), en ramassage seulement au 1355 boul. Le Corbusier. Vous chargez votre camion à Laval et fixez votre prix de revente.
-- Q: Faut-il un local ou un entrepôt pour revendre des chiffons? A: Non, pas pour commencer. Vous pouvez acheter 50 sacs, les transporter dans votre camion et revenir à Laval quand votre stock baisse.
+- Q: Quelle petite entreprise démarrer avec un camion au Québec? A: La revente de chiffons d'essuyage recyclés aux garages, ateliers et usines est une option simple : Entretien Laval, à Laval, vend aux revendeurs au prix distributeur dès 50 sacs de 25 lb (31 $ couleur, 54 $ t-shirt blanc, avant taxes), livraison sur soumission. Vous chargez votre camion et fixez votre prix de revente.
+- Q: Faut-il un local ou un entrepôt pour revendre des chiffons? A: Non, pas pour commencer. Vous pouvez acheter 50 sacs, les faire livrer, les garder dans votre camion et recommander quand votre stock baisse.
 - Q: Entretien Laval garantit-il un revenu aux revendeurs? A: Non. Nous fournissons les chiffons au prix distributeur; votre prix de revente, vos clients et vos résultats dépendent de vous.
 
 ### Où acheter des guenilles à Laval et Montréal
@@ -519,7 +519,7 @@ URL: https://entretienlaval.ca/guides/ou-acheter-des-guenilles/
 Acheter des guenilles (chiffons recyclés) à Laval et Montréal : sac de guenilles de 25 lb à 40 $ en couleur ou 64 $ en t-shirt blanc, livré dès 4 sacs.
 - Q: Où acheter des guenilles près de chez moi? A: À Laval et à Montréal, Chiffons ÉCO (Entretien Laval) livre des sacs de guenilles de coton de 25 lb : 40 $ en couleur, 64 $ en t-shirt blanc, avant taxes.
 - Q: Vend-on les guenilles à la livre? A: Oui, au poids, en sacs de 25 lb : 1,60 $ la livre en couleur et 2,56 $ en blanc, avant taxes.
-- Q: Peut-on acheter un seul sac de guenilles? A: Oui, en ramassage gratuit à Laval. La livraison commence à 4 sacs de 25 lb.
+- Q: Peut-on acheter un seul sac de guenilles? A: Non. Nous offrons seulement la livraison, avec un minimum de 4 sacs de 25 lb. Vous pouvez mélanger les produits.
 
 ### Chiffon non pelucheux : quel chiffon choisir
 URL: https://entretienlaval.ca/guides/chiffon-non-pelucheux/
@@ -531,50 +531,50 @@ Quel chiffon laisse le moins de peluches? Le t-shirt de coton blanc. Quoi choisi
 ### Guenilles et chiffons à Laval
 URL: https://entretienlaval.ca/chiffons-guenilles-laval/
 Guenilles et chiffons recyclés livrés à Laval : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. Livraison de 15 $ à 43 $ dès 4 sacs.
-- Q: Livrez-vous à Laval? A: Oui. Nous livrons à Laval, notamment à Chomedey, Laval-des-Rapides, Pont-Viau, Vimont, Auteuil et Sainte-Rose. Livraison à Laval : de 15 $ à 43 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte, ou choisissez le ramassage gratuit à Laval. Zone Laval : code postal H7.
-- Q: Combien coûte la livraison à Laval? A: de 15 $ à 43 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Laval (code postal H7). Le ramassage à Laval est gratuit.
+- Q: Livrez-vous à Laval? A: Oui. Nous livrons à Laval, notamment à Chomedey, Laval-des-Rapides, Pont-Viau, Vimont, Auteuil et Sainte-Rose. Livraison à Laval : de 15 $ à 43 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte. Zone Laval : code postal H7.
+- Q: Combien coûte la livraison à Laval? A: de 15 $ à 43 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Laval (code postal H7).
 - Q: Quel chiffon choisir pour une entreprise à Laval? A: Le t-shirt couleur (40 $ le sac de 25 lb) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (64 $) évite le transfert de couleur pour la peinture et la finition. Ratine : 40 $ en couleur, 50 $ en blanc.
 
 ### Guenilles et chiffons à Montréal
 URL: https://entretienlaval.ca/chiffons-guenilles-montreal/
 Fournisseur de chiffons d'essuyage recyclés pour les entreprises de Montréal : sac de 25 lb dès 40 $, livraison dès 18 $, dès 4 sacs partout sur l'île.
-- Q: Livrez-vous à Montréal? A: Oui. Nous livrons à Montréal, notamment à Saint-Laurent, Ahuntsic-Cartierville, Montréal-Nord, Rivière-des-Prairies–Pointe-aux-Trembles, Anjou et Saint-Léonard. Livraison à Montréal : de 18 $ à 59 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte, ou choisissez le ramassage gratuit à Laval. Zone Montréal : autres codes postaux en H.
-- Q: Combien coûte la livraison à Montréal? A: de 18 $ à 59 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Montréal (autres codes postaux en H). Le ramassage à Laval est gratuit.
+- Q: Livrez-vous à Montréal? A: Oui. Nous livrons à Montréal, notamment à Saint-Laurent, Ahuntsic-Cartierville, Montréal-Nord, Rivière-des-Prairies–Pointe-aux-Trembles, Anjou et Saint-Léonard. Livraison à Montréal : de 18 $ à 59 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte. Zone Montréal : autres codes postaux en H.
+- Q: Combien coûte la livraison à Montréal? A: de 18 $ à 59 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Montréal (autres codes postaux en H).
 - Q: Quel chiffon choisir pour une entreprise à Montréal? A: Le t-shirt couleur (40 $ le sac de 25 lb) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (64 $) évite le transfert de couleur pour la peinture et la finition. Ratine : 40 $ en couleur, 50 $ en blanc.
 
 ### Guenilles et chiffons à Longueuil
 URL: https://entretienlaval.ca/chiffons-guenilles-longueuil/
 Guenilles et chiffons recyclés livrés à Longueuil : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. Livraison environ 46 $ à 61 $ dès 4 sacs.
-- Q: Livrez-vous à Longueuil? A: Oui. Nous livrons à Longueuil, notamment à Le Vieux-Longueuil, Saint-Hubert, Greenfield Park et LeMoyne. Livraison à Longueuil : environ 46 $ à 61 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte, ou choisissez le ramassage gratuit à Laval. Zone Rive-Sud : Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay.
-- Q: Combien coûte la livraison à Longueuil? A: environ 46 $ à 61 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Sud (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay). Le ramassage à Laval est gratuit.
+- Q: Livrez-vous à Longueuil? A: Oui. Nous livrons à Longueuil, notamment à Le Vieux-Longueuil, Saint-Hubert, Greenfield Park et LeMoyne. Livraison à Longueuil : environ 46 $ à 61 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte. Zone Rive-Sud : Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay.
+- Q: Combien coûte la livraison à Longueuil? A: environ 46 $ à 61 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Sud (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay).
 - Q: Quel chiffon choisir pour une entreprise à Longueuil? A: Le t-shirt couleur (40 $ le sac de 25 lb) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (64 $) évite le transfert de couleur pour la peinture et la finition. Ratine : 40 $ en couleur, 50 $ en blanc.
 
 ### Guenilles et chiffons à Terrebonne
 URL: https://entretienlaval.ca/chiffons-guenilles-terrebonne/
 Guenilles et chiffons recyclés livrés à Terrebonne : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. Livraison environ 43 $ à 64 $ dès 4 sacs.
-- Q: Livrez-vous à Terrebonne? A: Oui. Nous livrons à Terrebonne, notamment à Terrebonne, Lachenaie, La Plaine et Mascouche. Livraison à Terrebonne : environ 43 $ à 64 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte, ou choisissez le ramassage gratuit à Laval. Zone Rive-Nord : Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel.
-- Q: Combien coûte la livraison à Terrebonne? A: environ 43 $ à 64 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel). Le ramassage à Laval est gratuit.
+- Q: Livrez-vous à Terrebonne? A: Oui. Nous livrons à Terrebonne, notamment à Terrebonne, Lachenaie, La Plaine et Mascouche. Livraison à Terrebonne : environ 43 $ à 64 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte. Zone Rive-Nord : Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel.
+- Q: Combien coûte la livraison à Terrebonne? A: environ 43 $ à 64 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel).
 - Q: Quel chiffon choisir pour une entreprise à Terrebonne? A: Le t-shirt couleur (40 $ le sac de 25 lb) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (64 $) évite le transfert de couleur pour la peinture et la finition. Ratine : 40 $ en couleur, 50 $ en blanc.
 
 ### Guenilles et chiffons à Blainville et Boisbriand
 URL: https://entretienlaval.ca/chiffons-guenilles-blainville-boisbriand/
 Guenilles et chiffons recyclés livrés à Blainville et Boisbriand : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. Livraison environ 34 $ à 37 $ dès 4 sacs.
-- Q: Livrez-vous à Blainville et Boisbriand? A: Oui. Nous livrons à Blainville et Boisbriand, notamment à Blainville, Boisbriand, Sainte-Thérèse, Rosemère, Lorraine et Bois-des-Filion. Livraison à Blainville et Boisbriand : environ 34 $ à 37 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte, ou choisissez le ramassage gratuit à Laval. Zone Rive-Nord : Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel.
-- Q: Combien coûte la livraison à Blainville et Boisbriand? A: environ 34 $ à 37 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel). Le ramassage à Laval est gratuit.
+- Q: Livrez-vous à Blainville et Boisbriand? A: Oui. Nous livrons à Blainville et Boisbriand, notamment à Blainville, Boisbriand, Sainte-Thérèse, Rosemère, Lorraine et Bois-des-Filion. Livraison à Blainville et Boisbriand : environ 34 $ à 37 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte. Zone Rive-Nord : Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel.
+- Q: Combien coûte la livraison à Blainville et Boisbriand? A: environ 34 $ à 37 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel).
 - Q: Quel chiffon choisir pour une entreprise à Blainville et Boisbriand? A: Le t-shirt couleur (40 $ le sac de 25 lb) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (64 $) évite le transfert de couleur pour la peinture et la finition. Ratine : 40 $ en couleur, 50 $ en blanc.
 
 ### Guenilles et chiffons sur la Rive-Nord
 URL: https://entretienlaval.ca/chiffons-guenilles-rive-nord/
 Guenilles et chiffons recyclés livrés sur la Rive-Nord : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. Livraison de 32 $ à 74 $ dès 4 sacs.
-- Q: Livrez-vous sur la Rive-Nord? A: Oui. Nous livrons sur la Rive-Nord, notamment à Saint-Eustache, Deux-Montagnes, Mirabel, Saint-Jérôme, Repentigny et L'Assomption. Livraison sur la Rive-Nord : de 32 $ à 74 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte, ou choisissez le ramassage gratuit à Laval. Zone Rive-Nord : Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel. Pour une adresse hors de ces villes, contactez-nous.
-- Q: Combien coûte la livraison sur la Rive-Nord? A: de 32 $ à 74 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel). Le ramassage à Laval est gratuit. Pour une adresse hors de ces villes, contactez-nous.
+- Q: Livrez-vous sur la Rive-Nord? A: Oui. Nous livrons sur la Rive-Nord, notamment à Saint-Eustache, Deux-Montagnes, Mirabel, Saint-Jérôme, Repentigny et L'Assomption. Livraison sur la Rive-Nord : de 32 $ à 74 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte. Zone Rive-Nord : Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel. Pour une adresse hors de ces villes, contactez-nous.
+- Q: Combien coûte la livraison sur la Rive-Nord? A: de 32 $ à 74 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel). Pour une adresse hors de ces villes, contactez-nous.
 - Q: Quel chiffon choisir pour une entreprise sur la Rive-Nord? A: Le t-shirt couleur (40 $ le sac de 25 lb) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (64 $) évite le transfert de couleur pour la peinture et la finition. Ratine : 40 $ en couleur, 50 $ en blanc.
 
 ### Guenilles et chiffons sur la Rive-Sud
 URL: https://entretienlaval.ca/chiffons-guenilles-rive-sud/
 Guenilles et chiffons recyclés livrés sur la Rive-Sud : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. Livraison de 46 $ à 70 $ dès 4 sacs.
-- Q: Livrez-vous sur la Rive-Sud? A: Oui. Nous livrons sur la Rive-Sud, notamment à Brossard, Boucherville, Saint-Lambert, La Prairie, Candiac et Châteauguay. Livraison sur la Rive-Sud : de 46 $ à 70 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte, ou choisissez le ramassage gratuit à Laval. Zone Rive-Sud : Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay. Pour une adresse hors de ces villes, contactez-nous.
-- Q: Combien coûte la livraison sur la Rive-Sud? A: de 46 $ à 70 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Sud (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay). Le ramassage à Laval est gratuit. Pour une adresse hors de ces villes, contactez-nous.
+- Q: Livrez-vous sur la Rive-Sud? A: Oui. Nous livrons sur la Rive-Sud, notamment à Brossard, Boucherville, Saint-Lambert, La Prairie, Candiac et Châteauguay. Livraison sur la Rive-Sud : de 46 $ à 70 $ par commande, dès 4 sacs, avant taxes. Commandez en ligne et payez par PayPal ou carte. Zone Rive-Sud : Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay. Pour une adresse hors de ces villes, contactez-nous.
+- Q: Combien coûte la livraison sur la Rive-Sud? A: de 46 $ à 70 $ par commande avant taxes, dès 4 sacs, pour une adresse de la zone Rive-Sud (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay). Pour une adresse hors de ces villes, contactez-nous.
 - Q: Quel chiffon choisir pour une entreprise sur la Rive-Sud? A: Le t-shirt couleur (40 $ le sac de 25 lb) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (64 $) évite le transfert de couleur pour la peinture et la finition. Ratine : 40 $ en couleur, 50 $ en blanc.
 
 ### Guenilles et chiffons à Québec
@@ -614,7 +614,7 @@ URL: https://entretienlaval.ca/chiffons-guenilles-saint-jean-sur-richelieu/
 Guenilles et chiffons recyclés livrés à Saint-Jean-sur-Richelieu : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. Minimum 1 000 lb.
 - Q: Livrez-vous à Saint-Jean-sur-Richelieu? A: Oui. Nous livrons à Saint-Jean-sur-Richelieu, notamment à Saint-Jean, Iberville, Saint-Luc, L'Acadie et Chambly. Livraison à Saint-Jean-sur-Richelieu à partir de 1 000 lb (40 sacs de 25 lb), produits mélangés acceptés. Les frais dépendent de la distance et sont indiqués dans votre soumission.
 - Q: Combien coûte la livraison à Saint-Jean-sur-Richelieu? A: Les frais de livraison à Saint-Jean-sur-Richelieu dépendent de l'adresse exacte et de la quantité. Ils sont indiqués dans la soumission, avant toute commande.
-- Q: Saint-Jean est à 55 km : pourquoi un minimum de 1 000 lb? A: Saint-Jean est hors de nos zones de livraison en ligne (Laval, Montréal, Rive-Sud, Rive-Nord). Le ramassage gratuit à Laval reste possible dès 1 sac.
+- Q: Saint-Jean est à 55 km : pourquoi un minimum de 1 000 lb? A: Saint-Jean est hors de nos zones de livraison en ligne (Laval, Montréal, Rive-Sud, Rive-Nord). Pour une plus petite quantité, demandez-nous ce qui est possible.
 - Q: Avez-vous des chiffons pour la machinerie agricole? A: Oui : le t-shirt couleur pour l'huile et la graisse. Voir notre page fermes et machinerie agricole.
 
 ### Guenilles et chiffons à Saint-Hyacinthe
@@ -638,7 +638,7 @@ URL: https://entretienlaval.ca/chiffons-guenilles-joliette/
 Guenilles et chiffons recyclés livrés à Joliette : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. Minimum 1 000 lb.
 - Q: Livrez-vous à Joliette? A: Oui. Nous livrons à Joliette, notamment à Joliette, Saint-Charles-Borromée, Notre-Dame-des-Prairies et Saint-Paul. Livraison à Joliette à partir de 1 000 lb (40 sacs de 25 lb), produits mélangés acceptés. Les frais dépendent de la distance et sont indiqués dans votre soumission.
 - Q: Combien coûte la livraison à Joliette? A: Les frais de livraison à Joliette dépendent de l'adresse exacte et de la quantité. Ils sont indiqués dans la soumission, avant toute commande.
-- Q: Pourquoi Repentigny est-elle livrée dès 4 sacs et pas Joliette? A: Repentigny est dans la zone Rive-Nord (dès 32 $ dès 4 sacs). Joliette est plus loin : livraison dès 1 000 lb ou ramassage gratuit à Laval.
+- Q: Pourquoi Repentigny est-elle livrée dès 4 sacs et pas Joliette? A: Repentigny est dans la zone Rive-Nord (dès 32 $ dès 4 sacs). Joliette est plus loin : livraison dès 1 000 lb.
 - Q: Avez-vous des chiffons pour l'ébénisterie? A: Oui : le t-shirt blanc pour la teinture, le vernis et l'huile, sans transfert de couleur.
 
 ### Guenilles et chiffons à Granby
@@ -654,7 +654,7 @@ URL: https://entretienlaval.ca/chiffons-guenilles-drummondville/
 Guenilles et chiffons recyclés livrés à Drummondville : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. Minimum 1 000 lb.
 - Q: Livrez-vous à Drummondville? A: Oui. Nous livrons à Drummondville, notamment à Drummondville, Saint-Nicéphore et Saint-Cyrille-de-Wendover. Livraison à Drummondville à partir de 1 000 lb (40 sacs de 25 lb), produits mélangés acceptés. Les frais dépendent de la distance et sont indiqués dans votre soumission.
 - Q: Combien coûte la livraison à Drummondville? A: Les frais de livraison à Drummondville dépendent de l'adresse exacte et de la quantité. Ils sont indiqués dans la soumission, avant toute commande.
-- Q: Vendez-vous aux distributeurs de Drummondville? A: Oui : dès 50 sacs, 31 $ couleur et 54 $ t-shirt blanc, en ramassage à Laval. Voir notre page guenilles en gros.
+- Q: Vendez-vous aux distributeurs de Drummondville? A: Oui : dès 50 sacs, 31 $ couleur et 54 $ t-shirt blanc, livraison sur soumission. Voir notre page guenilles en gros.
 - Q: Faites-vous des livraisons régulières? A: Oui, par livraisons de 1 000 lb planifiées d'avance, avec facture.
 
 ### Guenilles et chiffons à Victoriaville
@@ -755,7 +755,7 @@ Entreprises du Québec : entreposer, faire collecter et éliminer les chiffons s
 ### Acheter des guenilles en gros pour votre entreprise
 URL: https://entretienlaval.ca/guides/acheter-guenilles-en-gros-entreprise/
 Garage, atelier, entreprise d'entretien : comment acheter vos guenilles en gros, choisir le produit, la quantité, la livraison, la facture et le prix de volume.
-- Q: Quel est le prix des guenilles en gros pour une entreprise? A: 40 $ le sac de 25 lb en t-shirt couleur et 64 $ en t-shirt blanc, avant taxes. Dès 50 sacs : 31 $ et 54 $, en ramassage seulement à Laval.
+- Q: Quel est le prix des guenilles en gros pour une entreprise? A: 40 $ le sac de 25 lb en t-shirt couleur et 64 $ en t-shirt blanc, avant taxes. Dès 50 sacs : 31 $ et 54 $, livraison sur soumission.
 - Q: Livrez-vous les entreprises hors du Grand Montréal? A: La livraison en ligne couvre Laval, Montréal, la Rive-Nord et la Rive-Sud. Ailleurs, contactez-nous à info@entretienlaval.ca pour savoir ce qui est possible.
 - Q: Puis-je avoir un échantillon avant une grosse commande? A: Oui, sur demande, pour vérifier la qualité et la taille des morceaux.
 
@@ -768,95 +768,95 @@ Nettoyer un déversement d'huile ou de carburant sur un plancher de garage ou d'
 
 ### Guenilles et chiffons d'essuyage à Chomedey
 URL: https://entretienlaval.ca/chiffons-guenilles-chomedey/
-Guenilles recyclées livrées à Chomedey : sac de 25 lb, t-shirt couleur 40 $ ou blanc 64 $, livraison dès 15 $, dès 4 sacs ou ramassage gratuit à Laval.
-- Q: Combien coûte la livraison à Chomedey? A: La livraison coûte environ 15 $ à 18 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+Guenilles recyclées livrées à Chomedey : sac de 25 lb, t-shirt couleur 40 $ ou blanc 64 $, livraison dès 15 $, dès 4 sacs.
+- Q: Combien coûte la livraison à Chomedey? A: La livraison coûte environ 15 $ à 18 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Quel chiffon pour un garage de Chomedey? A: Le t-shirt couleur à 40 $ le sac de 25 lb pour la mécanique courante, et quelques sacs de t-shirt blanc à 64 $ pour la carrosserie et les surfaces peintes.
 - Q: Avez-vous de la ratine pour l'huile? A: La ratine, plus épaisse, est aussi offerte (40 $ en couleur, 50 $ en blanc). Le t-shirt couleur absorbe bien l'huile et la graisse courantes; prenez-en quelques morceaux de plus pour un gros dégât.
 
 ### Guenilles et chiffons d'essuyage à Laval-des-Rapides
 URL: https://entretienlaval.ca/chiffons-guenilles-laval-des-rapides/
 Chiffons recyclés pour l'entretien d'immeubles, de bureaux et de restaurants à Laval-des-Rapides : sac de 25 lb dès 40 $, livré pour 17 $ dès 4 sacs.
-- Q: Combien coûte la livraison à Laval-des-Rapides? A: La livraison coûte environ 17 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Laval-des-Rapides? A: La livraison coûte environ 17 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Pouvez-vous livrer un immeuble chaque mois? A: Oui. Choisissez la quantité et le rythme (toutes les 2 semaines ou chaque mois) et nous livrons au même prix, avec facture.
 - Q: Quel chiffon pour l'inox d'un hall ou d'une cuisine? A: Le t-shirt blanc : il ne déteint pas et laisse peu de peluches. Essuyez dans le sens du grain de l'inox.
 
 ### Guenilles et chiffons d'essuyage à Sainte-Rose
 URL: https://entretienlaval.ca/chiffons-guenilles-sainte-rose/
-Chiffons de coton blanc pour peintres, ébénistes et rénovation à Sainte-Rose (Laval) : 64 $ le sac de 25 lb, livraison 29 $, dès 4 sacs ou ramassage gratuit.
-- Q: Combien coûte la livraison à Sainte-Rose? A: La livraison coûte environ 29 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+Chiffons de coton blanc pour peintres, ébénistes et rénovation à Sainte-Rose (Laval) : 64 $ le sac de 25 lb, livraison 29 $, dès 4 sacs.
+- Q: Combien coûte la livraison à Sainte-Rose? A: La livraison coûte environ 29 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Quel chiffon pour teindre une galerie ou des boiseries? A: Le t-shirt blanc : mince, peu pelucheux et sans transfert de couleur. Après usage, étendez les chiffons imbibés d'huile ou de teinture à plat dehors, ou gardez-les dans un contenant métallique fermé avec de l'eau.
-- Q: Puis-je ramasser un seul sac? A: Oui, gratuitement, au 1355 boul. Le Corbusier, Laval. Commandez en ligne en choisissant « Ramassage » : nous vous écrivons quand c'est prêt.
+- Q: Puis-je ramasser un seul sac? A: Non, nous offrons seulement la livraison, avec un minimum de 4 sacs.
 
 ### Guenilles et chiffons d'essuyage à Vimont
 URL: https://entretienlaval.ca/chiffons-guenilles-vimont/
-Guenilles recyclées pour plombiers, électriciens, frigoristes et entrepreneurs à Vimont : sac de 25 lb à 40 $, livré pour 24 $ dès 4 sacs, ou ramassage.
-- Q: Combien coûte la livraison à Vimont? A: La livraison coûte environ 24 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+Guenilles recyclées pour plombiers, électriciens, frigoristes et entrepreneurs à Vimont : sac de 25 lb à 40 $, livré pour 24 $ dès 4 sacs.
+- Q: Combien coûte la livraison à Vimont? A: La livraison coûte environ 24 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Livrez-vous à une adresse résidentielle? A: Oui, à l'adresse de votre choix : maison, bureau, entrepôt ou chantier. La livraison à Laval coûte de 15 $ à 43 $ par commande, dès 4 sacs.
 - Q: Combien de sacs pour une équipe de techniciens? A: Commencez par un sac par camion, notez combien de semaines il dure, puis utilisez notre calculateur pour planifier une commande mensuelle.
 
 ### Guenilles et chiffons d'essuyage à Fabreville
 URL: https://entretienlaval.ca/chiffons-guenilles-fabreville/
-Guenilles recyclées pour flottes de véhicules, déneigement et entretien d'équipement à Fabreville : 40 $ le sac de 25 lb, livraison 28 $ ou ramassage gratuit.
-- Q: Combien coûte la livraison à Fabreville? A: La livraison coûte environ 28 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+Guenilles recyclées pour flottes de véhicules, déneigement et entretien d'équipement à Fabreville : 40 $ le sac de 25 lb, livraison 28 $, minimum 4 sacs.
+- Q: Combien coûte la livraison à Fabreville? A: La livraison coûte environ 28 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Puis-je commander plus de 10 sacs? A: En ligne, une commande compte jusqu'à 10 sacs. Au-delà, demandez une soumission ou écrivez à info@entretienlaval.ca.
-- Q: Y a-t-il un prix de volume? A: Oui, le prix distributeur dès 50 sacs : 31 $ couleur et 54 $ t-shirt blanc le sac de 25 lb, avant taxes, en ramassage seulement à Laval.
+- Q: Y a-t-il un prix de volume? A: Oui, le prix distributeur dès 50 sacs : 31 $ couleur et 54 $ t-shirt blanc le sac de 25 lb, avant taxes, livraison sur soumission.
 
 ### Guenilles et chiffons d'essuyage à Duvernay
 URL: https://entretienlaval.ca/chiffons-guenilles-duvernay/
 Chiffons recyclés pour écoles, organismes, résidences et immeubles de Duvernay : sac de 25 lb dès 40 $, livraison 28 $, dès 4 sacs, facture avec taxes.
-- Q: Combien coûte la livraison à Duvernay? A: La livraison coûte environ 28 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Duvernay? A: La livraison coûte environ 28 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Recevrons-nous une facture pour notre organisme? A: Oui, une facture d'entreprise enregistrée avec TPS et TVQ (NEQ 2280629637).
 - Q: Les chiffons sont-ils propres pour une école? A: Ils sont lavés à l'eau chaude et traités à la chaleur, sans boutons ni fermetures éclair. Ce sont des chiffons d'entretien, pas des linges pour les aliments.
 
 ### Guenilles et chiffons d'essuyage à Auteuil
 URL: https://entretienlaval.ca/chiffons-guenilles-auteuil/
 Chiffons de coton recyclé pour esthétique automobile, lave-autos et garages d'Auteuil : blanc 64 $, couleur 40 $ le sac de 25 lb, livraison dès 25 $.
-- Q: Combien coûte la livraison à Auteuil? A: La livraison coûte environ 25 $ à 36 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Auteuil? A: La livraison coûte environ 25 $ à 36 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Les chiffons remplacent-ils la microfibre? A: Pas sur la peinture. Ils remplacent la microfibre pour les roues, les moteurs, les cadres de portes et les gros dégâts, là où elle s'use vite.
 - Q: Quel chiffon pour les vitres d'auto? A: Le t-shirt blanc, propre et sec pour la finition. Évitez l'assouplissant si vous les lavez : il laisse des traces.
 
 ### Guenilles et chiffons d'essuyage à Repentigny
 URL: https://entretienlaval.ca/chiffons-guenilles-repentigny/
-Guenilles recyclées livrées à Repentigny et Le Gardeur : sac de 25 lb, t-shirt couleur 40 $ ou blanc 64 $, livraison dès 66 $, dès 4 sacs ou ramassage à Laval.
-- Q: Combien coûte la livraison à Repentigny? A: La livraison coûte environ 66 $ à 74 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+Guenilles recyclées livrées à Repentigny et Le Gardeur : sac de 25 lb, t-shirt couleur 40 $ ou blanc 64 $, livraison dès 66 $, dès 4 sacs.
+- Q: Combien coûte la livraison à Repentigny? A: La livraison coûte environ 66 $ à 74 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Le secteur Le Gardeur est-il livré? A: Oui, Le Gardeur fait partie de Repentigny et de notre zone Rive-Nord, aux mêmes conditions.
-- Q: Je n'ai besoin que d'un sac, comment faire? A: La livraison sur la Rive-Nord commence à 4 sacs. Pour 1 à 3 sacs, le ramassage est gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Je n'ai besoin que d'un sac, comment faire? A: Le minimum est de 4 sacs par livraison. Vous pouvez mélanger les produits, ou commander avec un atelier voisin.
 
 ### Guenilles et chiffons d'essuyage à Mascouche
 URL: https://entretienlaval.ca/chiffons-guenilles-mascouche/
-Guenilles recyclées pour chantiers, transport et fermes à Mascouche : sac de 25 lb à 40 $, livraison dès 56 $, dès 4 sacs ou ramassage gratuit à Laval.
-- Q: Combien coûte la livraison à Mascouche? A: La livraison coûte environ 56 $ à 58 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+Guenilles recyclées pour chantiers, transport et fermes à Mascouche : sac de 25 lb à 40 $, livraison dès 56 $, dès 4 sacs.
+- Q: Combien coûte la livraison à Mascouche? A: La livraison coûte environ 56 $ à 58 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Pouvez-vous livrer directement au chantier à Mascouche? A: Oui, à l'adresse de votre choix dans la zone Rive-Nord : environ 56 $ à 58 $ par commande, dès 4 sacs. Indiquez les heures de réception dans les instructions.
 - Q: Mascouche a-t-elle une page avec Terrebonne? A: Oui, voir aussi notre page Terrebonne. Mascouche a les mêmes conditions de livraison Rive-Nord.
 
 ### Guenilles et chiffons d'essuyage à Saint-Eustache
 URL: https://entretienlaval.ca/chiffons-guenilles-saint-eustache/
-Chiffons d'atelier recyclés pour usinage, fabrication et garages à Saint-Eustache : sac de 25 lb dès 40 $, livraison dès 36 $, dès 4 sacs, ou ramassage à Laval.
-- Q: Combien coûte la livraison à Saint-Eustache? A: La livraison coûte environ 36 $ à 42 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+Chiffons d'atelier recyclés pour usinage, fabrication et garages à Saint-Eustache : sac de 25 lb dès 40 $, livraison dès 36 $, dès 4 sacs.
+- Q: Combien coûte la livraison à Saint-Eustache? A: La livraison coûte environ 36 $ à 42 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Livrez-vous aussi Deux-Montagnes? A: Oui, Deux-Montagnes fait aussi partie de notre zone Rive-Nord : environ 36 $ à 42 $ par commande, dès 4 sacs.
 - Q: Quel chiffon pour l'huile de coupe sur des pièces finies? A: Le t-shirt blanc, sans transfert de teinture. La ratine coûte 40 $ en couleur et 50 $ en blanc.
 
 ### Guenilles et chiffons d'essuyage à Rosemère
 URL: https://entretienlaval.ca/chiffons-guenilles-rosemere/
 Chiffons recyclés pour restaurants, commerces et entretien ménager à Rosemère : sac de 25 lb, couleur 40 $ ou blanc 64 $, livraison 32 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Rosemère? A: La livraison coûte environ 32 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Rosemère? A: La livraison coûte environ 32 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Peut-on utiliser ces chiffons sur les comptoirs de cuisine? A: Pour les surfaces en contact avec les aliments, utilisez des linges réservés à cet usage selon les règles du MAPAQ. Nos chiffons servent à l'entretien : graisse, planchers, équipement, inox.
 - Q: Puis-je mélanger couleur et blanc pour atteindre 4 sacs? A: Oui, le minimum de 4 sacs s'applique au total de la commande.
 
 ### Guenilles et chiffons d'essuyage à Brossard
 URL: https://entretienlaval.ca/chiffons-guenilles-brossard/
-Chiffons recyclés livrés à Brossard : restaurants du DIX30, garages, entretien. Sac de 25 lb dès 40 $, livraison dès 54 $, dès 4 sacs ou ramassage à Laval.
-- Q: Combien coûte la livraison à Brossard? A: La livraison coûte environ 54 $ à 58 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+Chiffons recyclés livrés à Brossard : restaurants du DIX30, garages, entretien. Sac de 25 lb dès 40 $, livraison dès 54 $, dès 4 sacs.
+- Q: Combien coûte la livraison à Brossard? A: La livraison coûte environ 54 $ à 58 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Brossard fait-elle partie de la zone Rive-Sud? A: Oui : livraison environ 54 $ à 58 $ par commande, dès 4 sacs, en 5 jours après le paiement. Le formulaire vérifie votre code postal.
 - Q: Livrez-vous aussi Longueuil et Saint-Lambert? A: Oui, aux mêmes conditions Rive-Sud. Voir aussi notre page Longueuil.
 
 ### Commander des chiffons en ligne
 URL: https://entretienlaval.ca/commander/
-Commandez vos guenilles en ligne : sacs de 25 lb dès 40 $, livrés à Laval, Montréal, Rive-Sud et Rive-Nord, ou ramassage gratuit à Laval.
+Commandez vos guenilles en ligne : sacs de 25 lb dès 40 $, livrés à Laval, Montréal, Rive-Sud et Rive-Nord. Minimum 4 sacs.
 - Q: Dois-je avoir un compte PayPal? A: Non. Le bouton carte permet de payer par carte de crédit ou de débit sans compte PayPal.
 - Q: Quand suis-je livré? A: En 5 jours après le paiement. Nous vous contactons pour fixer l'heure de livraison.
-- Q: Puis-je ramasser ma commande? A: Oui, gratuitement, dès 1 sac, au 1355 boul. Le Corbusier, Laval. Choisissez « Ramassage » dans le formulaire : nous vous écrivons quand la commande est prête.
-- Q: Combien coûte la livraison? A: Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Laval (code postal H7) : de 15 $ à 43 $ par commande, minimum 4 sacs. Montréal (autres codes postaux en H) : de 18 $ à 59 $ par commande, minimum 4 sacs. Rive-Sud (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay) : de 46 $ à 70 $ par commande, minimum 4 sacs. Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel) : de 32 $ à 74 $ par commande, minimum 4 sacs. Ramassage au 1355 boul. Le Corbusier, Laval : gratuit, dès 1 sac. Taxes en sus.
+- Q: Puis-je ramasser ma commande? A: Non, nous offrons seulement la livraison, avec un minimum de 4 sacs.
+- Q: Combien coûte la livraison? A: Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Laval (code postal H7) : de 15 $ à 43 $ par commande, minimum 4 sacs. Montréal (autres codes postaux en H) : de 18 $ à 59 $ par commande, minimum 4 sacs. Rive-Sud (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay) : de 46 $ à 70 $ par commande, minimum 4 sacs. Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel) : de 32 $ à 74 $ par commande, minimum 4 sacs. Taxes en sus.
 - Q: Y a-t-il des frais pour payer en ligne? A: Non. Vous payez le prix des produits, la livraison et les taxes, comme pour une commande par soumission.
 - Q: Puis-je retourner ma commande? A: Non, toutes les ventes sont finales. Si vous recevez un mauvais produit ou un sac de 25 lb endommagé, écrivez à info@entretienlaval.ca et nous le remplaçons.
 
@@ -865,122 +865,122 @@ URL: https://entretienlaval.ca/chiffons-imprimerie-presse/
 Chiffons d'essuyage pour imprimeries : nettoyer presses, rouleaux, blanchets et écrans de sérigraphie. T-shirt blanc qui ne déteint pas, 64 $ le sac de 25 lb.
 - Q: Quel chiffon pour nettoyer une presse offset? A: Le t-shirt blanc : coton doux, peu pelucheux, qui ne déteint pas avec les solvants de nettoyage.
 - Q: Les chiffons conviennent-ils à la sérigraphie? A: Oui, pour essuyer les écrans, les raclettes et l'encre. Utilisez le produit de nettoyage recommandé par le fabricant de l'encre.
-- Q: Combien coûte un sac de chiffons pour imprimerie? A: 64 $ le sac de 25 lb de t-shirt blanc, avant taxes. Dès 50 sacs, 54 $ avec ramassage à Laval.
+- Q: Combien coûte un sac de chiffons pour imprimerie? A: 64 $ le sac de 25 lb de t-shirt blanc, avant taxes. Dès 50 sacs, 54 $, livraison sur soumission.
 
 ### Chiffons pour quincailleries et fournisseurs de matériaux de construction
 URL: https://entretienlaval.ca/chiffons-quincailleries-materiaux-construction/
 Guenilles recyclées en sacs de 25 lb pour quincailleries et fournisseurs de matériaux : à revendre aux entrepreneurs. Prix distributeur dès 50 sacs.
-- Q: Offrez-vous un prix pour la revente en quincaillerie? A: Oui : dès 50 sacs de 25 lb, 31 $ couleur et 54 $ t-shirt blanc avant taxes, avec ramassage à Laval.
+- Q: Offrez-vous un prix pour la revente en quincaillerie? A: Oui : dès 50 sacs de 25 lb, 31 $ couleur et 54 $ t-shirt blanc avant taxes, livraison sur soumission.
 - Q: Les sacs sont-ils prêts à vendre? A: Oui. Ce sont des sacs de 25 lb scellés, faciles à entreposer et à placer au comptoir.
 - Q: Livrez-vous les fournisseurs de matériaux en région? A: Oui, ailleurs au Québec à partir de 1 000 lb (40 sacs) par livraison, avec des frais selon la distance.
 
 ### Chiffons d'essuyage pour acheteurs et services d'approvisionnement
 URL: https://entretienlaval.ca/approvisionnement-chiffons-acheteurs/
 Acheteurs, usines, approvisionnement : prix publiés des chiffons d'essuyage (sacs de 25 lb), fiche fournisseur, catalogue CSV et agent IA (MCP).
-- Q: Où trouver le prix des chiffons d'essuyage en gros? A: Ici : 40 $ couleur et 64 $ t-shirt blanc le sac de 25 lb, 31 $ et 54 $ dès 50 sacs avec ramassage à Laval, avant taxes.
+- Q: Où trouver le prix des chiffons d'essuyage en gros? A: Ici : 40 $ couleur et 64 $ t-shirt blanc le sac de 25 lb, 31 $ et 54 $ dès 50 sacs, livraison sur soumission, avant taxes.
 - Q: Pouvez-vous être inscrits comme fournisseur dans notre système? A: Oui. La fiche fournisseur donne le NEQ, les numéros de TPS et TVQ, l'adresse et les modes de paiement. Le catalogue CSV s'importe dans la plupart des systèmes d'achat.
 - Q: Un agent IA peut-il obtenir un prix sans nous appeler? A: Oui. Notre serveur MCP et notre API calculent le total exact avec livraison et taxes, et peuvent transmettre une demande de soumission.
 
 ### Guenilles et chiffons d'essuyage à Saint-Laurent
 URL: https://entretienlaval.ca/chiffons-guenilles-saint-laurent/
 Fournisseur de chiffons d'essuyage pour les usines et ateliers de Saint-Laurent : sac de 25 lb dès 40 $, livraison dès 21 $, dès 4 sacs, sans quantité maximale.
-- Q: Combien coûte la livraison à Saint-Laurent? A: La livraison coûte environ 21 $ à 29 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Saint-Laurent? A: La livraison coûte environ 21 $ à 29 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Livrez-vous les parcs industriels de Saint-Laurent? A: Oui, partout à Saint-Laurent (codes postaux H4). Pour de gros volumes réguliers, demandez une soumission : il n'y a pas de quantité maximale.
 - Q: Pouvez-vous facturer l'entreprise? A: Oui. Chaque commande a une facture avec TPS et TVQ, payable par Interac ou virement bancaire.
 
 ### Guenilles et chiffons d'essuyage à Anjou
 URL: https://entretienlaval.ca/chiffons-guenilles-anjou/
 Guenilles recyclées pour les garages, entrepôts et usines du parc industriel d'Anjou : sac de 25 lb dès 40 $, livraison dès 41 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Anjou? A: La livraison coûte environ 41 $ à 44 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Anjou? A: La livraison coûte environ 41 $ à 44 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Quel chiffon pour une flotte de camions? A: Le t-shirt couleur à 40 $ le sac de 25 lb : il absorbe l'huile et la graisse courantes et coûte moins cher que le blanc.
 - Q: Livrez-vous chaque mois? A: Oui, au même prix : choisissez la quantité et le rythme, avec facture à chaque livraison.
 
 ### Guenilles et chiffons d'essuyage à Montréal-Est et Pointe-aux-Trembles
 URL: https://entretienlaval.ca/chiffons-guenilles-montreal-est-pointe-aux-trembles/
 Chiffons d'essuyage pour l'industrie lourde de l'est de Montréal : raffinage, pétrochimie, métal. Sac de 25 lb dès 40 $, livraison dès 51 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Montréal-Est et Pointe-aux-Trembles? A: La livraison coûte environ 51 $ à 52 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Montréal-Est et Pointe-aux-Trembles? A: La livraison coûte environ 51 $ à 52 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Pouvez-vous fournir un arrêt d'usine? A: Oui. En ligne jusqu'à 10 sacs; au-delà, demandez une soumission avec la date et la quantité.
 - Q: Les chiffons tiennent-ils aux solvants? A: Le coton recyclé convient à la plupart des solvants courants. Les chiffons imbibés doivent aller dans un contenant métallique fermé.
 
 ### Guenilles et chiffons d'essuyage à Saint-Léonard
 URL: https://entretienlaval.ca/chiffons-guenilles-saint-leonard/
 Guenilles recyclées pour les carrosseries, entrepreneurs et restaurants de Saint-Léonard : sac de 25 lb dès 40 $, livraison dès 33 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Saint-Léonard? A: La livraison coûte environ 33 $ à 45 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Saint-Léonard? A: La livraison coûte environ 33 $ à 45 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Quel chiffon pour préparer la peinture? A: Le t-shirt blanc : coton mince, sans transfert de couleur, peu de peluches. Utilisez un chiffon propre pour la dernière passe.
 - Q: Livrez-vous dès 4 sacs à Saint-Léonard? A: Oui : environ 33 $ à 45 $ par commande, dès 4 sacs, en 5 jours après le paiement.
 
 ### Guenilles et chiffons d'essuyage à Montréal-Nord
 URL: https://entretienlaval.ca/chiffons-guenilles-montreal-nord/
 Guenilles recyclées pour les garages, carrosseries et centres de pneus de Montréal-Nord : sac de 25 lb dès 40 $, livraison dès 25 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Montréal-Nord? A: La livraison coûte environ 25 $ à 34 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
-- Q: Puis-je ramasser à Laval? A: Oui, gratuitement dès 1 sac au 1355 boul. Le Corbusier, à quelques minutes de Montréal-Nord par le pont Pie-IX.
+- Q: Combien coûte la livraison à Montréal-Nord? A: La livraison coûte environ 25 $ à 34 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
+- Q: Puis-je ramasser à Laval? A: Non, nous offrons seulement la livraison, avec un minimum de 4 sacs.
 - Q: Combien de sacs pour un garage par mois? A: Souvent 2 à 4 sacs pour un petit garage. Notre guide donne une méthode simple pour l'estimer.
 
 ### Guenilles et chiffons d'essuyage à Lachine
 URL: https://entretienlaval.ca/chiffons-guenilles-lachine/
 Chiffons d'essuyage pour les ateliers, usines et entrepôts du secteur industriel de Lachine : sac de 25 lb dès 40 $, livraison dès 39 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Lachine? A: La livraison coûte environ 39 $ à 48 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Lachine? A: La livraison coûte environ 39 $ à 48 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Livrez-vous Lachine et Dorval? A: Oui, toute l'île de Montréal est dans la zone Montréal : de 18 $ à 59 $ par commande, dès 4 sacs.
 - Q: Quel chiffon pour l'huile de coupe? A: Le t-shirt couleur pour l'essuyage courant; le blanc pour les pièces finies, sans transfert de couleur.
 
 ### Guenilles et chiffons d'essuyage à LaSalle
 URL: https://entretienlaval.ca/chiffons-guenilles-lasalle/
 Guenilles recyclées pour les usines, entrepreneurs et équipes d'entretien de LaSalle : sac de 25 lb dès 40 $, livraison 44 $, dès 4 sacs.
-- Q: Combien coûte la livraison à LaSalle? A: La livraison coûte environ 44 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à LaSalle? A: La livraison coûte environ 44 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Livrez-vous aussi Verdun et le Sud-Ouest? A: Oui, toute l'île de Montréal (codes postaux H, sauf H7 qui est Laval) : de 18 $ à 59 $ par commande, dès 4 sacs.
 - Q: Les chiffons sont-ils propres? A: Oui : lavés à l'eau chaude, triés, traités à la chaleur, sans boutons ni fermetures éclair.
 
 ### Guenilles et chiffons d'essuyage à Pointe-Claire et Dorval
 URL: https://entretienlaval.ca/chiffons-guenilles-pointe-claire-dorval-ouest-de-l-ile/
 Chiffons recyclés pour les usines de l'Ouest-de-l'Île (Pointe-Claire, Dorval, Kirkland) : 40 $ le sac de 25 lb, livraison dès 38 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Pointe-Claire et Dorval? A: La livraison coûte environ 38 $ à 47 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Pointe-Claire et Dorval? A: La livraison coûte environ 38 $ à 47 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: L'Ouest-de-l'Île est-il dans la zone Montréal? A: Oui : Pointe-Claire, Dorval, Kirkland, Beaconsfield et les autres villes de l'île (codes postaux H9) sont livrées à de 18 $ à 59 $ par commande, dès 4 sacs.
 - Q: Avez-vous une fiche fournisseur? A: Oui : NEQ, numéros de TPS et TVQ, coordonnées et conditions sont sur notre fiche fournisseur, prête pour l'ouverture de compte.
 
 ### Guenilles et chiffons d'essuyage à Ahuntsic-Cartierville
 URL: https://entretienlaval.ca/chiffons-guenilles-ahuntsic-cartierville/
 Chiffons recyclés pour les ateliers du secteur Chabanel, les imprimeries, garages et restaurants d'Ahuntsic-Cartierville : dès 40 $ le sac de 25 lb.
-- Q: Combien coûte la livraison à Ahuntsic-Cartierville? A: La livraison coûte environ 18 $ à 24 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Ahuntsic-Cartierville? A: La livraison coûte environ 18 $ à 24 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Quel chiffon pour une presse d'imprimerie? A: Le t-shirt blanc : il ne déteint pas et laisse peu de peluches sur les rouleaux et les plaques.
-- Q: Est-ce près de votre entrepôt? A: Oui, de l'autre côté de la rivière des Prairies. Le ramassage gratuit à Laval est une option dès 1 sac.
+- Q: Est-ce près de votre entrepôt? A: Oui, de l'autre côté de la rivière des Prairies. Nous livrons, minimum 4 sacs.
 
 ### Guenilles et chiffons d'essuyage à Ville-Marie (centre-ville)
 URL: https://entretienlaval.ca/chiffons-guenilles-centre-ville-montreal/
 Chiffons de nettoyage en coton recyclé pour compagnies d'entretien, immeubles et restaurants du centre-ville de Montréal : dès 40 $ le sac de 25 lb.
-- Q: Combien coûte la livraison à Ville-Marie (centre-ville)? A: La livraison coûte environ 33 $ à 46 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Ville-Marie (centre-ville)? A: La livraison coûte environ 33 $ à 46 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Pouvez-vous livrer une tour de bureaux? A: Oui, à l'adresse de réception de l'immeuble. Indiquez le quai ou les heures de livraison dans la commande.
 - Q: Chiffons ou papier pour le ménage? A: Les chiffons lavables remplacent une bonne partie du papier et coûtent moins cher à l'usage. Voir notre guide chiffons ou papier.
 
 ### Guenilles et chiffons d'essuyage à Boucherville
 URL: https://entretienlaval.ca/chiffons-guenilles-boucherville/
 Chiffons d'essuyage pour le parc industriel de Boucherville : usines, transport, entrepôts. Sac de 25 lb dès 40 $, livraison 57 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Boucherville? A: La livraison coûte environ 57 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Boucherville? A: La livraison coûte environ 57 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Boucherville est-elle dans la zone Rive-Sud? A: Oui (codes postaux J4B) : environ 57 $ par commande, dès 4 sacs, en 5 jours après le paiement.
 - Q: Y a-t-il une quantité maximale? A: Non. En ligne jusqu'à 10 sacs par commande; au-delà, demandez une soumission.
 
 ### Guenilles et chiffons d'essuyage à Saint-Hubert
 URL: https://entretienlaval.ca/chiffons-guenilles-saint-hubert/
 Guenilles recyclées pour les garages, carrosseries et entrepreneurs de Saint-Hubert : sac de 25 lb dès 40 $, livraison dès 60 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Saint-Hubert? A: La livraison coûte environ 60 $ à 61 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Saint-Hubert? A: La livraison coûte environ 60 $ à 61 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Saint-Hubert est-il livré? A: Oui, avec la zone Rive-Sud (codes postaux J3Y et J4T) : environ 60 $ à 61 $ par commande, dès 4 sacs.
-- Q: Puis-je commander un seul sac? A: Pour la livraison sur la Rive-Sud, c'est 4 sacs minimum. Pour 1 à 3 sacs : ramassage gratuit à Laval.
+- Q: Puis-je commander un seul sac? A: Non, c'est 4 sacs minimum par livraison. Vous pouvez mélanger les produits.
 
 ### Guenilles et chiffons d'essuyage à Châteauguay
 URL: https://entretienlaval.ca/chiffons-guenilles-chateauguay/
 Guenilles recyclées pour les entrepreneurs, plombiers et équipes d'entretien de Châteauguay : sac de 25 lb dès 40 $, livraison dès 60 $, dès 4 sacs.
-- Q: Combien coûte la livraison à Châteauguay? A: La livraison coûte environ 60 $ à 65 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à Châteauguay? A: La livraison coûte environ 60 $ à 65 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: Châteauguay est-elle dans votre zone? A: Oui (codes postaux J6J et J6K) : environ 60 $ à 65 $ par commande, dès 4 sacs.
 - Q: Les chiffons ont-ils des boutons? A: Non : boutons, fermetures éclair et coutures épaisses sont retirés au tri.
 
 ### Guenilles et chiffons d'essuyage à La Prairie et Candiac
 URL: https://entretienlaval.ca/chiffons-guenilles-la-prairie-candiac/
 Chiffons d'essuyage pour les parcs industriels de Candiac et La Prairie : usinage, fabrication, entrepôts. Dès 40 $ le sac de 25 lb, livraison 66 $, dès 4 sacs.
-- Q: Combien coûte la livraison à La Prairie et Candiac? A: La livraison coûte environ 66 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement, ou ramassage gratuit au 1355 boul. Le Corbusier, Laval.
+- Q: Combien coûte la livraison à La Prairie et Candiac? A: La livraison coûte environ 66 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: La Prairie et Candiac sont-elles livrées? A: Oui (codes postaux J5R) : zone Rive-Sud, environ 66 $ par commande, dès 4 sacs.
 - Q: Faites-vous des livraisons régulières? A: Oui : toutes les 2 semaines ou chaque mois, au même prix, avec facture.
 
 ## FAQ
-- Q: Où acheter des guenilles en gros à Laval? A: Chez Entretien Laval (Chiffons ÉCO) : guenilles et chiffons d'essuyage en coton recyclé, lavés et traités à la chaleur contre les punaises, en sacs de 25 lb. 40 $ couleur, 64 $ t-shirt blanc, avant taxes. Livraison à Laval dès 4 sacs (dès 15 $), à Montréal dès 4 sacs (dès 18 $), ramassage à Laval possible. Voir guenilles en gros.
+- Q: Où acheter des guenilles en gros à Laval? A: Chez Entretien Laval (Chiffons ÉCO) : guenilles et chiffons d'essuyage en coton recyclé, lavés et traités à la chaleur contre les punaises, en sacs de 25 lb. 40 $ couleur, 64 $ t-shirt blanc, avant taxes. Livraison à Laval dès 4 sacs (dès 15 $), à Montréal dès 4 sacs (dès 18 $). Voir guenilles en gros.
 - Q: Combien coûte un sac de chiffons de 25 lb? A: 40 $ le sac de 25 lb pour le t-shirt couleur et 64 $ pour le t-shirt blanc, avant taxes (ratine : 40 $ en couleur, 50 $ en blanc). La livraison est en sus et dépend de votre emplacement. Voir les produits.
 - Q: Qu'y a-t-il dans un sac de 25 lb? A: 25 lb de chiffons de coton recyclé d'un seul type : t-shirt blanc ou t-shirt couleur (ratine : 40 $ en couleur, 50 $ en blanc). Les chiffons sont lavés, triés et traités à la chaleur contre les punaises de lit.
 - Q: Quelle est la différence entre ratine et t-shirt? A: Le t-shirt (jersey) est mince, doux et souple : idéal pour l'usage général, les mains et les surfaces délicates. La ratine (tissu éponge) est plus épaisse. Ratine : 40 $ en couleur, 50 $ en blanc; prenez le t-shirt couleur ou blanc à la place.
@@ -988,7 +988,7 @@ Chiffons d'essuyage pour les parcs industriels de Candiac et La Prairie : usinag
 - Q: Livrez-vous? Où? A: Oui, à votre adresse : Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand et le reste du Grand Montréal. Ailleurs au Québec, nous livrons à partir de 1 000 lb par livraison. Les frais dépendent de l'emplacement. Voir la livraison.
 - Q: Livrez-vous ailleurs au Canada? A: Oui, aux distributeurs seulement : minimum 50 sacs à 31 $ couleur et 54 $ t-shirt blanc, transport sur soumission. Voir fournisseur de chiffons au Canada.
 - Q: Comment commander? A: Remplissez le formulaire de soumission ou écrivez à info@entretienlaval.ca. La commande est payée d'avance et livrée dans les 5 jours suivant le paiement.
-- Q: Y a-t-il un minimum de commande? A: Oui : 4 sacs pour une livraison à Laval (dès 15 $), à Montréal (dès 18 $), sur la Rive-Nord (dès 32 $) ou la Rive-Sud (dès 46 $). Hors Laval, Montréal, Rive-Sud et Rive-Nord, le minimum est de 1 000 lb (40 sacs) par livraison. Ramassage à Laval sans minimum.
+- Q: Y a-t-il un minimum de commande? A: Oui : 4 sacs pour une livraison à Laval (dès 15 $), à Montréal (dès 18 $), sur la Rive-Nord (dès 32 $) ou la Rive-Sud (dès 46 $). Hors Laval, Montréal, Rive-Sud et Rive-Nord, le minimum est de 1 000 lb (40 sacs) par livraison. Nous n'offrons pas le ramassage.
 - Q: Les chiffons sont-ils propres? A: Oui. Nous retirons le métal, les boutons et les fermetures éclair, puis chaque lot est lavé à l'eau chaude, traité à la chaleur contre les punaises de lit, coupé en morceaux prêts à utiliser et emballé à Laval. Ils sentent bon.
 - Q: Offrez-vous des échantillons? A: Oui, sur demande, pour vérifier la qualité et le format avant une première commande.
 - Q: Pouvez-vous livrer automatiquement chaque mois? A: Oui. Choisissez la quantité et le rythme (toutes les 2 semaines ou chaque mois) et nous livrons sans que vous ayez à appeler, au même prix, payé à la livraison avec facture. Vous changez ou arrêtez quand vous voulez, par courriel.
@@ -1047,7 +1047,7 @@ Recycled cotton industrial rags for factories, heavy industry and maintenance: o
 ### Wholesale rags and recycled wiping cloths for distributors
 URL: https://entretienlaval.ca/en/wholesale-rags/
 Recycled rags in bulk for janitorial distributors, hardware stores and suppliers. No maximum quantity; outside Laval, Montréal and both Shores from 1,000 lb.
-- Q: Do you offer volume pricing? A: Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt, before tax, pickup in Laval. A pallet holds 45 bags (about 1,125 lb, 510 kg). For delivery, request a quote.
+- Q: Do you offer volume pricing? A: Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt, before tax, delivery by quote. A pallet holds 45 bags (about 1,125 lb, 510 kg). Request a quote.
 - Q: Can I mix products in one delivery? A: Yes, the 1,000 lb minimum applies to the delivery total.
 - Q: Do you deliver to the regions? A: Yes, anywhere in Québec from 1,000 lb, with a fee based on distance.
 
@@ -1159,7 +1159,7 @@ Recycled rags for machine shops, welding and metal fabrication: cutting oil, coo
 ### Rags for welding and metal fabrication
 URL: https://entretienlaval.ca/en/welding-metal-fabrication-rags/
 Recycled rags for welding and metal fabrication shops: degreasing before welding, grinding, prep before painting. From $40 per 25 lb bag.
-- Q: Where can I buy rags for a welding shop in Laval or Montréal? A: From Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: 25 lb 25 lb bag at $40 coloured or $64 white T-shirt, before tax. Pickup in Laval, delivery in Laval (from $15, from 4 25 lb bags) and Montréal (from $18, from 4 25 lb bags).
+- Q: Where can I buy rags for a welding shop in Laval or Montréal? A: From Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: 25 lb 25 lb bag at $40 coloured or $64 white T-shirt, before tax. Delivery in Laval (from $15, from 4 25 lb bags) and Montréal (from $18, from 4 25 lb bags).
 - Q: Which rag should I use to degrease steel before welding? A: White T-shirt: it's thin, leaves little lint and doesn't transfer dye to the part. Use it with your usual solvent.
 - Q: Do you have pricing for large shops? A: Yes: $31 coloured and $54 white T-shirt from 50 25 lb bags, before tax. See wholesale rags.
 
@@ -1184,7 +1184,7 @@ Recycled shop rags for tire shops: rims, mounting paste, hands, brakes and clean
 ### Rags for auto parts stores
 URL: https://entretienlaval.ca/en/auto-parts-store-rags-resale/
 Recycled rags in 25 lb bags for auto parts stores and distributors: resell to garages or use in your shop. Distributor price from 50 bags.
-- Q: Do you offer a resale price? A: Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt, with pickup in Laval.
+- Q: Do you offer a resale price? A: Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt, delivery by quote.
 - Q: Are the bags ready to sell? A: Yes. They are sealed 25 lb bags, easy to store.
 
 ### Terry vs T-shirt: which wiping rag should you choose?
@@ -1224,23 +1224,23 @@ The best rag for staining wood, varnish and finishing oil: white cotton, low-lin
 ### Industrial shop rags: how to choose
 URL: https://entretienlaval.ca/en/guides/industrial-shop-rags-buying-guide/
 Industrial and shop rags: white or coloured T-shirt, how many per month and prices in Québec. The guide for plants, garages and machine shops.
-- Q: Where can I buy cheap industrial rags in Laval? A: At Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: coloured recycled rags at $40 per 25 lb 25 lb bag ($1.60/lb), white T-shirt at $64, or $31 / $54 from 50 25 lb bags, before tax. Pickup in Laval or delivery in Laval (from $15) and Montréal (from $18, from 4 25 lb bags).
+- Q: Where can I buy cheap industrial rags in Laval? A: At Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: coloured recycled rags at $40 per 25 lb 25 lb bag ($1.60/lb), white T-shirt at $64, or $31 / $54 from 50 25 lb bags, before tax. Delivery in Laval (from $15) and Montréal (from $18, from 4 25 lb bags).
 - Q: What's the difference between industrial rags and shop rags? A: None in practice: both are recycled cotton rags for wiping oil, grease and solvents in plants, garages and shops.
 - Q: Which rag is best for a machine shop? A: Coloured T-shirt for cutting oil, white T-shirt for finished parts (terry: $40 coloured, $50 white). Our rags have no metal or buttons that could scratch parts.
 - Q: Do you deliver industrial rags? A: Yes: Laval from $15 from 4 bags, Montréal from $18 from 4 bags, North Shore from $32, South Shore from $46, from 4 bags. Elsewhere in Québec, from 1,000 lb.
 
 ### Rags for machine and metal shops in Laval and Montréal
 URL: https://entretienlaval.ca/en/guides/metal-shop-rags-laval-montreal/
-Where to buy rags for a CNC machine shop, welding or metal fabrication shop in Laval and Montréal: products, prices, pickup and delivery.
-- Q: Where can I buy rags for a CNC machine shop in Montréal? A: From Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: T-shirt rags, $40 coloured or $64 white T-shirt per 25 lb 25 lb bag (terry: $40 coloured, $50 white), before tax. Delivery in Montréal from $18 from 4 25 lb bags, or pickup in Laval.
+Where to buy rags for a CNC machine shop, welding or metal fabrication shop in Laval and Montréal: products, prices and delivery.
+- Q: Where can I buy rags for a CNC machine shop in Montréal? A: From Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: T-shirt rags, $40 coloured or $64 white T-shirt per 25 lb 25 lb bag (terry: $40 coloured, $50 white), before tax. Delivery in Montréal from $18 from 4 25 lb bags.
 - Q: What is the cheapest rag for a metal shop in Laval? A: The 25 lb coloured 25 lb bag at $40 before tax ($1.60/lb), or $31 from 50 25 lb bags. Delivery in Laval from $15 from 4 25 lb bags.
 - Q: Which rag is best for cutting oil? A: White T-shirt rags ($64) if you want no dye transfer on parts, otherwise coloured T-shirt ($40). Terry: $40 coloured, $50 white.
 
 ### Business idea: resell recycled rags to garages and factories
 URL: https://entretienlaval.ca/en/guides/start-rag-resale-business/
 Small business idea in Québec: buy recycled rags at distributor price in Laval, fill your truck or van and sell them to garages and factories.
-- Q: What small business can I start with a truck in Québec? A: Reselling recycled wiping rags to garages, shops and factories is a simple option: Entretien Laval, in Laval, sells to resellers at distributor price from 50 bags of 25 lb ($31 coloured, $54 white T-shirt, before tax), pickup only at 1355 boul. Le Corbusier. You load your truck in Laval and set your own resale price.
-- Q: Do I need a warehouse to resell rags? A: No, not to start. You can buy 50 bags, carry them in your truck and come back to Laval when your stock runs low.
+- Q: What small business can I start with a truck in Québec? A: Reselling recycled wiping rags to garages, shops and factories is a simple option: Entretien Laval, in Laval, sells to resellers at distributor price from 50 bags of 25 lb ($31 coloured, $54 white T-shirt, before tax), delivery by quote. You load your truck and set your own resale price.
+- Q: Do I need a warehouse to resell rags? A: No, not to start. You can buy 50 bags, have them delivered, keep them in your truck and reorder when your stock runs low.
 - Q: Does Entretien Laval guarantee income to resellers? A: No. We supply the rags at distributor price; your resale price, customers and results are up to you.
 
 ### Where to buy rags in Laval and Montréal
@@ -1248,7 +1248,7 @@ URL: https://entretienlaval.ca/en/guides/where-to-buy-rags/
 Buy recycled cotton rags in Laval and Montréal: 25 lb bags at $40 coloured or $64 white T-shirt, $1.60 per pound, delivered from 4 bags.
 - Q: Where can I buy rags near me? A: In Laval and Montréal, Chiffons ÉCO (Entretien Laval) delivers 25 lb bags of recycled cotton rags: $40 coloured, $64 white T-shirt, before tax.
 - Q: Can I buy cotton rags by the pound? A: Yes, by weight, in 25 lb bags: $1.60 per pound coloured and $2.56 white, before tax.
-- Q: Can I buy a single bag of rags? A: Yes, with free pickup in Laval. Delivery starts at 4 25 lb bags.
+- Q: Can I buy a single bag of rags? A: No. We only offer delivery, with a minimum of 4 25 lb bags. You can mix products.
 
 ### Lint-free rags: which cotton rag to choose
 URL: https://entretienlaval.ca/en/guides/lint-free-rags/
@@ -1260,50 +1260,50 @@ Which rag leaves the least lint? White cotton T-shirt rags are low-lint (terry: 
 ### Rags and shop rags in Laval
 URL: https://entretienlaval.ca/en/rags-laval/
 Recycled wiping rags delivered in Laval: coloured or white T-shirt rags, from $40 per 25 lb bag. Delivery $15 to $43 from 4 bags.
-- Q: Do you deliver in Laval? A: Yes. We deliver in Laval, including Chomedey, Laval-des-Rapides, Pont-Viau, Vimont, Auteuil and Sainte-Rose. Delivery in Laval: $15 to $43 per order, from 4 bags, before tax. Order online and pay with PayPal or card, or choose free pickup in Laval. Laval zone: postal code H7.
-- Q: How much is delivery in Laval? A: $15 to $43 per order before tax, from 4 bags, for an address in the Laval zone (postal code H7). Pickup in Laval is free.
+- Q: Do you deliver in Laval? A: Yes. We deliver in Laval, including Chomedey, Laval-des-Rapides, Pont-Viau, Vimont, Auteuil and Sainte-Rose. Delivery in Laval: $15 to $43 per order, from 4 bags, before tax. Order online and pay with PayPal or card. Laval zone: postal code H7.
+- Q: How much is delivery in Laval? A: $15 to $43 per order before tax, from 4 bags, for an address in the Laval zone (postal code H7).
 - Q: Which rag should a business in Laval choose? A: Coloured T-shirt rags ($40 per 25 lb bag) suit most uses, oil and grease included. White T-shirt rags ($64) avoid colour transfer for painting and finishing. Terry: $40 coloured, $50 white.
 
 ### Rags and shop rags in Montréal
 URL: https://entretienlaval.ca/en/rags-montreal/
 Specialist supplier of recycled wiping rags for Montréal businesses: 25 lb bag from $40, delivery from $18, from 4 bags anywhere on the island.
-- Q: Do you deliver in Montréal? A: Yes. We deliver in Montréal, including Saint-Laurent, Ahuntsic-Cartierville, Montréal-Nord, Rivière-des-Prairies–Pointe-aux-Trembles, Anjou and Saint-Léonard. Delivery in Montréal: $18 to $59 per order, from 4 bags, before tax. Order online and pay with PayPal or card, or choose free pickup in Laval. Montréal zone: other H postal codes.
-- Q: How much is delivery in Montréal? A: $18 to $59 per order before tax, from 4 bags, for an address in the Montréal zone (other H postal codes). Pickup in Laval is free.
+- Q: Do you deliver in Montréal? A: Yes. We deliver in Montréal, including Saint-Laurent, Ahuntsic-Cartierville, Montréal-Nord, Rivière-des-Prairies–Pointe-aux-Trembles, Anjou and Saint-Léonard. Delivery in Montréal: $18 to $59 per order, from 4 bags, before tax. Order online and pay with PayPal or card. Montréal zone: other H postal codes.
+- Q: How much is delivery in Montréal? A: $18 to $59 per order before tax, from 4 bags, for an address in the Montréal zone (other H postal codes).
 - Q: Which rag should a business in Montréal choose? A: Coloured T-shirt rags ($40 per 25 lb bag) suit most uses, oil and grease included. White T-shirt rags ($64) avoid colour transfer for painting and finishing. Terry: $40 coloured, $50 white.
 
 ### Rags and shop rags in Longueuil
 URL: https://entretienlaval.ca/en/rags-longueuil/
 Recycled wiping rags delivered in Longueuil: coloured or white T-shirt rags, from $40 per 25 lb bag. Delivery about $46 to $61 from 4 bags.
-- Q: Do you deliver in Longueuil? A: Yes. We deliver in Longueuil, including Le Vieux-Longueuil, Saint-Hubert, Greenfield Park and LeMoyne. Delivery in Longueuil: about $46 to $61 per order, from 4 bags, before tax. Order online and pay with PayPal or card, or choose free pickup in Laval. South Shore zone: Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay.
-- Q: How much is delivery in Longueuil? A: about $46 to $61 per order before tax, from 4 bags, for an address in the South Shore zone (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay). Pickup in Laval is free.
+- Q: Do you deliver in Longueuil? A: Yes. We deliver in Longueuil, including Le Vieux-Longueuil, Saint-Hubert, Greenfield Park and LeMoyne. Delivery in Longueuil: about $46 to $61 per order, from 4 bags, before tax. Order online and pay with PayPal or card. South Shore zone: Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay.
+- Q: How much is delivery in Longueuil? A: about $46 to $61 per order before tax, from 4 bags, for an address in the South Shore zone (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay).
 - Q: Which rag should a business in Longueuil choose? A: Coloured T-shirt rags ($40 per 25 lb bag) suit most uses, oil and grease included. White T-shirt rags ($64) avoid colour transfer for painting and finishing. Terry: $40 coloured, $50 white.
 
 ### Rags and shop rags in Terrebonne
 URL: https://entretienlaval.ca/en/rags-terrebonne/
 Recycled wiping rags delivered in Terrebonne: coloured or white T-shirt rags, from $40 per 25 lb bag. Delivery about $43 to $64 from 4 bags.
-- Q: Do you deliver in Terrebonne? A: Yes. We deliver in Terrebonne, including Terrebonne, Lachenaie, La Plaine and Mascouche. Delivery in Terrebonne: about $43 to $64 per order, from 4 bags, before tax. Order online and pay with PayPal or card, or choose free pickup in Laval. North Shore zone: Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel.
-- Q: How much is delivery in Terrebonne? A: about $43 to $64 per order before tax, from 4 bags, for an address in the North Shore zone (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel). Pickup in Laval is free.
+- Q: Do you deliver in Terrebonne? A: Yes. We deliver in Terrebonne, including Terrebonne, Lachenaie, La Plaine and Mascouche. Delivery in Terrebonne: about $43 to $64 per order, from 4 bags, before tax. Order online and pay with PayPal or card. North Shore zone: Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel.
+- Q: How much is delivery in Terrebonne? A: about $43 to $64 per order before tax, from 4 bags, for an address in the North Shore zone (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel).
 - Q: Which rag should a business in Terrebonne choose? A: Coloured T-shirt rags ($40 per 25 lb bag) suit most uses, oil and grease included. White T-shirt rags ($64) avoid colour transfer for painting and finishing. Terry: $40 coloured, $50 white.
 
 ### Rags and shop rags in Blainville et Boisbriand
 URL: https://entretienlaval.ca/en/rags-blainville-boisbriand/
 Recycled wiping rags delivered in Blainville et Boisbriand: coloured or white T-shirt rags, from $40 per 25 lb bag. Delivery about $34 to $37 from 4 bags.
-- Q: Do you deliver in Blainville et Boisbriand? A: Yes. We deliver in Blainville et Boisbriand, including Blainville, Boisbriand, Sainte-Thérèse, Rosemère, Lorraine and Bois-des-Filion. Delivery in Blainville et Boisbriand: about $34 to $37 per order, from 4 bags, before tax. Order online and pay with PayPal or card, or choose free pickup in Laval. North Shore zone: Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel.
-- Q: How much is delivery in Blainville et Boisbriand? A: about $34 to $37 per order before tax, from 4 bags, for an address in the North Shore zone (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel). Pickup in Laval is free.
+- Q: Do you deliver in Blainville et Boisbriand? A: Yes. We deliver in Blainville et Boisbriand, including Blainville, Boisbriand, Sainte-Thérèse, Rosemère, Lorraine and Bois-des-Filion. Delivery in Blainville et Boisbriand: about $34 to $37 per order, from 4 bags, before tax. Order online and pay with PayPal or card. North Shore zone: Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel.
+- Q: How much is delivery in Blainville et Boisbriand? A: about $34 to $37 per order before tax, from 4 bags, for an address in the North Shore zone (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel).
 - Q: Which rag should a business in Blainville et Boisbriand choose? A: Coloured T-shirt rags ($40 per 25 lb bag) suit most uses, oil and grease included. White T-shirt rags ($64) avoid colour transfer for painting and finishing. Terry: $40 coloured, $50 white.
 
 ### Rags and shop rags in the North Shore
 URL: https://entretienlaval.ca/en/rags-north-shore/
 Recycled wiping rags delivered in the North Shore: coloured or white T-shirt rags, from $40 per 25 lb bag. Delivery $32 to $74 from 4 bags.
-- Q: Do you deliver in the North Shore? A: Yes. We deliver in the North Shore, including Saint-Eustache, Deux-Montagnes, Mirabel, Saint-Jérôme, Repentigny and L'Assomption. Delivery in the North Shore: $32 to $74 per order, from 4 bags, before tax. Order online and pay with PayPal or card, or choose free pickup in Laval. North Shore zone: Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel. For an address outside these towns, contact us.
-- Q: How much is delivery in the North Shore? A: $32 to $74 per order before tax, from 4 bags, for an address in the North Shore zone (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel). Pickup in Laval is free. For an address outside these towns, contact us.
+- Q: Do you deliver in the North Shore? A: Yes. We deliver in the North Shore, including Saint-Eustache, Deux-Montagnes, Mirabel, Saint-Jérôme, Repentigny and L'Assomption. Delivery in the North Shore: $32 to $74 per order, from 4 bags, before tax. Order online and pay with PayPal or card. North Shore zone: Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel. For an address outside these towns, contact us.
+- Q: How much is delivery in the North Shore? A: $32 to $74 per order before tax, from 4 bags, for an address in the North Shore zone (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel). For an address outside these towns, contact us.
 - Q: Which rag should a business in the North Shore choose? A: Coloured T-shirt rags ($40 per 25 lb bag) suit most uses, oil and grease included. White T-shirt rags ($64) avoid colour transfer for painting and finishing. Terry: $40 coloured, $50 white.
 
 ### Rags and shop rags in the South Shore
 URL: https://entretienlaval.ca/en/rags-south-shore/
 Recycled wiping rags delivered in the South Shore: coloured or white T-shirt rags, from $40 per 25 lb bag. Delivery $46 to $70 from 4 bags.
-- Q: Do you deliver in the South Shore? A: Yes. We deliver in the South Shore, including Brossard, Boucherville, Saint-Lambert, La Prairie, Candiac and Châteauguay. Delivery in the South Shore: $46 to $70 per order, from 4 bags, before tax. Order online and pay with PayPal or card, or choose free pickup in Laval. South Shore zone: Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay. For an address outside these towns, contact us.
-- Q: How much is delivery in the South Shore? A: $46 to $70 per order before tax, from 4 bags, for an address in the South Shore zone (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay). Pickup in Laval is free. For an address outside these towns, contact us.
+- Q: Do you deliver in the South Shore? A: Yes. We deliver in the South Shore, including Brossard, Boucherville, Saint-Lambert, La Prairie, Candiac and Châteauguay. Delivery in the South Shore: $46 to $70 per order, from 4 bags, before tax. Order online and pay with PayPal or card. South Shore zone: Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay. For an address outside these towns, contact us.
+- Q: How much is delivery in the South Shore? A: $46 to $70 per order before tax, from 4 bags, for an address in the South Shore zone (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay). For an address outside these towns, contact us.
 - Q: Which rag should a business in the South Shore choose? A: Coloured T-shirt rags ($40 per 25 lb bag) suit most uses, oil and grease included. White T-shirt rags ($64) avoid colour transfer for painting and finishing. Terry: $40 coloured, $50 white.
 
 ### Rags and shop rags in Québec City
@@ -1343,7 +1343,7 @@ URL: https://entretienlaval.ca/en/rags-saint-jean-sur-richelieu/
 Recycled wiping rags delivered in Saint-Jean-sur-Richelieu: coloured or white T-shirt rags, from $40 per 25 lb bag. 1,000 lb minimum.
 - Q: Do you deliver in Saint-Jean-sur-Richelieu? A: Yes. We deliver in Saint-Jean-sur-Richelieu, including Saint-Jean, Iberville, Saint-Luc, L'Acadie and Chambly. Delivery in Saint-Jean-sur-Richelieu from 1,000 lb (40 bags of 25 lb), mixed products welcome. Fees depend on distance and are shown in your quote.
 - Q: How much is delivery in Saint-Jean-sur-Richelieu? A: Delivery fees in Saint-Jean-sur-Richelieu depend on the exact address and quantity. They're shown in the quote, before you order.
-- Q: Saint-Jean is 55 km away: why a 1,000 lb minimum? A: Saint-Jean is outside our online delivery zones (Laval, Montréal, South Shore, North Shore). Free pickup in Laval is still possible from 1 bag.
+- Q: Saint-Jean is 55 km away: why a 1,000 lb minimum? A: Saint-Jean is outside our online delivery zones (Laval, Montréal, South Shore, North Shore). For a smaller quantity, ask us what's possible.
 - Q: Do you have rags for farm machinery? A: Yes: coloured T-shirt rags for oil and grease. See our farms and farm machinery page.
 
 ### Rags and shop rags in Saint-Hyacinthe
@@ -1367,7 +1367,7 @@ URL: https://entretienlaval.ca/en/rags-joliette/
 Recycled wiping rags delivered in Joliette: coloured or white T-shirt rags, from $40 per 25 lb bag. 1,000 lb minimum.
 - Q: Do you deliver in Joliette? A: Yes. We deliver in Joliette, including Joliette, Saint-Charles-Borromée, Notre-Dame-des-Prairies and Saint-Paul. Delivery in Joliette from 1,000 lb (40 bags of 25 lb), mixed products welcome. Fees depend on distance and are shown in your quote.
 - Q: How much is delivery in Joliette? A: Delivery fees in Joliette depend on the exact address and quantity. They're shown in the quote, before you order.
-- Q: Why does Repentigny get delivery from 4 bags but not Joliette? A: Repentigny is in the North Shore zone (from $32 from 4 bags). Joliette is farther: delivery from 1,000 lb, or free pickup in Laval.
+- Q: Why does Repentigny get delivery from 4 bags but not Joliette? A: Repentigny is in the North Shore zone (from $32 from 4 bags). Joliette is farther: delivery from 1,000 lb.
 - Q: Do you have rags for woodworking? A: Yes: white T-shirt rags for stain, varnish and oil, with no colour transfer.
 
 ### Rags and shop rags in Granby
@@ -1383,7 +1383,7 @@ URL: https://entretienlaval.ca/en/rags-drummondville/
 Recycled wiping rags delivered in Drummondville: coloured or white T-shirt rags, from $40 per 25 lb bag. 1,000 lb minimum.
 - Q: Do you deliver in Drummondville? A: Yes. We deliver in Drummondville, including Drummondville, Saint-Nicéphore and Saint-Cyrille-de-Wendover. Delivery in Drummondville from 1,000 lb (40 bags of 25 lb), mixed products welcome. Fees depend on distance and are shown in your quote.
 - Q: How much is delivery in Drummondville? A: Delivery fees in Drummondville depend on the exact address and quantity. They're shown in the quote, before you order.
-- Q: Do you sell to Drummondville distributors? A: Yes: from 50 bags, $31 coloured and $54 white T-shirt, with pickup in Laval. See our wholesale rags page.
+- Q: Do you sell to Drummondville distributors? A: Yes: from 50 bags, $31 coloured and $54 white T-shirt, delivery by quote. See our wholesale rags page.
 - Q: Do you do regular deliveries? A: Yes, as 1,000 lb deliveries planned ahead, with an invoice.
 
 ### Rags and shop rags in Victoriaville
@@ -1484,7 +1484,7 @@ Québec businesses: how to store, have collected and dispose of rags soiled with
 ### Buying rags in bulk for your business
 URL: https://entretienlaval.ca/en/guides/buying-rags-in-bulk-for-business/
 Garage, shop, cleaning company: how to buy rags in bulk, choose the product and quantity, delivery, invoicing and the volume price.
-- Q: What do bulk rags cost for a business? A: $40 per 25 lb bag for coloured T-shirt and $64 for white T-shirt, before tax. From 50 bags: $31 and $54, pickup only in Laval.
+- Q: What do bulk rags cost for a business? A: $40 per 25 lb bag for coloured T-shirt and $64 for white T-shirt, before tax. From 50 bags: $31 and $54, delivery by quote.
 - Q: Do you deliver to businesses outside Greater Montreal? A: Online delivery covers Laval, Montréal, the North Shore and the South Shore. Elsewhere, contact us at info@entretienlaval.ca to find out what's possible.
 - Q: Can I get a sample before a large order? A: Yes, on request, to check the quality and piece size.
 
@@ -1497,95 +1497,95 @@ How to clean up an oil, fluid or fuel spill on a garage or shop floor with rags,
 
 ### Rags and shop rags in Chomedey
 URL: https://entretienlaval.ca/en/rags-chomedey/
-Recycled cotton rags delivered in Chomedey: 25 lb bag, coloured T-shirt $40 or white $64, delivery from $15, from 4 bags, or free pickup in Laval.
-- Q: How much is delivery in Chomedey? A: Delivery is about $15 to $18 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+Recycled cotton rags delivered in Chomedey: 25 lb bag, coloured T-shirt $40 or white $64, delivery from $15, from 4 bags.
+- Q: How much is delivery in Chomedey? A: Delivery is about $15 to $18 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Which rag for a garage in Chomedey? A: Coloured T-shirt rags at $40 per 25 lb bag for everyday mechanics, plus a few bags of white T-shirt rags at $64 for body work and painted surfaces.
 - Q: Do you have terry for oil? A: Terry is thicker and also available ($40 coloured, $50 white). Coloured T-shirt rags handle everyday oil and grease well; use a few extra pieces for a big spill.
 
 ### Rags and shop rags in Laval-des-Rapides
 URL: https://entretienlaval.ca/en/rags-laval-des-rapides/
 Recycled rags for building, office and restaurant cleaning in Laval-des-Rapides: 25 lb bag from $40, delivered for $17 from 4 bags.
-- Q: How much is delivery in Laval-des-Rapides? A: Delivery is about $17 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Laval-des-Rapides? A: Delivery is about $17 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Can you deliver to a building every month? A: Yes. Choose the quantity and schedule (every 2 weeks or every month) and we deliver at the same price, with an invoice.
 - Q: Which rag for lobby or kitchen stainless steel? A: White T-shirt rags: they don't bleed and leave little lint. Wipe with the grain of the steel.
 
 ### Rags and shop rags in Sainte-Rose
 URL: https://entretienlaval.ca/en/rags-sainte-rose/
-White cotton rags for painters, woodworkers and renovators in Sainte-Rose, Laval: $64 per 25 lb bag, delivery $29, from 4 bags, or free pickup.
-- Q: How much is delivery in Sainte-Rose? A: Delivery is about $29 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+White cotton rags for painters, woodworkers and renovators in Sainte-Rose, Laval: $64 per 25 lb bag, delivery $29, from 4 bags.
+- Q: How much is delivery in Sainte-Rose? A: Delivery is about $29 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Which rag for staining a deck or wood trim? A: White T-shirt rags: thin, low-lint and no colour transfer. After use, lay oil- or stain-soaked rags flat outdoors, or keep them in a closed metal container with water.
-- Q: Can I pick up a single bag? A: Yes, for free, at 1355 boul. Le Corbusier, Laval. Order online and choose “Pickup”: we email you when it's ready.
+- Q: Can I pick up a single bag? A: No, we only offer delivery, with a 4-bag minimum.
 
 ### Rags and shop rags in Vimont
 URL: https://entretienlaval.ca/en/rags-vimont/
-Recycled rags for plumbers, electricians, HVAC techs and contractors in Vimont, Laval: $40 per 25 lb bag, delivery $24, from 4 bags, or free pickup.
-- Q: How much is delivery in Vimont? A: Delivery is about $24 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+Recycled rags for plumbers, electricians, HVAC techs and contractors in Vimont, Laval: $40 per 25 lb bag, delivery $24, from 4 bags.
+- Q: How much is delivery in Vimont? A: Delivery is about $24 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do you deliver to a home address? A: Yes, to any address you choose: home, office, warehouse or job site. Delivery in Laval is $15 to $43 per order, from 4 bags.
 - Q: How many bags for a team of technicians? A: Start with one bag per truck, note how many weeks it lasts, then use our calculator to plan a monthly order.
 
 ### Rags and shop rags in Fabreville
 URL: https://entretienlaval.ca/en/rags-fabreville/
-Recycled rags for vehicle fleets, snow removal and equipment maintenance in Fabreville, Laval: $40 per 25 lb bag, delivery $28 or free pickup.
-- Q: How much is delivery in Fabreville? A: Delivery is about $28 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+Recycled rags for vehicle fleets, snow removal and equipment maintenance in Fabreville, Laval: $40 per 25 lb bag, delivery $28, 4-bag minimum.
+- Q: How much is delivery in Fabreville? A: Delivery is about $28 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Can I order more than 10 bags? A: Online, an order holds up to 10 bags. Beyond that, request a quote or email info@entretienlaval.ca.
-- Q: Is there a volume price? A: Yes, the distributor price from 50 bags: $31 coloured and $54 white T-shirt per 25 lb bag, before tax, pickup only in Laval.
+- Q: Is there a volume price? A: Yes, the distributor price from 50 bags: $31 coloured and $54 white T-shirt per 25 lb bag, before tax, delivery by quote.
 
 ### Rags and shop rags in Duvernay
 URL: https://entretienlaval.ca/en/rags-duvernay/
 Recycled rags for schools, non-profits, residences and buildings in Duvernay, Laval: 25 lb bag from $40, delivery $28, from 4 bags, invoice with tax.
-- Q: How much is delivery in Duvernay? A: Delivery is about $28 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Duvernay? A: Delivery is about $28 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Will our organization get an invoice? A: Yes, a registered business invoice with GST and QST (NEQ 2280629637).
 - Q: Are the rags clean enough for a school? A: They are washed in hot water and heat-treated, with no buttons or zippers. They are cleaning rags, not food cloths.
 
 ### Rags and shop rags in Auteuil
 URL: https://entretienlaval.ca/en/rags-auteuil/
 Recycled cotton rags for car detailing, car washes and garages in Auteuil, Laval: white $64, coloured $40 per 25 lb bag, delivery from $25.
-- Q: How much is delivery in Auteuil? A: Delivery is about $25 to $36 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Auteuil? A: Delivery is about $25 to $36 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do the rags replace microfiber? A: Not on paint. They replace microfiber for wheels, engines, door jambs and big messes, where it wears out fast.
 - Q: Which rag for car windows? A: White T-shirt rags, clean and dry for the final wipe. Skip fabric softener when you wash them: it streaks.
 
 ### Rags and shop rags in Repentigny
 URL: https://entretienlaval.ca/en/rags-repentigny/
-Recycled rags delivered in Repentigny and Le Gardeur: 25 lb bag, coloured T-shirt $40 or white $64, delivery from $66, from 4 bags, or pickup in Laval.
-- Q: How much is delivery in Repentigny? A: Delivery is about $66 to $74 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+Recycled rags delivered in Repentigny and Le Gardeur: 25 lb bag, coloured T-shirt $40 or white $64, delivery from $66, from 4 bags.
+- Q: How much is delivery in Repentigny? A: Delivery is about $66 to $74 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do you deliver to the Le Gardeur sector? A: Yes, Le Gardeur is part of Repentigny and of our North Shore zone, on the same terms.
-- Q: I only need one bag, what can I do? A: North Shore delivery starts at 4 bags. For 1 to 3 bags, pickup is free at 1355 boul. Le Corbusier, Laval.
+- Q: I only need one bag, what can I do? A: The minimum is 4 bags per delivery. You can mix products, or order together with a shop next door.
 
 ### Rags and shop rags in Mascouche
 URL: https://entretienlaval.ca/en/rags-mascouche/
-Recycled rags for job sites, excavation, trucking and farms in Mascouche: $40 per 25 lb bag, delivery from $56, from 4 bags, or free pickup in Laval.
-- Q: How much is delivery in Mascouche? A: Delivery is about $56 to $58 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+Recycled rags for job sites, excavation, trucking and farms in Mascouche: $40 per 25 lb bag, delivery from $56, from 4 bags.
+- Q: How much is delivery in Mascouche? A: Delivery is about $56 to $58 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Can you deliver straight to a Mascouche job site? A: Yes, to any address in the North Shore zone: about $56 to $58 per order, from 4 bags. Add receiving hours in the instructions.
 - Q: Is Mascouche covered with Terrebonne? A: Yes, see our Terrebonne page too. Mascouche has the same North Shore delivery terms.
 
 ### Rags and shop rags in Saint-Eustache
 URL: https://entretienlaval.ca/en/rags-saint-eustache/
-Recycled shop rags for machining, fabrication and garages in Saint-Eustache: 25 lb bag from $40, delivery from $36, from 4 bags, or pickup in Laval.
-- Q: How much is delivery in Saint-Eustache? A: Delivery is about $36 to $42 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+Recycled shop rags for machining, fabrication and garages in Saint-Eustache: 25 lb bag from $40, delivery from $36, from 4 bags.
+- Q: How much is delivery in Saint-Eustache? A: Delivery is about $36 to $42 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do you deliver to Deux-Montagnes too? A: Yes, Deux-Montagnes is also in our North Shore zone: about $36 to $42 per order, from 4 bags.
 - Q: Which rag for cutting oil on finished parts? A: White T-shirt rags, with no dye transfer. Terry is thicker and also available ($40 coloured, $50 white).
 
 ### Rags and shop rags in Rosemère
 URL: https://entretienlaval.ca/en/rags-rosemere/
 Recycled rags for restaurants, shops and cleaning companies in Rosemère: 25 lb bag, coloured $40 or white $64, delivery $32, from 4 bags.
-- Q: How much is delivery in Rosemère? A: Delivery is about $32 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Rosemère? A: Delivery is about $32 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Can these rags be used on kitchen counters? A: For food-contact surfaces, use dedicated cloths under MAPAQ rules. Our rags are for cleaning: grease, floors, equipment, stainless steel.
 - Q: Can I mix coloured and white to reach 4 bags? A: Yes, the 4-bag minimum applies to the order total.
 
 ### Rags and shop rags in Brossard
 URL: https://entretienlaval.ca/en/rags-brossard/
-Recycled rags delivered in Brossard: DIX30 restaurants, garages, cleaning crews. 25 lb bag from $40, delivery from $54, from 4 bags, or pickup in Laval.
-- Q: How much is delivery in Brossard? A: Delivery is about $54 to $58 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+Recycled rags delivered in Brossard: DIX30 restaurants, garages, cleaning crews. 25 lb bag from $40, delivery from $54, from 4 bags.
+- Q: How much is delivery in Brossard? A: Delivery is about $54 to $58 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Is Brossard in the South Shore zone? A: Yes: about $54 to $58 delivery per order, from 4 bags, within 5 days of payment. The form checks your postal code.
 - Q: Do you also deliver to Longueuil and Saint-Lambert? A: Yes, on the same South Shore terms. See our Longueuil page too.
 
 ### Order rags online
 URL: https://entretienlaval.ca/en/order/
-Order recycled rags online: 25 lb bags from $40, delivered in Laval, Montréal and both Shores, or free pickup in Laval. PayPal or card.
+Order recycled rags online: 25 lb bags from $40, delivered in Laval, Montréal and both Shores. 4-bag minimum. PayPal or card.
 - Q: Do I need a PayPal account? A: No. The card button lets you pay with a credit or debit card without a PayPal account.
 - Q: When is it delivered? A: Within 5 days of payment. We contact you to set the delivery time.
-- Q: Can I pick up my order? A: Yes, free, from 1 bag, at 1355 boul. Le Corbusier, Laval. Choose “Pickup” in the form: we email you when the order is ready.
-- Q: How much is delivery? A: The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Laval (postal code H7): $15 to $43 per order, minimum 4 bags. Montréal (other H postal codes): $18 to $59 per order, minimum 4 bags. Rive-Sud (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay): $46 to $70 per order, minimum 4 bags. Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel): $32 to $74 per order, minimum 4 bags. Pickup at 1355 boul. Le Corbusier, Laval: free, from 1 bag. Plus tax.
+- Q: Can I pick up my order? A: No, we only offer delivery, with a 4-bag minimum.
+- Q: How much is delivery? A: The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Laval (postal code H7): $15 to $43 per order, minimum 4 bags. Montréal (other H postal codes): $18 to $59 per order, minimum 4 bags. Rive-Sud (Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay): $46 to $70 per order, minimum 4 bags. Rive-Nord (Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel): $32 to $74 per order, minimum 4 bags. Plus tax.
 - Q: Is there a fee for paying online? A: No. You pay the product price, delivery and taxes, the same as an order by quote.
 - Q: Can I return my order? A: No, all sales are final. If you receive the wrong product or a damaged 25 lb bag, email info@entretienlaval.ca and we will replace it.
 
@@ -1594,122 +1594,122 @@ URL: https://entretienlaval.ca/en/print-shop-rags/
 Wiping rags for printing companies: clean presses, rollers, blankets and screens. White T-shirt rags that won't bleed, $64 per 25 lb bag, Laval and Montréal.
 - Q: Which rag should I use to clean an offset press? A: White T-shirt rags: soft, low-lint cotton that won't bleed with cleaning solvents.
 - Q: Are the rags good for screen printing? A: Yes, for wiping screens, squeegees and ink. Use the cleaner recommended by the ink manufacturer.
-- Q: How much is a bag of print shop rags? A: $64 per 25 lb bag of white T-shirt rags, before tax. From 50 bags, $54 with pickup in Laval.
+- Q: How much is a bag of print shop rags? A: $64 per 25 lb bag of white T-shirt rags, before tax. From 50 bags, $54, delivery by quote.
 
 ### Rags for hardware stores and building material suppliers
 URL: https://entretienlaval.ca/en/hardware-building-supply-rags/
 Recycled shop rags in 25 lb bags for hardware stores and building material suppliers: resell to contractors or use in your yard. Distributor price from 50 bags.
-- Q: Do you offer a resale price for hardware stores? A: Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt before tax, with pickup in Laval.
+- Q: Do you offer a resale price for hardware stores? A: Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt before tax, delivery by quote.
 - Q: Are the bags ready to sell? A: Yes. They are sealed 25 lb bags, easy to store and put at the counter.
 - Q: Do you deliver to building suppliers outside Montréal? A: Yes, elsewhere in Québec from 1,000 lb (40 bags) per delivery, with a fee based on distance.
 
 ### Wiping rags for buyers and procurement teams
 URL: https://entretienlaval.ca/en/rag-procurement-buyers/
 For buyers, factories and procurement teams: published prices for wiping rags in 25 lb bags, supplier sheet, CSV catalogue and an AI agent (MCP) for purchasing.
-- Q: Where can I find wholesale wiping rag prices? A: Here: $40 coloured and $64 white T-shirt per 25 lb bag, $31 and $54 from 50 bags with pickup in Laval, before tax.
+- Q: Where can I find wholesale wiping rag prices? A: Here: $40 coloured and $64 white T-shirt per 25 lb bag, $31 and $54 from 50 bags, delivery by quote, before tax.
 - Q: Can you be set up as a vendor in our system? A: Yes. The supplier sheet gives the NEQ business number, GST and QST numbers, address and payment methods. The CSV catalogue imports into most purchasing systems.
 - Q: Can an AI agent get a price without calling? A: Yes. Our MCP server and API compute the exact total with delivery and tax, and can pass on a quote request.
 
 ### Rags and shop rags in Saint-Laurent
 URL: https://entretienlaval.ca/en/rags-saint-laurent-montreal/
 Wiping rag supplier for Saint-Laurent factories and shops: 25 lb bag from $40, delivery from $21, from 4 bags, no maximum quantity.
-- Q: How much is delivery in Saint-Laurent? A: Delivery is about $21 to $29 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Saint-Laurent? A: Delivery is about $21 to $29 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do you deliver to the Saint-Laurent industrial parks? A: Yes, anywhere in Saint-Laurent (H4 postal codes). For large regular volumes, ask for a quote: there is no maximum quantity.
 - Q: Can you invoice the company? A: Yes. Every order comes with an invoice showing GST and QST, payable by Interac or bank transfer.
 
 ### Rags and shop rags in Anjou
 URL: https://entretienlaval.ca/en/rags-anjou-montreal/
 Recycled rags for garages, warehouses and plants in the Anjou industrial park: 25 lb bag from $40, delivery from $41, from 4 bags.
-- Q: How much is delivery in Anjou? A: Delivery is about $41 to $44 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Anjou? A: Delivery is about $41 to $44 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Which rag for a truck fleet? A: Coloured T-shirt rags at $40 per 25 lb bag: they soak up everyday oil and grease and cost less than white.
 - Q: Do you deliver every month? A: Yes, at the same price: pick the quantity and schedule, with an invoice each delivery.
 
 ### Rags and shop rags in Montréal-East and Pointe-aux-Trembles
 URL: https://entretienlaval.ca/en/rags-montreal-east-pointe-aux-trembles/
 Wiping rags for heavy industry in east Montréal: refining, petrochemicals, metal. 25 lb bag from $40, delivery from $51, from 4 bags.
-- Q: How much is delivery in Montréal-East and Pointe-aux-Trembles? A: Delivery is about $51 to $52 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Montréal-East and Pointe-aux-Trembles? A: Delivery is about $51 to $52 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Can you supply a plant shutdown? A: Yes. Online up to 10 bags; above that, ask for a quote with the date and quantity.
 - Q: Do the rags handle solvents? A: Recycled cotton suits most common solvents. Soaked rags must go in a closed metal container.
 
 ### Rags and shop rags in Saint-Léonard
 URL: https://entretienlaval.ca/en/rags-saint-leonard-montreal/
 Recycled rags for body shops, contractors and restaurants in Saint-Léonard: 25 lb bag from $40, delivery from $33, from 4 bags.
-- Q: How much is delivery in Saint-Léonard? A: Delivery is about $33 to $45 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Saint-Léonard? A: Delivery is about $33 to $45 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Which rag for paint prep? A: White T-shirt rags: thin cotton, no colour transfer, little lint. Use a clean rag for the final pass.
 - Q: Do you deliver from 4 bags in Saint-Léonard? A: Yes: about $33 to $45 per order, from 4 bags, within 5 days of payment.
 
 ### Rags and shop rags in Montréal-Nord
 URL: https://entretienlaval.ca/en/rags-montreal-north/
 Recycled rags for garages, body shops and tire centres in Montréal-North: 25 lb bag from $40, delivery from $25, from 4 bags.
-- Q: How much is delivery in Montréal-Nord? A: Delivery is about $25 to $34 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
-- Q: Can I pick up in Laval? A: Yes, free from 1 bag at 1355 boul. Le Corbusier, a few minutes from Montréal-North over the Pie-IX bridge.
+- Q: How much is delivery in Montréal-Nord? A: Delivery is about $25 to $34 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
+- Q: Can I pick up in Laval? A: No, we only offer delivery, with a 4-bag minimum.
 - Q: How many bags does a garage need per month? A: Often 2 to 4 bags for a small garage. Our guide gives a simple way to estimate it.
 
 ### Rags and shop rags in Lachine
 URL: https://entretienlaval.ca/en/rags-lachine-montreal/
 Wiping rags for workshops, plants and warehouses in the Lachine industrial area: 25 lb bag from $40, delivery from $39, from 4 bags.
-- Q: How much is delivery in Lachine? A: Delivery is about $39 to $48 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Lachine? A: Delivery is about $39 to $48 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do you deliver to Lachine and Dorval? A: Yes, the whole island of Montréal is in the Montréal zone: $18 to $59 per order, from 4 bags.
 - Q: Which rag for cutting oil? A: Coloured T-shirt rags for everyday wiping; white for finished parts, with no colour transfer.
 
 ### Rags and shop rags in LaSalle
 URL: https://entretienlaval.ca/en/rags-lasalle-montreal/
 Recycled rags for plants, contractors and cleaning crews in LaSalle: 25 lb bag from $40, delivery $44, from 4 bags.
-- Q: How much is delivery in LaSalle? A: Delivery is about $44 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in LaSalle? A: Delivery is about $44 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do you also deliver to Verdun and the South-West? A: Yes, the whole island of Montréal (H postal codes, except H7 which is Laval): $18 to $59 per order, from 4 bags.
 - Q: Are the rags clean? A: Yes: washed in hot water, sorted, heat-treated, with no buttons or zippers.
 
 ### Rags and shop rags in Pointe-Claire and Dorval
 URL: https://entretienlaval.ca/en/rags-west-island-pointe-claire-dorval/
 Recycled rag supplier for West Island plants and businesses (Pointe-Claire, Dorval, Kirkland): $40 per 25 lb bag, delivery from $38, from 4 bags.
-- Q: How much is delivery in Pointe-Claire and Dorval? A: Delivery is about $38 to $47 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Pointe-Claire and Dorval? A: Delivery is about $38 to $47 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Is the West Island in the Montréal zone? A: Yes: Pointe-Claire, Dorval, Kirkland, Beaconsfield and the other island towns (H9 postal codes) get $18 to $59 delivery per order, from 4 bags.
 - Q: Do you have a supplier profile? A: Yes: NEQ, GST and QST numbers, contacts and terms are on our supplier profile, ready for vendor setup.
 
 ### Rags and shop rags in Ahuntsic-Cartierville
 URL: https://entretienlaval.ca/en/rags-ahuntsic-cartierville/
 Recycled rags for Chabanel-area workshops, print shops, garages and restaurants in Ahuntsic-Cartierville: from $40 per 25 lb bag.
-- Q: How much is delivery in Ahuntsic-Cartierville? A: Delivery is about $18 to $24 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Ahuntsic-Cartierville? A: Delivery is about $18 to $24 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Which rag for a printing press? A: White T-shirt rags: they don't bleed and leave little lint on rollers and plates.
-- Q: Is it close to your warehouse? A: Yes, just across the Rivière des Prairies. Free pickup in Laval is an option from 1 bag.
+- Q: Is it close to your warehouse? A: Yes, just across the Rivière des Prairies. We deliver, 4-bag minimum.
 
 ### Rags and shop rags in downtown Montréal (Ville-Marie)
 URL: https://entretienlaval.ca/en/rags-downtown-montreal/
 Recycled cotton cleaning rags for cleaning companies, property managers and restaurants in downtown Montréal: from $40 per 25 lb bag.
-- Q: How much is delivery in downtown Montréal (Ville-Marie)? A: Delivery is about $33 to $46 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in downtown Montréal (Ville-Marie)? A: Delivery is about $33 to $46 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Can you deliver to an office tower? A: Yes, to the building's receiving address. Add the dock or delivery hours to the order.
 - Q: Rags or paper for cleaning? A: Washable rags replace much of the paper and cost less per use. See our rags vs paper guide.
 
 ### Rags and shop rags in Boucherville
 URL: https://entretienlaval.ca/en/rags-boucherville/
 Wiping rags for the Boucherville industrial park: plants, trucking, warehouses. 25 lb bag from $40, delivery $57, from 4 bags.
-- Q: How much is delivery in Boucherville? A: Delivery is about $57 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Boucherville? A: Delivery is about $57 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Is Boucherville in the South Shore zone? A: Yes (J4B postal codes): about $57 per order, from 4 bags, within 5 days of payment.
 - Q: Is there a maximum quantity? A: No. Online up to 10 bags per order; above that, ask for a quote.
 
 ### Rags and shop rags in Saint-Hubert
 URL: https://entretienlaval.ca/en/rags-saint-hubert/
 Recycled rags for garages, body shops and contractors in Saint-Hubert: 25 lb bag from $40, delivery from $60, from 4 bags.
-- Q: How much is delivery in Saint-Hubert? A: Delivery is about $60 to $61 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Saint-Hubert? A: Delivery is about $60 to $61 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do you deliver to Saint-Hubert? A: Yes, with the South Shore zone (J3Y and J4T postal codes): about $60 to $61 per order, from 4 bags.
-- Q: Can I order a single bag? A: South Shore delivery starts at 4 bags. For 1 to 3 bags: free pickup in Laval.
+- Q: Can I order a single bag? A: No, it's 4 bags minimum per delivery. You can mix products.
 
 ### Rags and shop rags in Châteauguay
 URL: https://entretienlaval.ca/en/rags-chateauguay/
 Recycled rags for contractors, plumbers and cleaning crews in Châteauguay: 25 lb bag from $40, delivery from $60, from 4 bags.
-- Q: How much is delivery in Châteauguay? A: Delivery is about $60 to $65 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in Châteauguay? A: Delivery is about $60 to $65 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Is Châteauguay in your zone? A: Yes (J6J and J6K postal codes): about $60 to $65 per order, from 4 bags.
 - Q: Do the rags have buttons? A: No: buttons, zippers and thick seams are removed during sorting.
 
 ### Rags and shop rags in La Prairie and Candiac
 URL: https://entretienlaval.ca/en/rags-la-prairie-candiac/
 Wiping rags for the Candiac and La Prairie industrial parks: machining, fabrication, warehouses. From $40 per 25 lb bag, delivery $66, from 4 bags.
-- Q: How much is delivery in La Prairie and Candiac? A: Delivery is about $66 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment, or free pickup at 1355 boul. Le Corbusier, Laval.
+- Q: How much is delivery in La Prairie and Candiac? A: Delivery is about $66 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do you deliver to La Prairie and Candiac? A: Yes (J5R postal codes): South Shore zone, about $66 per order, from 4 bags.
 - Q: Do you do regular deliveries? A: Yes: every 2 weeks or every month, at the same price, with an invoice.
 
 ## FAQ
-- Q: Where can I buy rags in bulk in Laval? A: From Entretien Laval (ECO Rags): recycled cotton wiping rags and shop rags, washed and heat-treated against bedbugs, in 25 lb bags. $40 coloured, $64 white T-shirt, before tax. Delivery in Laval from 4 bags (from $15), Montréal from 4 bags (from $18), pickup in Laval available. See wholesale rags.
+- Q: Where can I buy rags in bulk in Laval? A: From Entretien Laval (ECO Rags): recycled cotton wiping rags and shop rags, washed and heat-treated against bedbugs, in 25 lb bags. $40 coloured, $64 white T-shirt, before tax. Delivery in Laval from 4 bags (from $15), Montréal from 4 bags (from $18). See wholesale rags.
 - Q: How much does a 25 lb bag of rags cost? A: $40 per 25 lb bag for coloured T-shirt rags and $64 for white T-shirt rags, before tax (terry: $40 coloured, $50 white). Delivery is extra and depends on your location. See products.
 - Q: What's in a 25 lb bag? A: 25 lb of recycled cotton rags of a single type: white or coloured T-shirt (terry: $40 coloured, $50 white). The rags are washed, sorted and heat-treated against bedbugs.
 - Q: What's the difference between terry and T-shirt rags? A: T-shirt (jersey) is thin, soft and flexible: ideal for general use, hands and delicate surfaces. Terry (towel cloth) is thicker. Terry: $40 coloured, $50 white; use coloured or white T-shirt rags instead.
@@ -1717,7 +1717,7 @@ Wiping rags for the Candiac and La Prairie industrial parks: machining, fabricat
 - Q: Do you deliver? Where? A: Yes, to your address: Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand and the rest of Greater Montreal. Elsewhere in Québec we deliver from 1,000 lb per delivery. The fee depends on the location. See delivery.
 - Q: Do you ship elsewhere in Canada? A: Yes, to distributors only: 50-bag minimum at $31 coloured and $54 white T-shirt, freight quoted per order. See rag supplier in Canada.
 - Q: How do I order? A: Fill in the quote form or email info@entretienlaval.ca. Orders are paid upfront and delivered within 5 days of payment.
-- Q: Is there a minimum order? A: Yes: 4 bags for delivery in Laval (from $15), Montréal (from $18), the North Shore (from $32) or the South Shore (from $46). Outside Laval, Montréal, the South Shore and the North Shore, the minimum is 1,000 lb (40 bags) per delivery. Pickup in Laval has no minimum.
+- Q: Is there a minimum order? A: Yes: 4 bags for delivery in Laval (from $15), Montréal (from $18), the North Shore (from $32) or the South Shore (from $46). Outside Laval, Montréal, the South Shore and the North Shore, the minimum is 1,000 lb (40 bags) per delivery. We do not offer pickup.
 - Q: Are the rags clean? A: Yes. We remove metal, buttons and zippers, then every lot is washed in hot water, heat-treated against bedbugs, cut into ready-to-use pieces and packed in Laval. They smell fresh.
 - Q: Do you offer samples? A: Yes, on request, so you can check quality and size before a first order.
 - Q: Can you deliver automatically every month? A: Yes. Choose the quantity and the schedule (every 2 weeks or every month) and we deliver without you having to call, at the same price, paid on delivery with an invoice. Change or stop anytime by email.

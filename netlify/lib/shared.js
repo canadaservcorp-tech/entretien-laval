@@ -47,7 +47,6 @@ function validate(b) {
   }
   const bags = lines.reduce((s, l) => s + l.qty, 0);
   if (bags < 1 || bags > CAT.max) return { error: 'qty' };
-  const mode = b.mode === 'pickup' && CAT.pickup ? 'pickup' : 'delivery';
   const c = b.contact || {};
   const contact = {
     nom: str(c.nom, 100), entreprise: str(c.entreprise, 100), courriel: str(c.courriel, 254),
@@ -58,16 +57,12 @@ function validate(b) {
   contact.code_postal = pc.length === 6 ? pc.slice(0, 3) + ' ' + pc.slice(3) : pc;
   if (!contact.nom || contact.telephone.length < 7) return { error: 'fields' };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.courriel)) return { error: 'email' };
-  if (mode === 'pickup') {
-    contact.adresse = ''; contact.ville = ''; contact.code_postal = '';
-    return { lang, lines, contact, zone: CAT.pickup, mode };
-  }
   if (!contact.adresse || !contact.ville) return { error: 'fields' };
   if (!new RegExp(CAT.postal).test(contact.code_postal)) return { error: 'postal' };
   const zone = zoneFor(contact.code_postal);
   if (!zone) return { error: 'postal' };
   if (bags < zone.min_bags) return { error: 'min' };
-  return { lang, lines, contact, zone, mode };
+  return { lang, lines, contact, zone };
 }
 
 function apiBase() {
@@ -108,14 +103,14 @@ function orderBody(v) {
           tax_total: { currency_code: 'CAD', value: fx(t.gst + t.qst) },
         },
       },
-      ...(v.mode === 'pickup' ? {} : { shipping: {
+      shipping: {
         name: { full_name: v.contact.nom },
         address: { address_line_1: v.contact.adresse, admin_area_2: v.contact.ville, admin_area_1: 'QC', postal_code: v.contact.code_postal, country_code: 'CA' },
-      } }),
+      },
     }],
     application_context: {
       brand_name: 'Chiffons ÉCO – Entretien Laval', locale: v.lang === 'fr' ? 'fr-CA' : 'en-CA',
-      shipping_preference: v.mode === 'pickup' ? 'NO_SHIPPING' : 'SET_PROVIDED_ADDRESS', user_action: 'PAY_NOW',
+      shipping_preference: 'SET_PROVIDED_ADDRESS', user_action: 'PAY_NOW',
     },
   };
 }
