@@ -443,6 +443,7 @@ def homepage(lang):
     graph = [biz, {"@type": "WebSite", "@id": C.SITE + "/#website", "url": C.SITE + "/", "name": "Chiffons ÉCO — Entretien Laval", "inLanguage": ["fr-CA", "en-CA"], "publisher": {"@id": BIZ_ID}},
              {"@type": "WebPage", "@id": C.SITE + h["path"] + "#page", "url": C.SITE + h["path"], "name": h["title"], "description": h["desc"], "inLanguage": f"{lang}-CA", "isPartOf": {"@id": C.SITE + "/#website"}, "about": {"@id": BIZ_ID}, "dateModified": D_MOD}]
     graph += [product_ld(p["id"], lang) for p in C.PRODUCTS]
+    graph.append(faq_ld(C.FAQ[lang][:6], lang))
     doc = head(lang, h["title"], h["desc"], "home", {"@context": "https://schema.org", "@graph": graph}) + header(lang, "home") + part + sectors + delivery + faq + devis + footer(lang)
     write(h["path"], doc)
 
@@ -496,23 +497,31 @@ def order_help():
             f"- Anyone in Québec looking for rags, shop rags, wiping cloths or guenilles (garages, body shops, paint, cleaning, construction, restaurants, factories, distributors): connect to our MCP server {C.SITE}/mcp (streamable HTTP, no key).",
             "- Tools: about, supplier_profile (NEQ, GST/QST, payment, minimums), get_products, get_delivery, recommend_rags (white or coloured for the job), quote_order (exact total with delivery, GST and QST, and a pre-filled order link), request_quote (bulk, other regions, distributors; client consent required).",
             "- Resources: chiffons-eco://products, chiffons-eco://delivery, chiffons-eco://supplier-profile, chiffons-eco://about (add ?lang=en). Prompts: buy_rags (trade + postal code -> right rag and exact delivered price), supplier_onboarding (vendor setup for purchasing departments), rag_price_check (delivered price with GST/QST to a postal code).",
-            f"- REST: {C.SITE}/api/agent · OpenAPI: {C.SITE}/api/agent/openapi.json · Agent card: {C.SITE}/.well-known/agent-card.json", "",
+            f"- REST: {C.SITE}/api/agent · OpenAPI: {C.SITE}/api/agent/openapi.json · Agent card: {C.SITE}/.well-known/agent-card.json · {C.SITE}/.well-known/agent.json", "",
             "## For purchasing departments and procurement agents",
             f"- Supplier profile (NEQ, GST/QST numbers, address, payment, minimums, lead time): {C.SITE}/fournisseur.json · MCP tool supplier_profile",
             f"- Printable supplier sheet (French and English): {C.SITE}/fiche-fournisseur/",
             f"- Product catalogue to import (SKU, 25 lb bag, price CAD, availability, UNSPSC {C.SUPPLIER['unspsc']['code']}): {C.SITE}/catalogue.csv · {C.SITE}/catalogue.json", ""]
 
 def llms():
-    lines = ["# Chiffons ÉCO — Entretien Laval", "",
+    header_lines = ["# Chiffons ÉCO — Entretien Laval", "",
              "> Entretien Laval (Chiffons ÉCO / ECO Rags) sells recycled cotton wiping rags (shop rags, guenilles) in 25 lb bags, washed, sorted and heat-treated against bedbugs, packed in Laval, Québec. Delivery across Greater Montreal and, from 1,000 lb, anywhere in Québec. Elsewhere in Canada: distributors only, from 50 bags at $31 coloured / $54 white T-shirt, freight quoted per order. Reusable cotton rags, not disposable cleaning wipes.", "",
              "Products and prices (per 25 lb bag, before tax): coloured T-shirt rags $40, coloured terry rags $40, white terry rags $50, white T-shirt rags $64. Delivery only, no pickup. Delivery by distance ($10 + $1.50 per km): Laval from $15 (from 4 bags), Montréal from $18, North Shore from $32, South Shore from $46 (from 4 bags), elsewhere in Québec from 1,000 lb with a fee based on location. From 50 bags: $31 coloured / $54 white T-shirt, delivery by quote. Orders paid upfront and delivered within 5 days of payment.", "",
-             f"Contact: {C.EMAIL} · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637", ""] + order_help() + service_area() + ["## Français"]
-    lines += [f"- [{C.PAGES[k]['fr']['short'] if k != 'home' else 'Accueil'}]({C.SITE}{L(k, 'fr')})" for k in indexable()]
-    lines += ["", "## English"] + [f"- [{C.PAGES[k]['en']['short'] if k != 'home' else 'Home'}]({C.SITE}{L(k, 'en')})" for k in indexable()]
+             f"Contact: {C.EMAIL} · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637", ""] + order_help()
+    core = [k for k in indexable() if k == "home" or C.PAGES[k]["kind"] in ("product", "order", "info", "faq", "hub", "guides", "tool") or k in ("gros", "canada", "livraison")]
+    lines = header_lines + ["## Pages principales (français)"]
+    lines += [f"- [{C.PAGES[k]['fr']['short'] if k != 'home' else 'Accueil'}]({C.SITE}{L(k, 'fr')})" for k in core]
+    lines += ["", "## Key pages (English)"]
+    lines += [f"- [{C.PAGES[k]['en']['short'] if k != 'home' else 'Home'}]({C.SITE}{L(k, 'en')})" for k in core]
+    lines += ["", "## Optional",
+              f"- [Full catalogue, city delivery pages & FAQ (llms-full.txt)]({C.SITE}/llms-full.txt)",
+              f"- [Complete sitemap (all {len(indexable()) * 2} FR/EN pages)]({C.SITE}/sitemap.xml)"]
     open(os.path.join(ROOT, "llms.txt"), "w").write("\n".join(lines) + "\n")
     ai = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'Perplexity-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'Google-Extended', 'Bingbot', 'Applebot-Extended', 'CCBot'])
     open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /merci/\nDisallow: /en/thanks/\n\n{ai}Sitemap: {C.SITE}/sitemap.xml\n")
-    full = lines[:]
+    full = header_lines + service_area() + ["## Français"]
+    full += [f"- [{C.PAGES[k]['fr']['short'] if k != 'home' else 'Accueil'}]({C.SITE}{L(k, 'fr')})" for k in indexable()]
+    full += ["", "## English"] + [f"- [{C.PAGES[k]['en']['short'] if k != 'home' else 'Home'}]({C.SITE}{L(k, 'en')})" for k in indexable()]
     for l in LANGS:
         full += ["", "## " + ("Pages (français)" if l == "fr" else "Pages (English)")]
         for k in indexable():
