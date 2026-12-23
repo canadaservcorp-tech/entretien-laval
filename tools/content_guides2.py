@@ -100,7 +100,7 @@ P["glossaire"] = {"kind": "guide", "img": TEXT, "rel": ["guide-ratine", "couleur
   "eyebrow": "Guide · lexique", "h1": "Guenille, chiffon, linge, ratine : le lexique des chiffons",
   "lede": "Au Québec, on dit guenille, chiffon ou linge. En anglais, rag, wiper ou shop rag. Voici ce que chaque mot veut dire.",
   "card": "Le vocabulaire québécois et anglais des chiffons, mot par mot.", "alt": "Textiles de coton récupérés",
-  "body": "<p>Les mots changent d'une région et d'un métier à l'autre. Ce lexique vous aide à comparer les offres et à commander le bon produit.</p><p><b>Vous cherchez des guenilles à acheter?</b> Chiffons ÉCO vend des guenilles de coton recyclé, lavées et traitées anti-punaises, en sacs de 25 lb : 40 $ en couleur, 64 $ en t-shirt blanc, avant taxes. Livraison à Laval (dès 15 $) et à Montréal (dès 18 $, minimum 2 sacs).</p>",
+  "body": "<p>Les mots changent d'une région et d'un métier à l'autre. Ce lexique vous aide à comparer les offres et à commander le bon produit.</p><p><b>Vous cherchez des guenilles à acheter?</b> Chiffons ÉCO vend des guenilles de coton recyclé, lavées et traitées anti-punaises, en sacs de 25 lb : 40 $ en couleur, 64 $ en t-shirt blanc, avant taxes. Livraison à Laval (dès 15 $) et à Montréal (dès 18 $, minimum 4 sacs).</p>",
   "terms": [("Guenille", "Mot québécois pour un chiffon fait d'un vieux tissu, utilisé pour nettoyer ou essuyer. « Des guenilles » se vendent souvent au poids, en sac."),
             ("Chiffon d'essuyage", "Terme général pour un morceau de tissu servant à essuyer : huile, graisse, liquides, poussière. En anglais : wiping rag ou wiper."),
             ("Chiffon d'atelier", "Chiffon utilisé dans les garages et ateliers. En anglais : shop rag."),
@@ -119,7 +119,7 @@ P["glossaire"] = {"kind": "guide", "img": TEXT, "rel": ["guide-ratine", "couleur
   "eyebrow": "Guide · glossary", "h1": "Rag glossary: Québec French and English terms",
   "lede": "In Québec, people say guenille, chiffon or linge. In English, rag, wiper or shop rag. Here's what each word means.",
   "card": "The Québec French and English rag vocabulary, word by word.", "alt": "Reclaimed cotton textiles",
-  "body": "<p>Words change from one region and trade to the next. This glossary helps you compare offers and order the right product.</p><p><b>Looking to buy guenilles (rags)?</b> ECO Rags sells recycled cotton rags, washed and heat-treated against bedbugs, in 25 lb bags: $40 coloured, $64 white T-shirt, before tax. Delivery in Laval (from $15) and Montréal (from $18, minimum 2 bags).</p>",
+  "body": "<p>Words change from one region and trade to the next. This glossary helps you compare offers and order the right product.</p><p><b>Looking to buy guenilles (rags)?</b> ECO Rags sells recycled cotton rags, washed and heat-treated against bedbugs, in 25 lb bags: $40 coloured, $64 white T-shirt, before tax. Delivery in Laval (from $15) and Montréal (from $18, minimum 4 bags).</p>",
   "terms": [("Guenille", "Québec French for a rag made from old fabric, used for cleaning or wiping. Guenilles are often sold by weight, in bags."),
             ("Chiffon d'essuyage (wiping rag)", "General term for a piece of fabric used to wipe oil, grease, liquids or dust. Also called a wiper."),
             ("Shop rag (chiffon d'atelier)", "A rag used in garages and workshops."),
@@ -276,7 +276,7 @@ P["guide-industriel"] = {"kind": "guide", "img": SHOP, "rel": ["usinage", "garag
 <p>Utilisez le <a href="{{calculateur}}">calculateur de chiffons</a> pour estimer votre consommation par mois selon votre secteur et votre équipe.</p>
 <h2>Prix (avant taxes)</h2>
 <p>[pack] de 25 lb : 40 $ en couleur, 64 $ en t-shirt blanc. À partir de 50 [packs] : 31 $ et 54 $. Voir <a href="{{gros}}">guenilles en gros</a>.</p>""",
-  "faq": [("Où acheter des chiffons industriels pas chers à Laval?", "Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : chiffons recyclés – guenilles couleur à 40 $ le [pack] de 25 lb (1,60 $/lb), t-shirt blanc à 64 $, ou 31 $ / 54 $ dès 50 [packs], avant taxes. Ramassage à Laval ou livraison à Laval (dès 15 $) et Montréal (dès 18 $, dès 2 [packs])."),
+  "faq": [("Où acheter des chiffons industriels pas chers à Laval?", "Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : chiffons recyclés – guenilles couleur à 40 $ le [pack] de 25 lb (1,60 $/lb), t-shirt blanc à 64 $, ou 31 $ / 54 $ dès 50 [packs], avant taxes. Ramassage à Laval ou livraison à Laval (dès 15 $) et Montréal (dès 18 $, dès 4 [packs])."),
   ("Quelle est la différence entre chiffon industriel et chiffon d'atelier?", "Aucune en pratique : les deux désignent des chiffons de coton recyclé pour essuyer l'huile, la graisse et les solvants en usine, en garage ou en atelier."),
           ("Quel chiffon pour un atelier d'usinage?", "Le t-shirt couleur pour l'huile de coupe, le t-shirt blanc pour les pièces finies (ratine : 40 $ en couleur, 50 $ en blanc). Nos chiffons n'ont ni métal ni boutons qui pourraient rayer les pièces."),
           ("Livrez-vous les chiffons industriels?", "Oui : " + ZFEES_FR + ". Ailleurs au Québec, à partir de 1 000 lb.")]},
@@ -300,7 +300,7 @@ P["guide-industriel"] = {"kind": "guide", "img": SHOP, "rel": ["usinage", "garag
 <p>Use the <a href="{{calculateur}}">rag calculator</a> to estimate your monthly use by sector and team size.</p>
 <h2>Prices (before tax)</h2>
 <p>25 lb [pack]: $40 coloured, $64 white T-shirt. From 50 [packs]: $31 and $54. See <a href="{{gros}}">bulk rags</a>.</p>""",
-  "faq": [("Where can I buy cheap industrial rags in Laval?", "At Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: coloured recycled rags at $40 per 25 lb [pack] ($1.60/lb), white T-shirt at $64, or $31 / $54 from 50 [packs], before tax. Pickup in Laval or delivery in Laval (from $15) and Montréal (from $18, from 2 [packs])."),
+  "faq": [("Where can I buy cheap industrial rags in Laval?", "At Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: coloured recycled rags at $40 per 25 lb [pack] ($1.60/lb), white T-shirt at $64, or $31 / $54 from 50 [packs], before tax. Pickup in Laval or delivery in Laval (from $15) and Montréal (from $18, from 4 [packs])."),
   ("What's the difference between industrial rags and shop rags?", "None in practice: both are recycled cotton rags for wiping oil, grease and solvents in plants, garages and shops."),
           ("Which rag is best for a machine shop?", "Coloured T-shirt for cutting oil, white T-shirt for finished parts (terry: $40 coloured, $50 white). Our rags have no metal or buttons that could scratch parts."),
           ("Do you deliver industrial rags?", "Yes: " + ZFEES_EN + ". Elsewhere in Québec, from 1,000 lb.")]}}
@@ -322,16 +322,16 @@ P["guide-metal"] = {"kind": "guide", "img": SHOP, "rel": ["usinage", "soudure", 
 <p>Ratine : 40 $ en couleur, 50 $ en blanc. Pour l'huile de coupe sur des pièces finies, prenez le t-shirt blanc : aucun transfert de teinture. Tous nos chiffons sont sans boutons, fermetures éclair ni métal.</p>
 <h2>Ramassage et livraison</h2>
 <ul><li><b>Ramassage à Laval</b> : 1355 boul. Le Corbusier.</li>
-<li><b>Livraison à Laval</b> : dès 15 $, dès 1 [pack].</li>
-<li><b>Livraison à Montréal</b> : dès 18 $, dès 2 [packs].</li>
+<li><b>Livraison à Laval</b> : dès 15 $, dès 4 [packs].</li>
+<li><b>Livraison à Montréal</b> : dès 18 $, dès 4 [packs].</li>
 <li><b>Livraison Rive-Nord et Rive-Sud</b> : """ + f"{O.fee('rive-nord', 'fr')} et {O.fee('rive-sud', 'fr')}, dès {_Z['rive-sud']['min_bags']} [packs]" + """.</li>
 <li><b>Ailleurs au Québec</b> : à partir de 1 000 lb (40 [packs]).</li></ul>
 <h2>Prix de volume</h2>
 <p>À partir de 50 [packs] : 31 $ en couleur et 54 $ en t-shirt blanc, avant taxes. Facture avec TPS et TVQ. Voir <a href="{{gros}}">guenilles en gros</a> et le <a href="{{calculateur}}">calculateur</a> pour estimer vos besoins par mois.</p>
 <h2>Pages par métier</h2>
 <p><a href="{{usinage}}">Ateliers d'usinage</a> · <a href="{{soudure}}">Soudure et fabrication métallique</a> · <a href="{{guide-industriel}}">Guide d'achat des chiffons industriels</a></p>""",
-  "faq": [("Où acheter des chiffons pour un atelier d'usinage CNC à Montréal?", "Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : t-shirt couleur à 40 $ ou blanc à 64 $ le [pack] de 25 lb (ratine : 40 $ en couleur, 50 $ en blanc), avant taxes. Livraison à Montréal dès 18 $ dès 2 [packs], ou ramassage à Laval."),
-          ("Quel est le chiffon le moins cher pour un atelier de métal à Laval?", "Le [pack] de 25 lb en couleur à 40 $ avant taxes (1,60 $/lb), ou 31 $ dès 50 [packs]. Livraison à Laval dès 15 $ dès 1 [pack]."),
+  "faq": [("Où acheter des chiffons pour un atelier d'usinage CNC à Montréal?", "Chez Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval : t-shirt couleur à 40 $ ou blanc à 64 $ le [pack] de 25 lb (ratine : 40 $ en couleur, 50 $ en blanc), avant taxes. Livraison à Montréal dès 18 $ dès 4 [packs], ou ramassage à Laval."),
+          ("Quel est le chiffon le moins cher pour un atelier de métal à Laval?", "Le [pack] de 25 lb en couleur à 40 $ avant taxes (1,60 $/lb), ou 31 $ dès 50 [packs]. Livraison à Laval dès 15 $ dès 4 [packs]."),
           ("Quel chiffon pour l'huile de coupe?", "Le t-shirt blanc (64 $) si vous ne voulez aucun transfert de teinture sur les pièces, sinon le t-shirt couleur (40 $). Ratine : 40 $ en couleur, 50 $ en blanc.")]},
  "en": {"path": "/en/guides/metal-shop-rags-laval-montreal/", "short": "Rags for metal shops in Laval and Montréal",
   "title": "Rags for machine and metal shops in Laval and Montréal",
@@ -349,16 +349,16 @@ P["guide-metal"] = {"kind": "guide", "img": SHOP, "rel": ["usinage", "soudure", 
 <p>Terry: $40 coloured, $50 white. For cutting oil on finished parts, use white T-shirt rags: no dye transfer. All our rags are free of buttons, zippers and metal.</p>
 <h2>Pickup and delivery</h2>
 <ul><li><b>Pickup in Laval</b>: 1355 boul. Le Corbusier.</li>
-<li><b>Delivery in Laval</b>: from $15, from 1 [pack].</li>
-<li><b>Delivery in Montréal</b>: from $18, from 2 [packs].</li>
+<li><b>Delivery in Laval</b>: from $15, from 4 [packs].</li>
+<li><b>Delivery in Montréal</b>: from $18, from 4 [packs].</li>
 <li><b>North Shore and South Shore delivery</b>: """ + f"{O.fee('rive-nord', 'en')} and {O.fee('rive-sud', 'en')}, from {_Z['rive-sud']['min_bags']} [packs]" + """.</li>
 <li><b>Elsewhere in Québec</b>: from 1,000 lb (40 [packs]).</li></ul>
 <h2>Volume pricing</h2>
 <p>From 50 [packs]: $31 coloured and $54 white T-shirt, before tax. Invoice with GST and QST. See <a href="{{gros}}">wholesale rags</a> and the <a href="{{calculateur}}">calculator</a> to estimate your monthly needs.</p>
 <h2>Pages by trade</h2>
 <p><a href="{{usinage}}">Machine shops</a> · <a href="{{soudure}}">Welding and metal fabrication</a> · <a href="{{guide-industriel}}">Industrial shop rags buying guide</a></p>""",
-  "faq": [("Where can I buy rags for a CNC machine shop in Montréal?", "From Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: T-shirt rags, $40 coloured or $64 white T-shirt per 25 lb [pack] (terry: $40 coloured, $50 white), before tax. Delivery in Montréal from $18 from 2 [packs], or pickup in Laval."),
-          ("What is the cheapest rag for a metal shop in Laval?", "The 25 lb coloured [pack] at $40 before tax ($1.60/lb), or $31 from 50 [packs]. Delivery in Laval from $15 from 1 [pack]."),
+  "faq": [("Where can I buy rags for a CNC machine shop in Montréal?", "From Chiffons ÉCO (Entretien Laval), 1355 boul. Le Corbusier, Laval: T-shirt rags, $40 coloured or $64 white T-shirt per 25 lb [pack] (terry: $40 coloured, $50 white), before tax. Delivery in Montréal from $18 from 4 [packs], or pickup in Laval."),
+          ("What is the cheapest rag for a metal shop in Laval?", "The 25 lb coloured [pack] at $40 before tax ($1.60/lb), or $31 from 50 [packs]. Delivery in Laval from $15 from 4 [packs]."),
           ("Which rag is best for cutting oil?", "White T-shirt rags ($64) if you want no dye transfer on parts, otherwise coloured T-shirt ($40). Terry: $40 coloured, $50 white.")]}}
 
 P["guide-revendeur"] = {"kind": "guide", "img": SHOP, "rel": ["gros", "garage", "guide-prix"],
@@ -426,7 +426,7 @@ P["guide-revendeur"] = {"kind": "guide", "img": SHOP, "rel": ["gros", "garage", 
 P["guide-acheter"] = {"kind": "guide", "img": BAG, "rel": ["couleur", "blancs", "guide-prix"],
  "fr": {"path": "/guides/ou-acheter-des-guenilles/", "short": "Où acheter des guenilles",
   "title": "Où acheter des guenilles à Laval et Montréal? Sacs de 25 lb",
-  "desc": "Acheter des guenilles (chiffons recyclés) à Laval et Montréal : sac de guenilles de 25 lb à 40 $ en couleur ou 64 $ en t-shirt blanc, livré dès 1 sac à Laval.",
+  "desc": "Acheter des guenilles (chiffons recyclés) à Laval et Montréal : sac de guenilles de 25 lb à 40 $ en couleur ou 64 $ en t-shirt blanc, livré dès 4 sacs.",
   "eyebrow": "Guide · acheter", "h1": "Où acheter des guenilles à Laval et Montréal",
   "lede": "Chiffons ÉCO (Entretien Laval) vend des chiffons recyclés – guenilles en coton, en sacs de 25 lb, livrés à Laval, à Montréal et dans le Grand Montréal.",
   "card": "Sac de guenilles, prix à la livre, comment commander.", "alt": "Sac de guenilles de coton de 25 lb",
@@ -439,13 +439,13 @@ P["guide-acheter"] = {"kind": "guide", "img": BAG, "rel": ["couleur", "blancs", 
 <h2>Prix au sac et à la livre</h2>
 <p>Les guenilles se vendent au poids : 1,60 $ la livre en couleur, 2,56 $ en blanc. À partir de 50 [packs] : 31 $ et 54 $ le [pack]. Voir le <a href="{{guide-prix}}">détail des prix</a> et les <a href="{{gros}}">guenilles en gros</a>.</p>
 <h2>Livraison</h2>
-<p>Laval : dès 15 $, dès 1 [pack]. Montréal : dès 18 $, dès 2 [packs]. Ailleurs au Québec : voir les <a href="{{livraison}}">conditions de livraison</a>.</p>""",
+<p>Laval : dès 15 $, dès 4 [packs]. Montréal : dès 18 $, dès 4 [packs]. Ailleurs au Québec : voir les <a href="{{livraison}}">conditions de livraison</a>.</p>""",
   "faq": [("Où acheter des guenilles près de chez moi?", "À Laval et à Montréal, Chiffons ÉCO (Entretien Laval) livre des sacs de guenilles de coton de 25 lb : 40 $ en couleur, 64 $ en t-shirt blanc, avant taxes."),
           ("Vend-on les guenilles à la livre?", "Oui, au poids, en sacs de 25 lb : 1,60 $ la livre en couleur et 2,56 $ en blanc, avant taxes."),
-          ("Peut-on acheter un seul sac de guenilles?", "Oui à Laval, livraison dès 15 $, dès 1 [pack]. À Montréal, la livraison commence à 18 $ dès 2 [packs].")]},
+          ("Peut-on acheter un seul sac de guenilles?", "Oui, en ramassage gratuit à Laval. La livraison commence à 4 [packs].")]},
  "en": {"path": "/en/guides/where-to-buy-rags/", "short": "Where to buy rags",
   "title": "Where to buy rags in Laval and Montréal: 25 lb bags",
-  "desc": "Buy recycled cotton rags in Laval and Montréal: 25 lb bags at $40 coloured or $64 white T-shirt, $1.60 per pound, delivered from 1 bag in Laval.",
+  "desc": "Buy recycled cotton rags in Laval and Montréal: 25 lb bags at $40 coloured or $64 white T-shirt, $1.60 per pound, delivered from 4 bags.",
   "eyebrow": "Guide · buying", "h1": "Where to buy rags in Laval and Montréal",
   "lede": "Chiffons ÉCO (Entretien Laval) sells recycled cotton rags by the pound, in 25 lb bags, delivered in Laval, Montréal and Greater Montreal.",
   "card": "Rags for sale by the bag and by the pound, how to order.", "alt": "25 lb bag of cotton rags",
@@ -458,10 +458,10 @@ P["guide-acheter"] = {"kind": "guide", "img": BAG, "rel": ["couleur", "blancs", 
 <h2>Price per bag and per pound</h2>
 <p>Rags are sold by weight: $1.60 per pound coloured, $2.56 white. From 50 [packs]: $31 and $54 per [pack]. See the <a href="{{guide-prix}}">price details</a> and <a href="{{gros}}">bulk rags</a>.</p>
 <h2>Delivery</h2>
-<p>Laval: from $15, from 1 [pack]. Montréal: from $18, from 2 [packs]. Elsewhere in Québec: see the <a href="{{livraison}}">delivery terms</a>.</p>""",
+<p>Laval: from $15, from 4 [packs]. Montréal: from $18, from 4 [packs]. Elsewhere in Québec: see the <a href="{{livraison}}">delivery terms</a>.</p>""",
   "faq": [("Where can I buy rags near me?", "In Laval and Montréal, Chiffons ÉCO (Entretien Laval) delivers 25 lb bags of recycled cotton rags: $40 coloured, $64 white T-shirt, before tax."),
           ("Can I buy cotton rags by the pound?", "Yes, by weight, in 25 lb bags: $1.60 per pound coloured and $2.56 white, before tax."),
-          ("Can I buy a single bag of rags?", "Yes in Laval, with delivery from $15 from 1 [pack]. In Montréal, delivery is from $18 from 2 [packs].")]}}
+          ("Can I buy a single bag of rags?", "Yes, with free pickup in Laval. Delivery starts at 4 [packs].")]}}
 
 P["guide-peluches"] = {"kind": "guide", "img": TEXT, "rel": ["blancs", "peinture", "guide-ratine"],
  "fr": {"path": "/guides/chiffon-non-pelucheux/", "short": "Chiffon non pelucheux",

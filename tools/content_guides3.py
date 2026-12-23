@@ -29,10 +29,10 @@ P["guide-garage-mois"] = {"kind": "guide", "img": BAG, "rel": ["calculateur", "g
 <h2>Exemples chiffrés</h2>
 <p>Le calcul se fait avec un mois de 52 ÷ 12 semaines, arrondi au sac supérieur, au prix du t-shirt couleur (40 $ le [pack], avant taxes) :</p>
 <table><thead><tr><th>Si vous utilisez…</th><th>Sacs par mois</th><th>Ramassage à Laval</th><th>Livré à Laval (dès 15 $)</th></tr></thead><tbody>
-<tr><td>1 sac toutes les 2 semaines (12,5 lb/sem.)</td><td>3</td><td>120 $</td><td>135 $</td></tr>
+<tr><td>1 sac toutes les 2 semaines (12,5 lb/sem.)</td><td>3</td><td>120 $</td><td>Dès 4 sacs</td></tr>
 <tr><td>1 sac par semaine (25 lb/sem.)</td><td>5</td><td>200 $</td><td>215 $</td></tr>
 <tr><td>2 sacs par semaine (50 lb/sem.)</td><td>9</td><td>360 $</td><td>375 $</td></tr></tbody></table>
-<p>Ce sont des exemples de calcul, pas des moyennes de l'industrie. La livraison coûte à partir de 15 $ par commande à Laval (dès 1 sac), 18 $ à Montréal et 32 $ sur la Rive-Nord et 46 $ sur la Rive-Sud (dès 2 sacs), selon la distance. Ailleurs, <a href="{{home#devis}}">contactez-nous</a>.</p>
+<p>Ce sont des exemples de calcul, pas des moyennes de l'industrie. La livraison coûte à partir de 15 $ par commande à Laval, 18 $ à Montréal et 32 $ sur la Rive-Nord et 46 $ sur la Rive-Sud (dès 4 sacs), selon la distance. Ailleurs, <a href="{{home#devis}}">contactez-nous</a>.</p>
 <h2>Réduire la consommation sans perdre de temps</h2>
 <ul><li><b>Un bac par baie</b> : les chiffons restent à portée de main et ne traînent pas sur les établis.</li>
 <li><b>Le bon chiffon au bon endroit</b> : couleur pour la mécanique, <a href="{{p-tshirt-blanc}}">blanc</a> seulement pour la carrosserie et les surfaces peintes.</li>
@@ -59,10 +59,10 @@ P["guide-garage-mois"] = {"kind": "guide", "img": BAG, "rel": ["calculateur", "g
 <h2>Worked examples</h2>
 <p>Calculated with a month of 52 ÷ 12 weeks, rounded up to the next bag, at the coloured T-shirt price ($40 per [pack], before tax):</p>
 <table><thead><tr><th>If you use…</th><th>Bags per month</th><th>Pickup in Laval</th><th>Delivered in Laval (from $15)</th></tr></thead><tbody>
-<tr><td>1 bag every 2 weeks (12.5 lb/week)</td><td>3</td><td>$120</td><td>$135</td></tr>
+<tr><td>1 bag every 2 weeks (12.5 lb/week)</td><td>3</td><td>$120</td><td>From 4 bags</td></tr>
 <tr><td>1 bag a week (25 lb/week)</td><td>5</td><td>$200</td><td>$215</td></tr>
 <tr><td>2 bags a week (50 lb/week)</td><td>9</td><td>$360</td><td>$375</td></tr></tbody></table>
-<p>These are example calculations, not industry averages. Delivery is from $15 per order in Laval (from 1 bag), from $18 in Montréal and from $46 on the North and South Shores (from 2 bags). Elsewhere, <a href="{{home#devis}}">contact us</a>.</p>
+<p>These are example calculations, not industry averages. Delivery is from $15 per order in Laval, from $18 in Montréal and $32 on the North Shore and $46 on the South Shore (from 4 bags). Elsewhere, <a href="{{home#devis}}">contact us</a>.</p>
 <h2>Using fewer rags without losing time</h2>
 <ul><li><b>One bin per bay</b>: rags stay within reach and don't pile up on benches.</li>
 <li><b>The right rag in the right place</b>: coloured for mechanics, <a href="{{p-tshirt-blanc}}">white</a> only for body work and painted surfaces.</li>
@@ -280,10 +280,10 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <p>Commencez avec quelques sacs, notez combien de temps ils durent, puis utilisez le <a href="{{calculateur}}">calculateur</a>. Pour un garage, voir <a href="{{guide-garage-mois}}">combien de chiffons par mois</a>. Prévoyez de la place : un sac de 25 lb est compact, mais 20 sacs occupent un coin d'entrepôt.</p>
 <h2>3. Choisir la livraison ou le ramassage</h2>
 <table><thead><tr><th>Zone</th><th>Frais par commande</th><th>Minimum</th></tr></thead><tbody>
-<tr><td>Laval</td><td>dès 15 $</td><td>1 sac</td></tr>
-<tr><td>Montréal</td><td>dès 18 $</td><td>2 sacs</td></tr>
-<tr><td>Rive-Nord</td><td>dès 32 $</td><td>2 sacs</td></tr>
-<tr><td>Rive-Sud</td><td>dès 46 $</td><td>2 sacs</td></tr>
+<tr><td>Laval</td><td>dès 15 $</td><td>4 sacs</td></tr>
+<tr><td>Montréal</td><td>dès 18 $</td><td>4 sacs</td></tr>
+<tr><td>Rive-Nord</td><td>dès 32 $</td><td>4 sacs</td></tr>
+<tr><td>Rive-Sud</td><td>dès 46 $</td><td>4 sacs</td></tr>
 <tr><td>Ramassage au 1355 boul. Le Corbusier, Laval</td><td>Gratuit</td><td>1 sac</td></tr></tbody></table>
 <p>Livraison en 5 jours après le paiement. Hors de ces zones, <a href="{{home#devis}}">contactez-nous</a> : nous vous dirons ce qui est possible pour votre adresse. Voir les villes desservies dans la page <a href="{{livraison}}">livraison</a>.</p>
 <h2>4. Commander et payer</h2>
@@ -312,10 +312,10 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <p>Start with a few bags, note how long they last, then use the <a href="{{calculateur}}">calculator</a>. For a garage, see <a href="{{guide-garage-mois}}">how many rags per month</a>. Plan the space: a 25 lb bag is compact, but 20 bags fill a corner of a warehouse.</p>
 <h2>3. Choose delivery or pickup</h2>
 <table><thead><tr><th>Zone</th><th>Fee per order</th><th>Minimum</th></tr></thead><tbody>
-<tr><td>Laval</td><td>from $15</td><td>1 bag</td></tr>
-<tr><td>Montréal</td><td>from $18</td><td>2 bags</td></tr>
-<tr><td>North Shore</td><td>from $32</td><td>2 bags</td></tr>
-<tr><td>South Shore</td><td>from $46</td><td>2 bags</td></tr>
+<tr><td>Laval</td><td>from $15</td><td>4 bags</td></tr>
+<tr><td>Montréal</td><td>from $18</td><td>4 bags</td></tr>
+<tr><td>North Shore</td><td>from $32</td><td>4 bags</td></tr>
+<tr><td>South Shore</td><td>from $46</td><td>4 bags</td></tr>
 <tr><td>Pickup at 1355 boul. Le Corbusier, Laval</td><td>Free</td><td>1 bag</td></tr></tbody></table>
 <p>Delivered within 5 days of payment. Outside these zones, <a href="{{home#devis}}">contact us</a>: we'll tell you what's possible for your address. See the towns we serve on the <a href="{{livraison}}">delivery</a> page.</p>
 <h2>4. Order and pay</h2>

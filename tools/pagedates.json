@@ -1,866 +1,866 @@
 {
  "/": {
-  "hash": "7a49c1eb244c61d4470da025f58006787a1d008a",
+  "hash": "a55ccdc40558227264166cd6299521877b87110a",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/a-propos/": {
-  "hash": "fb3bb05b7b1ddda2bb90e30dea8831ad6a7d98b0",
+  "hash": "2044e5c587427b15ff405328d7804bc561492c38",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/approvisionnement-chiffons-acheteurs/": {
-  "hash": "5d29f3d4a1f25b241ce3ced0e303b2f524bd84ad",
+  "hash": "33d359e21a78b17bb29ce180f11df1539aa72828",
   "modified": "2026-12-22",
   "published": "2026-12-08"
  },
  "/calculateur-chiffons/": {
-  "hash": "3cd044b38b75c8bebd4cda2132a6615195e95de0",
+  "hash": "2af3405f9710215c52dfcf3eece22073b19a3d4f",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-blancs-recycles/": {
-  "hash": "127057e15842b7bba87982374555ead090e0ad93",
+  "hash": "94ca5a598832bebfaccfc771fc72e89500238e40",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-camions-lourds-transport/": {
-  "hash": "4569c401350ba904b8547e764645fb9b0463d46b",
+  "hash": "c961cfe3568082b137609c237fe34af795b2c143",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/chiffons-carrosserie-debosselage/": {
-  "hash": "90789c6824a4c729f4846f18b942bdb5d004e8d9",
+  "hash": "812a132d95cfb2097e54c791bbb8ab0ec772cecd",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-centres-de-pneus/": {
-  "hash": "662063a5e36ffdf97713283119f8dcc23b3f8add",
+  "hash": "df38a4fd6e7e3075b5427aea920fefbcec00dbbf",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/chiffons-construction-chantier/": {
-  "hash": "bf1263508bde8dfcbb6748384304bad77632e29b",
+  "hash": "305bba7a1d3a6b32913cfba69963e8ee968331a7",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-couleur-recycles/": {
-  "hash": "f570597b895c339d22df0d8a845e0a62c957cc5e",
+  "hash": "8a34814a743ff683d914d7a11692965075bf496c",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-ebenisterie-menuiserie/": {
-  "hash": "ecee4d6b6e311591577ebea9ffe4d71a9a8bea6b",
+  "hash": "0107ded273a977fcff87bf47241a340d92ae62dd",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-entretien-menager-conciergerie/": {
-  "hash": "8fcf6aa49718c660ac648f800bf2128217fd603f",
+  "hash": "b94360860dc27b2b3c5da545166eeade95f1cb57",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-esthetique-automobile-lave-auto/": {
-  "hash": "7f28e500e501488cfe13b489c61bfc9ff014e2ac",
+  "hash": "17a7278a063c654558e85f8d5004853b9f9f88d1",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-fermes-machinerie-agricole/": {
-  "hash": "3fbfcc163fb8becf7f4407b9e41b738b50f03cc7",
+  "hash": "523d767343ed1ea924e152f448e203da4c50f0d8",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-garage-mecanique/": {
-  "hash": "a28838975ddff82fab3c61c1310ac32b83b51aa0",
+  "hash": "0cc42d5c49fd4a00a25e0aeb898572cdf55c24bc",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-ahuntsic-cartierville/": {
-  "hash": "521e98b2b5285e56316656373fc894a6638224dd",
+  "hash": "5172db24ef37b4a97df6c7e988fbd9718182dae9",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-anjou/": {
-  "hash": "708f7bf6477d75e9aa110a377181d5f5e05710c9",
+  "hash": "60dbd4e1bebd8f02ad1271319e70389c5c03363f",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-auteuil/": {
-  "hash": "50c22e77d4906a8e4ed09faafd167bae04f91975",
+  "hash": "4320ad24bbb31c36392e25c9ba7a7cd566a2d3d1",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-beloeil-chambly/": {
-  "hash": "5a6682ea0740220263e84f79e6ba36d774d90772",
+  "hash": "fa91759de09080e77ea1ca2e2be77bc48380b927",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/chiffons-guenilles-blainville-boisbriand/": {
-  "hash": "532f8db36a561c1ae16dc360094ce86f41d8a371",
+  "hash": "a514488a832f5d267a2c5002f28eda46efc3b186",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-boucherville/": {
-  "hash": "6ac505f2e5f5da44933fa608b2ec9e1f7485ae5d",
+  "hash": "09a23b2a7035784724a10a187c0d318bab96f257",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-brossard/": {
-  "hash": "bfce059becd9d7c1b659d5223aa2c2f866ef8b70",
+  "hash": "b8f784760c7b76140d4b7192004eac47ad61f4b6",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-centre-ville-montreal/": {
-  "hash": "4e68785a3b3eca986d34803ab7cbdd34ca1583df",
+  "hash": "330c6d1b0dfafd0a180cc85e36ce6d8730e15584",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-chateauguay/": {
-  "hash": "854d75dc4090df56b950b989e0d43777054a2f12",
+  "hash": "d29a0e232e2920f071b09100cbc033a9243251af",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-chomedey/": {
-  "hash": "d1197f08addbcf5c0d329d9f461585822d3affb0",
+  "hash": "b2746f55e75cd21ff61dabb5e518f139881955b8",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-drummondville/": {
-  "hash": "e0192c0324bb68ec6415c6d196286774c0c7e0b3",
+  "hash": "5c50864e0ee62adebb5a9c2545111450ed1ceb48",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-duvernay/": {
-  "hash": "e38c9686cca75b85d76edc434bfb53eee3ad709b",
+  "hash": "ce06f2c5ad867d3a6a4842a3074dfe078710f43d",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-fabreville/": {
-  "hash": "778c9debe6ab67fc72157a1c3c7ecdee9cfd0004",
+  "hash": "3c0651b28c4a6d3d90b0caaa8d51157ba990d4f3",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-gatineau/": {
-  "hash": "d9250eddab79ebb576f764fddb6085b6783db426",
+  "hash": "bebe4b86c5c0683ef7c9192cd925b181543a5f66",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-granby/": {
-  "hash": "bcc0ddc8df9461a9c8db10a5a199faa1d9167c2d",
+  "hash": "758af5d8ecefd1ea579d9df0d3e45e8c6b137854",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-joliette/": {
-  "hash": "e2e76e9cc107ecb918de16f0b9a533de47e08036",
+  "hash": "3aae9e8c2a1ba283781e85560d18735fc1333cf8",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-la-prairie-candiac/": {
-  "hash": "a0b489d255e729d05b15a9daaca3c79a0593f4bb",
+  "hash": "bbd71db425f0ba02ec643b037c7ff894c8c2dcbc",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-lachine/": {
-  "hash": "8b0fadcd100947f56e3d5ac82ae98fdf0a70dee6",
+  "hash": "01221cdb952c0cf08c3d3aa88ae9ee1780455a3e",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-lasalle/": {
-  "hash": "21df789f997655c5548b406c66df3f499916cc71",
+  "hash": "b28b783b0ae2a95c6493b8a9ce9b032b0f5d141e",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-laval-des-rapides/": {
-  "hash": "cccbdb12cae4e408dbcf876239d8839cf03d5ea8",
+  "hash": "58828f041e8f7015da25349a6895c9baf30c0317",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-laval/": {
-  "hash": "5c122eff1f972816469fcbed74a23fe2dded1016",
+  "hash": "be86cc7685e4ba2bc93ad553422eb23f1d7cb607",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-longueuil/": {
-  "hash": "594f89e55e3f69bbc6f63f98661bb45a4a18bf13",
+  "hash": "eb93b839d103df3dc889f6c928de8b1a628d6b3e",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-mascouche/": {
-  "hash": "dc1336b69b7389f62abba4b222437b2efbee0c38",
+  "hash": "faef90715cbdbd7fcfa3304a6957cfa85a17ec08",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-montreal-est-pointe-aux-trembles/": {
-  "hash": "50cce51164e9ae2d278ce9b3c0304d5a0e0e113b",
+  "hash": "c18f8cdcb3f3bfcc2c6cc4de11c8a9e1ca929bf9",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-montreal-nord/": {
-  "hash": "d33cf4d77d5afbc82db26449a80d6ae7176f2301",
+  "hash": "e394379131e13e34122c4c7b6cc39f3bc5552a33",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-montreal/": {
-  "hash": "e164a27de9b367b5f57f16ea6802f791c5f5b147",
+  "hash": "7be85bf8886b25afe2d03fa6b3ba51dae4e84054",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-pointe-claire-dorval-ouest-de-l-ile/": {
-  "hash": "2b51a4906a5fa5b0d55d5a1d4284473b48df149f",
+  "hash": "23558ac5acb924291dfebe887a27252633bfd97e",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-quebec/": {
-  "hash": "874ee571af091442580ed01c1e633e511fab9054",
+  "hash": "10fc7b10347f2c6ba3af06d6f72c04eb2fbabaf3",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-repentigny/": {
-  "hash": "7d47ac6e43f4eabcbece5f5f3eeed1fd9dc9f58e",
+  "hash": "d912f9758f0433246b5b55a2fc83275ddd5abd0a",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-rive-nord/": {
-  "hash": "e0d129b64ab6070e6fd2253ee8ab520cd6937f55",
+  "hash": "012b2bf98abc878da5572ec92d5eb8545b377786",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-rive-sud/": {
-  "hash": "e9438f99c04e2900defd66839e14afe8077b9dac",
+  "hash": "1e9c5587d4a0fb05958d4bfcfa212c3ebcd3118c",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-rosemere/": {
-  "hash": "4235df27a26feadeffc4c3d1128a74400bd71689",
+  "hash": "e4a07fba58c67f38b8496808c7c8715b0d8b8aad",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-saguenay/": {
-  "hash": "d76460270dad92bef7c2f680dd543727e84c5152",
+  "hash": "e3c02146aaaf2d250e8671d44598a0fad5f0a415",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-saint-eustache/": {
-  "hash": "0cbaf5738d0389336522987e0e520b7522553e41",
+  "hash": "f210dbf975bf71ed4a0d139d788d8e9a6a6d5c0e",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-saint-hubert/": {
-  "hash": "e9f2d0807e481c20436c20d108e5d2f82651b305",
+  "hash": "1ffd1c4bbbcb362b2cd3fe89d45dc52c4fb34c71",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-saint-hyacinthe/": {
-  "hash": "fe212a578b20c7ccb9b4db58d83b6a2f6c4d02fd",
+  "hash": "2d1ae7bf0d3ca15b0a3f9c8a1ef2f8b6fdedc300",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-saint-jean-sur-richelieu/": {
-  "hash": "d35a9e1a7afd827bbe3d95410b0fe35b29839209",
+  "hash": "022968d9435cc2ede457a61e3bf45c0c68f5fca0",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-saint-jerome-mirabel/": {
-  "hash": "eeb68c8b6a724e419f00cc66e8a534bffc8cc397",
+  "hash": "71a18bfb45d911199b6c57e44b13ffe82446d64d",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/chiffons-guenilles-saint-laurent/": {
-  "hash": "87f9a0f53472869e7767b7dfdf83750dd3cb5012",
+  "hash": "697d7005a1bbaa79b11ad43ce7792d360c030737",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-saint-leonard/": {
-  "hash": "0a15fc8e5317718d4fd6fe088ccde463600d2264",
+  "hash": "0e489aa033d2ef8b2d1b35184558ea2643eff76e",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/chiffons-guenilles-sainte-rose/": {
-  "hash": "e76e5774e0da2a4034f944e6c1cf4690850a640e",
+  "hash": "b3b18d70eab14bafc826963442246d5c1cccd877",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-guenilles-sherbrooke/": {
-  "hash": "0dc27e6f684cf3e6848e326ef635956dbd51e74f",
+  "hash": "ae091559988a9d1aaca1aabcf5335e5e3dd84750",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-sorel-tracy/": {
-  "hash": "914022a348042bc1d1f4819acc2cf8eb5f83941a",
+  "hash": "4d6d64550d8d1be21e87210954e22281b4d44cda",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/chiffons-guenilles-terrebonne/": {
-  "hash": "e1107990aa04e65c97627437b4066807b97ad5c1",
+  "hash": "fbe19872b86a501674f62543adfbcde9ea5c54f7",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-trois-rivieres/": {
-  "hash": "de3f8dd4283d1896ce1ae4334bade05c8dccb41a",
+  "hash": "4e4272d8da58198a7f99be72fc778e792d74a1d0",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-guenilles-vaudreuil-dorion/": {
-  "hash": "d99e12dd8142102fb077a83067ca1c1c5910692d",
+  "hash": "55f3aefdd34694f9afb4d6a2f82c28a9ec2a23d6",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-victoriaville/": {
-  "hash": "170d3a8c323b488161f2d749235d4bb0d6502ad3",
+  "hash": "c2ae732815754d41e10a015348f5acf15fe88808",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/chiffons-guenilles-vimont/": {
-  "hash": "6cbbaaebc39e5ed171cd04e25e917b083babb795",
+  "hash": "439d3d959d6956d6f8aaff165fceeb7df6ca34a8",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/chiffons-imprimerie-presse/": {
-  "hash": "344134fb8967db97d0c4cdd2cebf36ce20e40be1",
+  "hash": "9a6299dacaedb01b9532854f19ea5c1615bb6914",
   "modified": "2026-12-22",
   "published": "2026-12-08"
  },
  "/chiffons-industriels-imprimerie/": {
-  "hash": "98fa43e87f73bd39ad07016bf90bb8f8df2b8920",
+  "hash": "8a88a0b6c8b804e5b94c16306a84160f6a462750",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-magasins-pieces-auto-revente/": {
-  "hash": "169b8251283833498cc92e1c6406fb77a00f5959",
+  "hash": "c9e0396d34c0bad7f7fa649c2148d6e5c57cc756",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/chiffons-marinas-bateaux/": {
-  "hash": "a07710a08bc4f391a3c0246efad4375458411394",
+  "hash": "50301f7e15eb30612faa0a8f8297528a89516c1b",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-municipalites-ecoles/": {
-  "hash": "26de68ce39a48ea2022d6a14c5eee9509ea127da",
+  "hash": "bd5ff4a980f86eaa4eeca57d505fac969502d313",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-peinture-finition/": {
-  "hash": "0f52d6546e4683bc94c291235b1d566435aae6c3",
+  "hash": "b060bb8443bd26de584c5dfe3c681cf65ae14eb1",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-plomberie-cvac/": {
-  "hash": "8c9a6824f7a2cc857f049ce34d26fc58af569a2b",
+  "hash": "cb80b234f11b59d42eb6dfbc5a229a5db18a707f",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-quincailleries-materiaux-construction/": {
-  "hash": "904f835bdb3713618d90c7e6505b667de57b738e",
+  "hash": "636ec38256924fb37d7a5c011f3f040556396749",
   "modified": "2026-12-22",
   "published": "2026-12-08"
  },
  "/chiffons-ratine-blanc/": {
-  "hash": "a39e2112816ce0f178b1191e8dadc0de6ac6f9b3",
+  "hash": "6f1532c0ac182e5ce7d34107f3278dcf85a89230",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
  "/chiffons-ratine-couleur/": {
-  "hash": "c2ad486db0c031ea0d66fd82351896a2e633f380",
+  "hash": "a4e6a72e83b1a40119a2a8528fc679360390a8c3",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
  "/chiffons-restauration-cuisine/": {
-  "hash": "3e97ff431ba534f6578a42008cbb21662d26998a",
+  "hash": "7402cf523d3074d0779734ac1dfd39f975cad458",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/chiffons-soudure-fabrication-metallique/": {
-  "hash": "d717d514b18ff3c03cb889d9ea32dd560af9d9ac",
+  "hash": "578966512b71a1c18946f43f3c354fa0ae409508",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/chiffons-t-shirt-blanc/": {
-  "hash": "4f95c42d91648f711bb17d78464dce9c36517721",
+  "hash": "8922daca73767676637d98709844f2a22614b66b",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
  "/chiffons-t-shirt-couleur/": {
-  "hash": "1cb5e84606404efd70fcef29617db6c8ff8bdb07",
+  "hash": "e945b043f8f5770a102ad5167caba153a7e04f74",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
  "/chiffons-usinage-atelier-machinerie/": {
-  "hash": "075ee7c42e285dc139cbaddc7c46f7086fb2e0d5",
+  "hash": "6c57d238711894908d175d3d19d6376873f942d3",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/commander/": {
-  "hash": "0b8ffb4b80d7b619fd31afb24878a5e40f43c054",
+  "hash": "af987ab65334647b26826dd9e422938fe1153851",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/": {
-  "hash": "6984a258613b72cff164fca19fa0d41d563a1cf6",
+  "hash": "133c381686c8556d7cc161e4e19fd26cc5aa8d43",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/about/": {
-  "hash": "f3a4a3bc1f53653f1aed32b6a845b319370ef642",
+  "hash": "f76ceeea114e4aae956b903df7eec4f600f495e6",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/auto-body-shop-rags/": {
-  "hash": "0c5f04ff63a9ccd794738bf58e6845dbadcb8454",
+  "hash": "ffeecb4151c1c085ad405ad51ed25dd58e1f5599",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/auto-parts-store-rags-resale/": {
-  "hash": "08c7366df10a2275620982522c9fc180b98f0850",
+  "hash": "6a369f2dade0e25e828b752db9ae02e83dae3044",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/en/car-detailing-car-wash-rags/": {
-  "hash": "34d661735f17d3b6ae1eb491978b263918d81277",
+  "hash": "8ffc00f6bea00c006805c639998bf19f11799ff9",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/colored-recycled-rags/": {
-  "hash": "91178bcbab183261d1297a5fd50ef0f3e65c9fab",
+  "hash": "238fe96c38de40b39b2d33c0e32a9301af6fc1ba",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/colored-t-shirt-rags/": {
-  "hash": "101449fa85cbdff88fa7ef985c9cd4fa18b69435",
+  "hash": "594351ca28d56cfde12b68e45e3b577fe0f27d50",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
  "/en/colored-terry-rags/": {
-  "hash": "6fd1ce700cd01eae827e68886471cfd31cca04fc",
+  "hash": "5095bd962785b245c5e3cb7b8d8e319856dfd9a2",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
  "/en/construction-site-rags/": {
-  "hash": "db361f75985ae0bd6138c6c7ce320251edf860b4",
+  "hash": "0e21d85344aad1af2fe1f9cb1da8ac2bc07f83cf",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/delivery-greater-montreal/": {
-  "hash": "2e0653e8a95207792b58be3a0a7074a3c194800d",
+  "hash": "fa4f77d7a3f4de287a88a81d5c64470ac4472607",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/faq/": {
-  "hash": "a504fd6c2d640b1888b4a0e9f56c3d59bdbda8b6",
+  "hash": "6522b0d5434fbb383a62775aff27abef85f03bbf",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/farm-machinery-rags/": {
-  "hash": "651744e931d4ffd7448d08407aedd87c587abcfb",
+  "hash": "ca061bec36e5dfdbb324f67ab3daf6ea76b766ec",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/guides/": {
-  "hash": "8d840263de3e1281416d0bba6e2cf51433c91bbd",
+  "hash": "95385345a430ba791820c6db8e63bc4bfcbe6168",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/guides/best-rag-for-staining-wood/": {
-  "hash": "413debcc08ab1af3d7fda2b73db160f826eac584",
+  "hash": "8402e9705a4608ac3bb9ee4cb859ee7125656679",
   "modified": "2026-12-22",
   "published": "2026-11-05"
  },
  "/en/guides/buying-rags-in-bulk-for-business/": {
-  "hash": "063b8dbf1ca9cc055e58b754c42926120515d6b9",
+  "hash": "98783f91c05108a9b4c131c75a23416d37c566f9",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/guides/clean-up-oil-spill-with-rags/": {
-  "hash": "6e62e1f7c32f265c6c0e143495aa145f5d24e4d1",
+  "hash": "0dc470c29539333f82f80a7da0c2dba4a42b8091",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/guides/how-many-rags-per-month-garage/": {
-  "hash": "ecd6c351decd8ae42fb04eaa154b02e2666b443d",
+  "hash": "f5a0f7d3421b049b166d6ad6e6c2cc35bd21998a",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/guides/industrial-shop-rags-buying-guide/": {
-  "hash": "ebdd3b9c28d48e9e0c37b310312fda9577c9b625",
+  "hash": "98b65a883f62f10c714f34e4ede3ffc6d2a59499",
   "modified": "2026-12-22",
   "published": "2026-11-05"
  },
  "/en/guides/lint-free-rags/": {
-  "hash": "06738cb98853c7dc85c7b44c265e68c82d385038",
+  "hash": "fd816c7b01ac092b9bc403cb9e5d5a8bbc75cab6",
   "modified": "2026-12-22",
   "published": "2026-11-08"
  },
  "/en/guides/metal-shop-rags-laval-montreal/": {
-  "hash": "6642c8be1bbf45634087fb16ff35532908391513",
+  "hash": "be1814672bf44aefca3188216dc98fe000bc1e48",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/guides/oily-rags-fire-risk/": {
-  "hash": "4264aaac5fe185ecd94360928186cd89e2c0bc12",
+  "hash": "aca180f3ff5b0d512d6a30e1818114b704e89054",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/guides/rag-glossary-quebec/": {
-  "hash": "418a302d0b6d55031fd5811288ddc6543e9bbd1c",
+  "hash": "8addf0d5c87897aa302579a95b05ce4f3e002cf4",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/guides/rag-prices-laval-montreal/": {
-  "hash": "fbc9acce231b73e867e4b8c066aed1ae120ac9e1",
+  "hash": "8e1d39fc4e5b2fb0f91c1866e9136e3daccaab7c",
   "modified": "2026-12-22",
   "published": "2026-11-05"
  },
  "/en/guides/rags-for-glass-stainless-steel/": {
-  "hash": "bf1ebe88b1cdc79a4d49e8a234889adccd56e6e9",
+  "hash": "4a92de002f0d32a8fcb7ffa73484ebd0961749a3",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/guides/rags-for-solvents-acetone-thinner/": {
-  "hash": "5c4f174080c3bd09102b12decb0266bc83041dba",
+  "hash": "d4b13cf09aa3078b647647352f096b8739e17ebe",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/guides/recycled-rags-vs-paper-towels/": {
-  "hash": "46b7afaa8c5c3f0e66b2d6b467ab3067a43181fc",
+  "hash": "60adf012c7f5fa057d8974299e0e2243e4ef0632",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/guides/reusable-rags-vs-cleaning-wipes/": {
-  "hash": "b57175cb632f974d76c4b9b1e40492a8d53c1c85",
+  "hash": "96857625442bbebb998efbb89b5b7b6b79551767",
   "modified": "2026-12-22",
   "published": "2026-11-07"
  },
  "/en/guides/soiled-rags-business-storage-disposal/": {
-  "hash": "1cb3eeae552dfe973d4abab0a1dde6763c8bdd38",
+  "hash": "0675acd04ff91b71910c2cba314e1b4a5efca52c",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/guides/start-rag-resale-business/": {
-  "hash": "d14cd873f99055b2c8c24f9c10e9ac795c01b3c5",
+  "hash": "300d92c720f48ddfd84d86dc1ec38f56e2745cd0",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/guides/store-wash-reuse-rags/": {
-  "hash": "a90a8b1131f0f848852e710757fbacb24da169fb",
+  "hash": "c4de0f09682e67d30c1bb38be649a3ab64085d75",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/guides/terry-vs-t-shirt-rags/": {
-  "hash": "aaae10093fa2f62381daddf46bef3fee1e0c95bb",
+  "hash": "4c45c4310c32f0b2aca84ebd1889dac707fbcb9e",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/guides/where-to-buy-rags/": {
-  "hash": "db14cf0ad9025aa2d35ea352dd141b6b4f4784ac",
+  "hash": "06c6c421030a6b0abf21f69eb0fc2c3c931680b8",
   "modified": "2026-12-22",
   "published": "2026-11-08"
  },
  "/en/hardware-building-supply-rags/": {
-  "hash": "7ee7201609db819a4a728a4ce5b9323875a899be",
+  "hash": "3febc3fd374f05a5db9bc59c4391f1be92dc8c02",
   "modified": "2026-12-22",
   "published": "2026-12-08"
  },
  "/en/industrial-printing-rags/": {
-  "hash": "6d16daae7800ce6c3f40b456aa6326ada87dea3d",
+  "hash": "ebfec096b44515d54684638882a09be567dcaf22",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/industries/": {
-  "hash": "1fca0129ef5a821e7382a1e28f076221ffe0a8cc",
+  "hash": "418c1a399152798bd86828efcfa5e86910212b44",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/janitorial-cleaning-rags/": {
-  "hash": "39dacf64da706f73e7cc1b3951e899cdb48525dc",
+  "hash": "4255d811403930cc433357be0b622de62a8f5fae",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/machine-shop-rags/": {
-  "hash": "37675b79a004c15be2b813b684d919ee647ecd67",
+  "hash": "e40b59222e16b869077e0412730fbcc2a908ba83",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/marina-boat-rags/": {
-  "hash": "7ffae84ce5d8a7e0539f103fc16b42ded979428d",
+  "hash": "df6117fa880fd6d92b4345a5bdf3fc514129d468",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/municipal-school-maintenance-rags/": {
-  "hash": "e38bdc8996d31e997afbfc81e97c9b90d38d5a9d",
+  "hash": "3a44587ec57512ef5832c35b17eba6ab4ccc5f00",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/order/": {
-  "hash": "7d0a600a5a59e29ebea624591694e482eefbc2b3",
+  "hash": "8237445616319a05aa246f83b965f025a178afef",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/our-customers/": {
-  "hash": "7590cbccdb7c600e04a2801efcef9a1edc895673",
+  "hash": "6d29a4c4f43016ae2db73e15f0a60b6b8d57f9dc",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
  "/en/painting-finishing-rags/": {
-  "hash": "0fc7d696f595bc6d3fd72f66730526a1ec0259ec",
+  "hash": "74777ae115676cc60b5840dc327ab79aefaa6153",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/plumbing-hvac-rags/": {
-  "hash": "f42ae7a99b908d606d24e02840fe80260390300c",
+  "hash": "672299148fb9f220cfa56b9ce62c1be2ed9a9dde",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/print-shop-rags/": {
-  "hash": "6b9f528f8f5a44a1017a085ed6ca3cf7972f8d2e",
+  "hash": "528ac4f5ddc41a5023e8d5db8d96155d7e9c759e",
   "modified": "2026-12-22",
   "published": "2026-12-08"
  },
  "/en/rag-calculator/": {
-  "hash": "0cf0c7dd8be0feb6ad50e5f96fd36f5fa714767a",
+  "hash": "aa1817e156c8500481fe3b7dc545306c182e0404",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rag-procurement-buyers/": {
-  "hash": "83d3c97e9da8d7d2d66c3933d222643a2d7d467b",
+  "hash": "40aad3c6005f22ae2e33ae504b9807ad94f10481",
   "modified": "2026-12-22",
   "published": "2026-12-08"
  },
  "/en/rags-ahuntsic-cartierville/": {
-  "hash": "577bc40f35d702e8cd2bff92cc4624f680fcce24",
+  "hash": "63d0a92f1b5c0289d71c0a31f26c8fefc88700c7",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-anjou-montreal/": {
-  "hash": "cbfc86555298823e7ab93a2ec1097a803ea1379f",
+  "hash": "dc8f5ddf103b5f459edbaab16ba8496cff786bcd",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-auteuil/": {
-  "hash": "35da1a2adb945899f21442cb02e96e1836eeb786",
+  "hash": "94d7e313f1b9cdb02b34415fabccf775aa74d225",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-beloeil-chambly/": {
-  "hash": "3ca8fe4fa3c4936fa3bd88251709d8dd6ea912d2",
+  "hash": "b334b890ef0fe0719391d34ff7fc9a1355e1e964",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/en/rags-blainville-boisbriand/": {
-  "hash": "00cad24ac7cb05f570a017ba1d632882e7f5de45",
+  "hash": "d514ac381c8f43d187662acf142216490062859e",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-boucherville/": {
-  "hash": "662b6e778a62b0d5c2dee09beeebb4434d1015bd",
+  "hash": "153800166bb6829bc488fbf5cda0c6f1b5722344",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-brossard/": {
-  "hash": "7a705d7d284da37c34d8c773d71e2e4b8fb3f87a",
+  "hash": "9a20a262a698468315d5cdc5488268245b881638",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-chateauguay/": {
-  "hash": "1d6a0053b844accf96a3f36580e0c42140f148a3",
+  "hash": "281432168ed0610f55e465652afdaccb368c88c5",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-chomedey/": {
-  "hash": "72db17823151c5efacc520aa2410cb479fbb763e",
+  "hash": "af3eec4ed2f6c55458d8e934ad6741e35d05242a",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-downtown-montreal/": {
-  "hash": "b78bcf072234e0bcd6536bbae79580360f7df16c",
+  "hash": "ce1202630ad5a74e2ead278e0c3d2d800d737a4e",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-drummondville/": {
-  "hash": "5afa1d7cbc215351d48b9979eb7b27f10927bc27",
+  "hash": "d0c1961a5dc07ec330adeb0c2c5be4cabf0d9201",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/rags-duvernay/": {
-  "hash": "9cabc9140a99bbe698785e3f92eb1ba722875646",
+  "hash": "c7729517c998c091ad6260fa8dfed77878232104",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-fabreville/": {
-  "hash": "d6ff72031da7416c426223744753685cf62bb65c",
+  "hash": "299c604efe0cf0ec28bee1b4db5e479e0afb78f1",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-gatineau/": {
-  "hash": "d3a07cca98638f0942261bb76b9191e59c13e32f",
+  "hash": "301a9e419e3e8fb2817197f3a7a15fedc2995215",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-granby/": {
-  "hash": "d1f7aeb0661d144a3fb956814cfaed320b4672b0",
+  "hash": "431424b36c9a11107e1d8759a9accd88bbcda6d4",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/rags-joliette/": {
-  "hash": "f60126506d0e9f565e091ae7b8b3a5122ce31862",
+  "hash": "eadfd09e8c27d610e0cfc0b8f0620cba4ce6d68a",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/rags-la-prairie-candiac/": {
-  "hash": "3f9672ed284cdce93cb8809cda1a448791f5780d",
+  "hash": "f20cb482ad1ba92b8153526a71da31507302aed9",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-lachine-montreal/": {
-  "hash": "3aed68c01588b316b390c93130dcb2b404388b8f",
+  "hash": "ad3cb34541b769e4ce3a1526e9f20d07503655f7",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-lasalle-montreal/": {
-  "hash": "b6278fdcbfdbae94cd88bf2db97983a5afc75887",
+  "hash": "4a323e9a3f09dcc5ed5b74d77aef0c7242402d69",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-laval-des-rapides/": {
-  "hash": "e0e17561e440414936ddb93b5fb608af86adccf9",
+  "hash": "381ebb6a654b555d99430261d5c4ce8f8bec2ac6",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-laval/": {
-  "hash": "ef2b9ef8e731619da7413c9cc1b24732a4bd1be1",
+  "hash": "1d4be7bc78282b8ac1b41e0edc9400417f3db803",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-longueuil/": {
-  "hash": "d66bd343a6294812073d268a243fe731c0edf332",
+  "hash": "64c775936a7298507c0ffccc5e6d8b213585ae53",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-mascouche/": {
-  "hash": "31b22e2e313501ba1969e1700b1c9cf31a9162be",
+  "hash": "297395a5fe8d13688a7b5b98f4384dfdaa2a2437",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-montreal-east-pointe-aux-trembles/": {
-  "hash": "1d2224484640dbf0ae7b531473f2abf884066acf",
+  "hash": "9e136253631d96e8cebb40b8659b30b68c32e56e",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-montreal-north/": {
-  "hash": "9e96007c2f7aeb0650704524a3c86a0a08e7133e",
+  "hash": "a6f7d73413cfb0b34ff1270abc37c4e59ab13c27",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-montreal/": {
-  "hash": "345cbfc887a486f62f316f516c1fd630be3a1c30",
+  "hash": "374a1bf11901a0c1d1bc03b3321b905dc48f1b62",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-north-shore/": {
-  "hash": "24821900ef9c2c4e676a48eb203d6c1a18e3801e",
+  "hash": "31df8468b2fade2ef4afdfdcdfc1c10ae8997fa4",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-quebec-city/": {
-  "hash": "4963c6fecfc9d38597e0435f8a84176bddb5e2ac",
+  "hash": "cc8700a19df49a8b141c9ec8d7fc98a40b179635",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-repentigny/": {
-  "hash": "5157f617c3c7e52945c88f01015b220934daaafc",
+  "hash": "47491cbdd6b84a55f1b9029e13945e5e59937d90",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-rosemere/": {
-  "hash": "e95552be93f14bbf01a0ffbd3d61e6dd6dfce015",
+  "hash": "a50c70507def9b45477c2f213fbe965bd5b93f25",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-saguenay/": {
-  "hash": "459c89350243d26989e60dddf60e45092883fbd1",
+  "hash": "9747936127e141b27349ee5f395b1fec5127d9a6",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/rags-saint-eustache/": {
-  "hash": "759659c49097e9736a1c4047287c0ea1b61c9d8d",
+  "hash": "f5548d8a8e0e50317978d9a8ca4d170f391d9dbc",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-saint-hubert/": {
-  "hash": "81987c6aa5310dfe545000837903d5bde76f4e7e",
+  "hash": "444b3507d8c1f9ab3659abba644e35e1ad9737ef",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-saint-hyacinthe/": {
-  "hash": "3e8169409f4e51bc61ed999bd9606608c52f1a7e",
+  "hash": "a62572b353af4805d0dafe24b6a98957ac0499cf",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/rags-saint-jean-sur-richelieu/": {
-  "hash": "e510ea49d91ca241bfa5bab959f0024ac09627c6",
+  "hash": "2c3e4122e3b1a2eb116a475cad5c68fefdf0c6d4",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/rags-saint-jerome-mirabel/": {
-  "hash": "e10c63e884131133c3e40af351691b0857a90ca1",
+  "hash": "179a78acd5a395c4c2a940cc5607ae182ef64fe5",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/en/rags-saint-laurent-montreal/": {
-  "hash": "d7c916f14cfb50869378c04b27d1a9241e21cb48",
+  "hash": "8c6a8290865649ef5c4242b7919060656be8291f",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-saint-leonard-montreal/": {
-  "hash": "dab55fecbe00b8d2f27299e8322f329837792267",
+  "hash": "99576c5714b12b012ada727784277b38d444804c",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
  "/en/rags-sainte-rose/": {
-  "hash": "7ceca2836b71601b390ddeea03299bf80bef4066",
+  "hash": "d1e1f0db00d6c6473fd8c3e9db676489e56a5db9",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-sherbrooke/": {
-  "hash": "4a420856a95c95307f827b560b677d970222c74f",
+  "hash": "e6725389cdc80fe132c85cd3a3f5b7473dd09610",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-sorel-tracy/": {
-  "hash": "a6c4d37fed888d521a1e549d6ff53d1ffdacf55c",
+  "hash": "5c2c4224656765f58011a2a57bbfc909d6afbb02",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/en/rags-south-shore/": {
-  "hash": "e2dd18138f293798b76e402464fa9d992ac554f4",
+  "hash": "cb9370bcbbfd122255791e946e783e59a4dc5ad3",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-terrebonne/": {
-  "hash": "21bf256fa22a1dfd2f1427ba54c9e74354654591",
+  "hash": "8496acecc9a85c857ce9a3d45bd3c327bacb8ae8",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-trois-rivieres/": {
-  "hash": "3877c837f5a4c3fdda0a68f9fa0c37ed2225f936",
+  "hash": "a76411c8663d1afff0b3d2fd47ba507e8ac051d4",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/rags-vaudreuil-dorion/": {
-  "hash": "1b7e36339d55d5bfd729ff37d2afd5aa28fa899c",
+  "hash": "31491ed9bd20240e5c350e26cd5c01770bf97547",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/rags-victoriaville/": {
-  "hash": "9d159181fc8c04e58e939be17885c7998a6c558b",
+  "hash": "6b793e0f61c98d5b956a326dcf934520b98020f1",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/rags-vimont/": {
-  "hash": "fdc9db361bee4ace00f629e8ed46147928121d0d",
+  "hash": "09e951efdcca04fb0ff4754cd7afb40cf89df8be",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/en/rags-west-island-pointe-claire-dorval/": {
-  "hash": "374cd8f312edc0e3ffe00a4ca0ecc9a59a241873",
+  "hash": "e8938aa36b526b2f61d8ea6e11640e5492ecf5cb",
   "modified": "2026-12-22",
   "published": "2026-12-11"
  },
@@ -870,12 +870,12 @@
   "published": "2026-11-07"
  },
  "/en/restaurant-kitchen-rags/": {
-  "hash": "6a2fb5e7cd8b5d6be5b27d1e06e38136104eba56",
+  "hash": "3d0fab1e3c590ff6310cca5597f5fba778a11e46",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/shop-rags-garage-mechanics/": {
-  "hash": "70710006f044350a86a0fad0b3703fbe77c5659f",
+  "hash": "986cd45d9584c4e1d8667316b77fb9e8db5e8c66",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
@@ -885,32 +885,32 @@
   "published": "2026-10-10"
  },
  "/en/tire-shop-rags/": {
-  "hash": "0583738cfad2aae8c23fedd0a9a481c60d740540",
+  "hash": "df8a0a0809e436b7cbd1ee80286735550f505540",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/en/truck-fleet-rags/": {
-  "hash": "577acd4607fd98a43876a449c5fbcdd2b244499b",
+  "hash": "c07682e328946ff0e40c74a613cab9d36e240cdb",
   "modified": "2026-12-22",
   "published": "2026-11-13"
  },
  "/en/welding-metal-fabrication-rags/": {
-  "hash": "556cc7471da99d828e0dfc257f66017205297ae0",
+  "hash": "ab060026e124ab052eae1b2871310762d40f325b",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/en/white-recycled-rags/": {
-  "hash": "8141567ff70d54d416cdb37324ded26d12c0703c",
+  "hash": "a045eee974e18758ea6a36c4a486c87a7bf48aff",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/en/white-t-shirt-rags/": {
-  "hash": "a5079d920f9eb666cfd3aac6702be3d806299c79",
+  "hash": "a5b513d4e65eab81ff5bdf51efc0e9ecdb5ffba2",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
  "/en/white-terry-rags/": {
-  "hash": "3ade8a49e196bfb8f2f2b9c9695582e14701baa4",
+  "hash": "d4137fa4692c83e02cfdcbfd0614ec40a384e029",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
@@ -920,12 +920,12 @@
   "published": "2026-10-10"
  },
  "/en/woodworking-cabinetmaking-rags/": {
-  "hash": "653277234a8269337fcf7478a53a891dcbd69012",
+  "hash": "73b108bb79bb0e65ee8d1606d90158bf69f51c3f",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/faq/": {
-  "hash": "1230a893fc703d1ab9971b0613688bab9eb02a18",
+  "hash": "0ddfb65b32c4dc69c3f5ecbdfd5c1030e7eaddbc",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
@@ -940,107 +940,107 @@
   "published": "2026-10-10"
  },
  "/guides/": {
-  "hash": "b4fabb9ebc5b97c00204a02ecb0f9ab5350e3159",
+  "hash": "f8eb056a193fb5dbebebf42246e5d5d1dd071703",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/guides/acheter-guenilles-en-gros-entreprise/": {
-  "hash": "af6de0d0388e04c740010464a54f5644fed51544",
+  "hash": "389c8d50e9ff912c2f3fc2e67df92ef9c6b259bf",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/guides/chiffon-non-pelucheux/": {
-  "hash": "85df4440ee1c4929f1fa16baf6760a4b2d8d56d1",
+  "hash": "de2d1a12a314019d6a1b05b4f0173ef198363bf3",
   "modified": "2026-12-22",
   "published": "2026-11-08"
  },
  "/guides/chiffon-vitres-inox/": {
-  "hash": "f67f0a1f979884821103e01b2cd972fb03d1caf1",
+  "hash": "de85fc487d930670645c8f7eb28655dda3131449",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/guides/chiffons-atelier-metal-laval-montreal/": {
-  "hash": "6a6163495a1d7e986c9f1c598d88ff4a0d249563",
+  "hash": "4c83b3a6575783171fc302fbbf72b3f1e1c806e5",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/guides/chiffons-huileux-risque-incendie/": {
-  "hash": "d9a4d19781dabaae13886e8670357cffa19c5726",
+  "hash": "4d5d2f56ff5a43f49229d669ab2b515f23e2899e",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/guides/chiffons-industriels-guide-achat/": {
-  "hash": "e68e49a1d58aea5c99ef6c3b7ba52b8d6fb1db02",
+  "hash": "def46a261f2fd04fb5c29ac42f1a0b2211fe451e",
   "modified": "2026-12-22",
   "published": "2026-11-05"
  },
  "/guides/chiffons-recycles-ou-papier/": {
-  "hash": "83ffe8709cc451fe614bfdf6b029cec75fd8fdbc",
+  "hash": "511624cdbec1d7056148ae16ad88f669ddc84339",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/guides/chiffons-reutilisables-ou-lingettes-jetables/": {
-  "hash": "4bd2ea44c45610312eacf29ce4112c3509c07780",
+  "hash": "981cbb4153a41c548fbb2dbd2aa01e822dda277b",
   "modified": "2026-12-22",
   "published": "2026-11-07"
  },
  "/guides/chiffons-solvants-acetone-diluant/": {
-  "hash": "99b90c8215a163bc8f08e394968192d9ba4b918c",
+  "hash": "15295528a5adb444256e61d8291099a1ddd5fbc9",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/guides/chiffons-souilles-entreprise-entreposage-elimination/": {
-  "hash": "244956915c243650e0b02fc9d497d8f3fa58c97e",
+  "hash": "962e0dd5cae7ec2144c851d24820e4ccacba2bd4",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/guides/combien-chiffons-par-mois-garage/": {
-  "hash": "a561c50c8eea02222ed6ece1b9bf6413d25a2fcc",
+  "hash": "9d9734e219e88fd6d735ca3c09dbe0df6fac4596",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/guides/demarrer-entreprise-revente-chiffons/": {
-  "hash": "a19d85487f36f72db02b7b8c378b5d031e8828c6",
+  "hash": "f27f7253beb16fd17c5eb28d6ad19b23d6b2d955",
   "modified": "2026-12-22",
   "published": "2026-11-06"
  },
  "/guides/guenille-chiffon-torchon-lexique/": {
-  "hash": "38d17637dfd8ea829d168a9b7050a2e1cd678623",
+  "hash": "86f720afb2366517824ad44cdc72900110c32394",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/guides/meilleur-chiffon-teinture-bois/": {
-  "hash": "ebfe9684a5574d54edf1d8c71799b876a5415115",
+  "hash": "31c42bcf9d686a8e337e04fcc40bf94968a7c552",
   "modified": "2026-12-22",
   "published": "2026-11-05"
  },
  "/guides/nettoyer-deversement-huile-chiffons/": {
-  "hash": "82d814a3927e12c670f480ce415386c7a3915313",
+  "hash": "cb02fad429c70a8c285d7f450755dd1152c2c6e0",
   "modified": "2026-12-22",
   "published": "2026-11-23"
  },
  "/guides/ou-acheter-des-guenilles/": {
-  "hash": "df2cd363d161b0e207edd2aabf0e881b1abbb80e",
+  "hash": "c5b907ab549c9f377784259a5e4427695b32682e",
   "modified": "2026-12-22",
   "published": "2026-11-08"
  },
  "/guides/prix-guenilles-laval-montreal/": {
-  "hash": "b762905b526cb10f12aa826cc6392dbc5c18e368",
+  "hash": "74c6993032a941eea16579879850d6c6bb963b3e",
   "modified": "2026-12-22",
   "published": "2026-11-05"
  },
  "/guides/ranger-laver-reutiliser-chiffons/": {
-  "hash": "f7445fba7f920fea4e8c7ba2e967297fdb1cfca2",
+  "hash": "71e8283770d26c878cc293498fee6af212f915c8",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/guides/ratine-ou-t-shirt/": {
-  "hash": "22dfab9ab9e183c2285018d70f7356efc12f7d46",
+  "hash": "19630b86e1218fb88a9e7fb6424df07a21f3cbb5",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
  "/livraison-grand-montreal/": {
-  "hash": "1fddc1f5d2f44bc538972f72779bd8f89e4de4a0",
+  "hash": "d79ed3fff8fe68276d5e58cf381f2828931a6d89",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  },
@@ -1050,12 +1050,12 @@
   "published": "2026-10-10"
  },
  "/nos-clients/": {
-  "hash": "ad01fb9ccd04ed9c0c72c019cbf080826bbf30ed",
+  "hash": "bfe613606384effbb32a652660f11ddaa88fd1ba",
   "modified": "2026-12-22",
   "published": "2026-11-11"
  },
  "/secteurs/": {
-  "hash": "c7ce327310007e102562fc97bbb59c81db03f1f3",
+  "hash": "5444b92b5575de4e958d755d4b50d3d844399b6a",
   "modified": "2026-12-22",
   "published": "2026-10-10"
  }

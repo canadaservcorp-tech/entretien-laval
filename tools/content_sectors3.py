@@ -6,8 +6,8 @@ import content_order as O
 BAG, BAGS, SHOP, WARE, WHITE = ("sac-chiffons-t-shirt-couleur-25-lb.webp", "sacs-chiffons-couleur-25-lb.webp",
     "sac-de-chiffons-d-atelier-conditionnes-prets-a-l-u.webp", "entrepot-sacs-chiffons-blancs-et-couleur.webp", "sacs-chiffons-blancs-25-lb.webp")
 _Z = {z["id"]: z for z in O.CHECKOUT["zones"]}
-_FEES_FR = f"Laval {O.fee('laval', 'fr')} (dès {_Z['laval']['min_bags']} sac), Montréal {O.fee('montreal', 'fr')} (dès {_Z['montreal']['min_bags']} sacs), Rive-Nord {O.fee('rive-nord', 'fr')} et Rive-Sud {O.fee('rive-sud', 'fr')} (dès {_Z['rive-sud']['min_bags']} sacs)"
-_FEES_EN = f"Laval {O.fee('laval', 'en')} (from {_Z['laval']['min_bags']} bag), Montréal {O.fee('montreal', 'en')} (from {_Z['montreal']['min_bags']} bags), North Shore {O.fee('rive-nord', 'en')} and South Shore {O.fee('rive-sud', 'en')} (from {_Z['rive-sud']['min_bags']} bags)"
+_FEES_FR = f"Laval {O.fee('laval', 'fr')} (dès {_Z['laval']['min_bags']} sacs), Montréal {O.fee('montreal', 'fr')} (dès {_Z['montreal']['min_bags']} sacs), Rive-Nord {O.fee('rive-nord', 'fr')} et Rive-Sud {O.fee('rive-sud', 'fr')} (dès {_Z['rive-sud']['min_bags']} sacs)"
+_FEES_EN = f"Laval {O.fee('laval', 'en')} (from {_Z['laval']['min_bags']} bags), Montréal {O.fee('montreal', 'en')} (from {_Z['montreal']['min_bags']} bags), North Shore {O.fee('rive-nord', 'en')} and South Shore {O.fee('rive-sud', 'en')} (from {_Z['rive-sud']['min_bags']} bags)"
 SITE = "https://entretienlaval.ca"
 
 P = {}

@@ -27,14 +27,16 @@ const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p
   ok(r.structuredContent.recommended === 'tshirt-blanc', 'accented word (ébénisterie) -> white');
   ok(/replace\(\/\[\\u0300-\\u036f\]\/g/.test(require('fs').readFileSync(path.join(R, 'netlify/lib/agent.js'), 'utf8')), 'accent range written as \\u escapes (survives the Netlify bundle)');
 
-  // same numbers as the checkout test: 2 coloured to Laval = 80 + 17 + 4.85 + 9.68 = 111.53
-  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'h7n 0g4' })).structuredContent;
-  ok(r.ok && r.totals.total === 111.53 && r.totals.delivery === 17, 'order total 2 coloured to Laval = 111.53');
-  ok(r.order_link === 'https://entretienlaval.ca/commander/?tshirt-couleur=2&code_postal=H7N0G4', 'pre-filled order link');
+  // same numbers as the checkout test: 4 coloured to Laval = 160 + 17 + 8.85 + 17.66 = 203.51
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 4 }], postal_code: 'h7n 0g4' })).structuredContent;
+  ok(r.ok && r.totals.total === 203.51 && r.totals.delivery === 17, 'order total 4 coloured to Laval = 203.51');
+  ok(r.order_link === 'https://entretienlaval.ca/commander/?tshirt-couleur=4&code_postal=H7N0G4', 'pre-filled order link');
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 3 }], postal_code: 'H7N 0G4' })).structuredContent;
+  ok(!r.ok && /minimum 4/.test(r.message), 'Laval delivery refused under 4 bags');
   r = (await call('quote_order', { lines: [{ id: 'tshirt-blanc', qty: 1 }], pickup: true })).structuredContent;
   ok(r.ok && r.totals.delivery === 0 && r.totals.total === 73.58, 'pickup 1 white = 64 + taxes = 73.58');
   r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 1 }], postal_code: 'H2X 1Y4' })).structuredContent;
-  ok(!r.ok && /minimum 2/.test(r.message), 'Montréal needs 2 bags');
+  ok(!r.ok && /minimum 4/.test(r.message), 'Montréal needs 4 bags');
   r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 60 }], postal_code: 'H7N 0G4', lang: 'en' })).structuredContent;
   ok(!r.ok && r.use === 'request_quote' && /\$31 coloured/.test(r.message), '60 bags -> request_quote with distributor price');
   r = (await call('quote_order', { lines: [{ id: 'ratine-blanc', qty: 1 }], pickup: true })).structuredContent;
@@ -43,9 +45,9 @@ const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p
   r = (await call('quote_order', { lines: [{ id: 'ratine-blanc', qty: 1 }], pickup: true })).structuredContent;
   ok(!r.ok && /out of stock/.test(r.errors[0]), 'out-of-stock product refused');
   CATP['ratine-blanc'].available = true;
-  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'H2X 1Y4' })).structuredContent;
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 4 }], postal_code: 'H2X 1Y4' })).structuredContent;
   ok(r.ok && r.totals.delivery === require(path.join(R, 'netlify/lib/shared.js')).CAT.zones.find(z => z.id === 'montreal').fees.H2X, 'Montréal fee follows the distance table');
-  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'K1A 0B1' })).structuredContent;
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 4 }], postal_code: 'K1A 0B1' })).structuredContent;
   ok(!r.ok, 'Ontario postal code refused');
 
   posted.length = 0;
@@ -71,7 +73,7 @@ const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p
   const sheet = fs.readFileSync(path.join(R, 'fiche-fournisseur/index.html'), 'utf8');
   ok(/2280629637/.test(sheet) && /78313 2566 RT0001/.test(sheet) && /Supplier information sheet/.test(sheet), 'printable supplier sheet FR + EN');
   ok((await get('/api/agent/products')).body.products.length === 4, 'REST products');
-  ok((await post('/api/agent/order-total', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'H7N0G4' })).body.totals.total === 111.53, 'REST order total');
+  ok((await post('/api/agent/order-total', { lines: [{ id: 'tshirt-couleur', qty: 4 }], postal_code: 'H7N0G4' })).body.totals.total === 203.51, 'REST order total');
   ok((await get('/.well-known/agent-card.json')).body.url === 'https://entretienlaval.ca/mcp', 'agent card');
   ok((await get('/api/agent/openapi.json')).body.paths['/api/agent/quote'], 'OpenAPI');
   ok((await get('/api/agent/nope')).status === 404, 'unknown route 404');

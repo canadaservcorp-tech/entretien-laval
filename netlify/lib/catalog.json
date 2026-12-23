@@ -68,7 +68,7 @@
     "H7Y": 26
    },
    "id": "laval",
-   "min_bags": 1,
+   "min_bags": 4,
    "name": "Laval",
    "prefixes": [
     "H7"
@@ -182,7 +182,7 @@
     "H9X": 59
    },
    "id": "montreal",
-   "min_bags": 2,
+   "min_bags": 4,
    "name": "Montréal",
    "prefixes": [
     "H"
@@ -216,7 +216,7 @@
     "J6K": 60
    },
    "id": "rive-sud",
-   "min_bags": 2,
+   "min_bags": 4,
    "name": "Rive-Sud",
    "prefixes": [
     "J4",
@@ -252,7 +252,7 @@
     "J7R": 42
    },
    "id": "rive-nord",
-   "min_bags": 2,
+   "min_bags": 4,
    "name": "Rive-Nord",
    "prefixes": [
     "J6W",

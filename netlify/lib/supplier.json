@@ -39,25 +39,25 @@
    "zone": "Laval",
    "fee_from": 15,
    "fee_to": 43,
-   "min_bags": 1
+   "min_bags": 4
   },
   {
    "zone": "Montréal",
    "fee_from": 18,
    "fee_to": 59,
-   "min_bags": 2
+   "min_bags": 4
   },
   {
    "zone": "Rive-Sud",
    "fee_from": 46,
    "fee_to": 70,
-   "min_bags": 2
+   "min_bags": 4
   },
   {
    "zone": "Rive-Nord",
    "fee_from": 32,
    "fee_to": 74,
-   "min_bags": 2
+   "min_bags": 4
   },
   {
    "zone": "Ramassage à Laval",
@@ -76,7 +76,7 @@
   "payment_terms": "Commande en ligne : payée à la commande. Commande sur soumission : payée d'avance et livrée dans les 5 jours suivant le paiement.",
   "invoice": "Facture d’entreprise enregistrée au Québec, avec TPS (5 %) et TVQ (9,975 %).",
   "minimums": [
-   "En ligne : 1 à 10 sacs (Laval dès 1 sac ; Montréal, Rive-Sud et Rive-Nord dès 2 sacs ; ramassage à Laval dès 1 sac)",
+   "En ligne : 1 à 10 sacs (livraison dès 4 sacs ; ramassage à Laval dès 1 sac)",
    "Plus de 10 sacs : sur soumission",
    "Ailleurs au Québec : dès 1 000 lb (40 sacs) par livraison",
    "Distributeurs (Canada) : dès 50 sacs, 31 $ couleur / 54 $ t-shirt blanc le sac, ramassage ou transport sur soumission"
@@ -93,7 +93,7 @@
   "payment_terms": "Online order: paid when ordering. Quoted order: paid upfront, delivered within 5 days of payment.",
   "invoice": "Invoice from a business registered in Québec, with GST (5 %) and QST (9.975 %).",
   "minimums": [
-   "Online: 1 to 10 bags (Laval from 1 bag; Montréal, South Shore and North Shore from 2 bags; pickup in Laval from 1 bag)",
+   "Online: 1 to 10 bags (delivery from 4 bags; pickup in Laval from 1 bag)",
    "More than 10 bags: by quote",
    "Elsewhere in Québec: from 1,000 lb (40 bags) per delivery",
    "Distributors (Canada): from 50 bags, $31 coloured / $54 white T-shirt per bag, pickup or freight by quote"

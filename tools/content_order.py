@@ -21,15 +21,15 @@ CHECKOUT = {
     # ---- Owner sets these ----
     # Delivery zones, matched by postal-code prefix (first match wins). Fees are computed from the distance (below).
     "zones": [
-        {"id": "laval", "name": "Laval", "prefixes": ["H7"], "min_bags": 1,
+        {"id": "laval", "name": "Laval", "prefixes": ["H7"], "min_bags": 4,
          "fr": "code postal H7", "en": "postal code H7"},
-        {"id": "montreal", "name": "Montréal", "prefixes": ["H"], "min_bags": 2,
+        {"id": "montreal", "name": "Montréal", "prefixes": ["H"], "min_bags": 4,
          "fr": "autres codes postaux en H", "en": "other H postal codes"},
-        {"id": "rive-sud", "name": "Rive-Sud", "prefixes": ["J4", "J3Y", "J3V", "J5R", "J6J", "J6K"], "min_bags": 2,
+        {"id": "rive-sud", "name": "Rive-Sud", "prefixes": ["J4", "J3Y", "J3V", "J5R", "J6J", "J6K"], "min_bags": 4,
          "fr": "Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay",
          "en": "Longueuil, Brossard, Boucherville, Saint-Lambert, Saint-Hubert, Saint-Bruno, La Prairie, Châteauguay"},
         {"id": "rive-nord", "name": "Rive-Nord", "prefixes": ["J6W", "J6X", "J6Y", "J7M", "J7K", "J7L", "J5Y", "J5Z", "J6A", "J6Z",
-                                                            "J7A", "J7B", "J7C", "J7E", "J7G", "J7H", "J7P", "J7R", "J7J"], "min_bags": 2,
+                                                            "J7A", "J7B", "J7C", "J7E", "J7G", "J7H", "J7P", "J7R", "J7J"], "min_bags": 4,
          "fr": "Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel",
          "en": "Terrebonne, Mascouche, Repentigny, Bois-des-Filion, Lorraine, Rosemère, Blainville, Sainte-Thérèse, Boisbriand, Saint-Eustache, Deux-Montagnes, Mirabel"},
     ],
@@ -138,7 +138,7 @@ PAGE = {"kind": "order", "img": None, "rel": ["couleur", "blancs", "gros"],
           ("Is there a fee for paying online?", "No. You pay the product price, delivery and taxes, the same as an order by quote."),
           ("Can I return my order?", "No, all sales are final. If you receive the wrong product or a damaged [pack], email info@entretienlaval.ca and we will replace it.")]}}
 
-ONLINE = {"fr": "Commandes en ligne seulement. Livraison 5 jours après le paiement.", "en": "Orders online only. Delivery 5 days after payment."}
+ONLINE = {"fr": "Commandes en ligne seulement. Livraison 5 jours après le paiement, minimum 4 sacs.", "en": "Orders online only. Delivery 5 days after payment, minimum 4 bags."}
 STEPS = {"fr": "Remplissez vos coordonnées (nom, courriel, téléphone, adresse de livraison), puis payez en ligne.",
          "en": "Fill in your details (name, email, phone, delivery address), then pay online."}
 DAYS = {"fr": "5 jours", "en": "5 days"}
