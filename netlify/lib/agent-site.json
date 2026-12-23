@@ -1,14 +1,13 @@
 {
  "days": {
-  "en": "1 to 3 business days",
-  "fr": "1 à 3 jours ouvrables"
+  "en": "5 days",
+  "fr": "5 jours"
  },
  "email": "info@entretienlaval.ca",
  "order": {
   "en": "https://entretienlaval.ca/en/order/",
   "fr": "https://entretienlaval.ca/commander/"
  },
- "phone": "438-831-3611",
  "quote": {
   "en": "https://entretienlaval.ca/en/#devis",
   "fr": "https://entretienlaval.ca/#devis"

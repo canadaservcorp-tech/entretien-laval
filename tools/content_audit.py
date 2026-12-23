@@ -4,12 +4,12 @@ HUB = {"kind": "hub", "img": None, "rel": [],
   "desc": "Guenilles et chiffons recyclés pour 18 secteurs : garages, carrosserie, peinture, ménage, chantiers, restaurants, usinage, soudure, fermes, marinas.",
   "eyebrow": "Secteurs", "h1": "Chiffons d'essuyage pour chaque secteur", "lede": "Le même chiffon ne sert pas partout. Trouvez les conseils et le produit adaptés à votre métier.",
   "card": "Les 18 secteurs que nous servons, avec le bon chiffon pour chacun.",
-  "body": """<p>Le t-shirt couleur et le t-shirt blanc couvrent la plupart des besoins d'essuyage (ratine : en rupture de stock pour le moment). La couleur à 32 $ le [pack] convient à l'huile, à la graisse et au nettoyage courant. Le blanc à 42 $ évite le transfert de couleur pour la peinture, la teinture et la finition. Chaque page ci-dessous explique les usages et le produit conseillé pour un secteur.</p>"""},
+  "body": """<p>Le t-shirt couleur et le t-shirt blanc couvrent la plupart des besoins d'essuyage (ratine : 40 $ en couleur, 50 $ en blanc). La couleur à 40 $ le [pack] convient à l'huile, à la graisse et au nettoyage courant. Le t-shirt blanc à 64 $ évite le transfert de couleur pour la peinture, la teinture et la finition. Chaque page ci-dessous explique les usages et le produit conseillé pour un secteur.</p>"""},
  "en": {"path": "/en/industries/", "short": "All industries", "title": "Wiping rags by industry: garages, shops, cleaning",
   "desc": "Recycled rags for 18 industries: garages, auto body, painting, janitorial, job sites, restaurants, machine shops, welding, farms, marinas, municipalities.",
   "eyebrow": "Industries", "h1": "Wiping rags for every industry", "lede": "The same rag doesn't fit every job. Find the advice and product for your trade.",
   "card": "The 18 industries we serve, with the right rag for each.",
-  "body": """<p>Coloured and white T-shirt rags cover most wiping needs (terry: out of stock for now). Coloured at $32 per [pack] handles oil, grease and everyday cleaning. White at $42 avoids colour transfer for painting, staining and finishing. Each page below explains the uses and the recommended product for one industry.</p>"""}}
+  "body": """<p>Coloured and white T-shirt rags cover most wiping needs (terry: $40 coloured, $50 white). Coloured at $40 per [pack] handles oil, grease and everyday cleaning. White T-shirt at $64 avoids colour transfer for painting, staining and finishing. Each page below explains the uses and the recommended product for one industry.</p>"""}}
 
 GUIDES_BODY = {
  "fr": """<p>Nos guides répondent aux questions qu'on nous pose le plus : quel chiffon choisir entre la ratine et le t-shirt, comment éviter qu'un chiffon huileux prenne feu, comment ranger, laver et jeter ses chiffons, et s'il vaut mieux utiliser des chiffons recyclés ou du papier. Le lexique explique les mots québécois (guenille, linge, ratine) et leurs équivalents anglais. Le calculateur estime votre nombre de sacs par mois et votre budget avec taxes.</p>
@@ -25,28 +25,28 @@ GROS_EXTRA = {
 <h2>Pour distributeurs et revendeurs</h2>
 <p>Distributeurs de produits sanitaires, quincailleries, fournisseurs de garages et d'ateliers : nos chiffons sont emballés en [packs] scellés, faciles à entreposer et à revendre. Indiquez dans votre demande les volumes prévus et les adresses de livraison.</p>
 <h2>Comment se passe une commande</h2>
-<ol><li>Vous demandez une soumission avec la quantité et l'adresse.</li><li>Nous confirmons le prix, les frais de livraison et la date.</li><li>La commande est confirmée et payée une semaine avant la livraison.</li><li>Nous livrons à votre adresse, avec une facture incluant TPS et TVQ.</li></ol>""",
+<ol><li>Vous demandez une soumission avec la quantité et l'adresse.</li><li>Nous confirmons le prix, les frais de livraison et la date.</li><li>La commande est payée d'avance et livrée dans les 5 jours suivant le paiement.</li><li>Nous livrons à votre adresse, avec une facture incluant TPS et TVQ.</li></ol>""",
  "en": """<h2>Volume orders</h2>
 <p>There is no maximum quantity. A delivery outside Laval, Montréal, the South Shore and the North Shore starts at 1,000 lb, or 40 [packs], and you can mix products in one order. For recurring or large-volume orders, request a quote: we price the order and delivery based on your address and frequency.</p>
 <h2>For distributors and resellers</h2>
 <p>Janitorial distributors, hardware stores, garage and shop suppliers: our rags come in sealed [packs], easy to store and resell. Include your expected volumes and delivery addresses in your request.</p>
 <h2>How an order works</h2>
-<ol><li>You request a quote with the quantity and address.</li><li>We confirm the price, delivery fee and date.</li><li>The order is confirmed and paid one week before delivery.</li><li>We deliver to your address, with an invoice showing GST and QST.</li></ol>"""}
+<ol><li>You request a quote with the quantity and address.</li><li>We confirm the price, delivery fee and date.</li><li>The order is paid upfront and delivered within 5 days of payment.</li><li>We deliver to your address, with an invoice showing GST and QST.</li></ol>"""}
 
 CALC_EXTRA = {
  "fr": """<h2>Exemples</h2>
-<table><thead><tr><th>Consommation</th><th>Sacs par mois</th><th>Couleur (32 $)</th><th>Blanc (42 $)</th></tr></thead><tbody>
-<tr><td>10 lb par semaine</td><td>2</td><td>64 $</td><td>84 $</td></tr>
-<tr><td>25 lb par semaine</td><td>5</td><td>160 $</td><td>210 $</td></tr>
-<tr><td>50 lb par semaine</td><td>9</td><td>288 $</td><td>378 $</td></tr>
-<tr><td>100 lb par semaine</td><td>18</td><td>576 $</td><td>756 $</td></tr></tbody></table>
+<table><thead><tr><th>Consommation</th><th>Sacs par mois</th><th>Couleur (40 $)</th><th>Blanc (64 $)</th></tr></thead><tbody>
+<tr><td>10 lb par semaine</td><td>2</td><td>80 $</td><td>128 $</td></tr>
+<tr><td>25 lb par semaine</td><td>5</td><td>200 $</td><td>320 $</td></tr>
+<tr><td>50 lb par semaine</td><td>9</td><td>360 $</td><td>576 $</td></tr>
+<tr><td>100 lb par semaine</td><td>18</td><td>720 $</td><td>1 152 $</td></tr></tbody></table>
 <p>Montants avant taxes, arrondis au sac supérieur (un mois = 52 semaines ÷ 12).</p>""",
  "en": """<h2>Examples</h2>
-<table><thead><tr><th>Usage</th><th>Bags per month</th><th>Coloured ($32)</th><th>White ($42)</th></tr></thead><tbody>
-<tr><td>10 lb per week</td><td>2</td><td>$64</td><td>$84</td></tr>
-<tr><td>25 lb per week</td><td>5</td><td>$160</td><td>$210</td></tr>
-<tr><td>50 lb per week</td><td>9</td><td>$288</td><td>$378</td></tr>
-<tr><td>100 lb per week</td><td>18</td><td>$576</td><td>$756</td></tr></tbody></table>
+<table><thead><tr><th>Usage</th><th>Bags per month</th><th>Coloured ($40)</th><th>White ($64)</th></tr></thead><tbody>
+<tr><td>10 lb per week</td><td>2</td><td>$80</td><td>$128</td></tr>
+<tr><td>25 lb per week</td><td>5</td><td>$200</td><td>$320</td></tr>
+<tr><td>50 lb per week</td><td>9</td><td>$360</td><td>$576</td></tr>
+<tr><td>100 lb per week</td><td>18</td><td>$720</td><td>$1,152</td></tr></tbody></table>
 <p>Amounts before tax, rounded up to the next bag (one month = 52 weeks ÷ 12).</p>"""}
 
 EN_SECTOR_EXTRA = {
@@ -55,7 +55,7 @@ EN_SECTOR_EXTRA = {
  "ebenisterie": "<h2>Wiping off excess finish</h2><p>After applying oil or stain, wipe the excess with a clean white rag, following the product's directions. Change rags often: a saturated rag spreads finish instead of removing it. Then lay used rags flat to dry outdoors or store them in water in a closed metal container.</p>",
  "plomberie-cvac": "<h2>On the customer's premises</h2><p>A clean rag under a fitting or a valve protects floors and finishes during repairs. Keep a bag in each truck, and a closed metal container for rags soaked with oil or solvent.</p><p>To estimate how many bags your team needs, use our <a href=\"{{calculateur}}\">calculator</a>.</p>",
  "marine": "<h2>Storing rags on site</h2><p>Keep clean rags in their sealed bag, away from moisture, so they stay ready for the season. Dirty rags go in a closed metal container away from fuel tanks and boats, then to a proper collection point.</p><p>Marinas can also check <a href=\"{{gros}}\">volume orders</a> before launch season.</p>",
- "agriculture": "<h2>Before planting and harvest</h2><p>Order before the busy seasons: orders are confirmed and paid one week before delivery. Store bags in a dry building, away from fuel and chemicals. Rags soaked with oil or fuel go in a closed metal container, never in a pile in the barn.</p>",
+ "agriculture": "<h2>Before planting and harvest</h2><p>Order before the busy seasons: orders are paid upfront and delivered within 5 days of payment. Store bags in a dry building, away from fuel and chemicals. Rags soaked with oil or fuel go in a closed metal container, never in a pile in the barn.</p>",
  "usinage": "<h2>One bin per station</h2><p>A bin of rags at each machine avoids waste and keeps oil off the floor. Used rags go in a closed metal container emptied daily, especially with cutting oils.</p><p>For several shifts or sites, see <a href=\"{{gros}}\">wholesale</a>.</p>",
  "municipal": "<h2>Planning a yearly supply</h2><p>Municipal garages use more rags during snow-removal season. Use our <a href=\"{{calculateur}}\">calculator</a> to estimate monthly needs, then request a quote for regular deliveries.</p>",
  "construction": "<h2>On the job site</h2><p>Keep a bag in each trailer or truck. Use coloured rags for tools, equipment and cleanup, and white rags for painting and finishing trades. Rags soaked with solvent or stain go in a closed metal container.</p><p>Contractors with several sites can order in volume: see <a href=\"{{gros}}\">wholesale</a>.</p>"}

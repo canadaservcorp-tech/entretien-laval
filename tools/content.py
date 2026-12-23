@@ -1,8 +1,6 @@
 # Site content. Placeholders: {{page-key}} or {{page-key#anchor}} -> URL in the page's language,
-# [pack] / [packs] -> packaging unit, [phone] -> phone number.
+# [pack] / [packs] -> packaging unit.
 SITE = "https://entretienlaval.ca"
-PHONE = "438-831-3611"
-TEL = "tel:+14388313611"
 EMAIL = "info@entretienlaval.ca"
 PACK = {"fr": ("sac de 25 lb", "sacs de 25 lb"), "en": ("25 lb bag", "25 lb bags")}
 GOOGLE_SITE_VERIFICATION = ""  # paste the token from Search Console > Settings > Ownership > HTML tag
@@ -21,57 +19,59 @@ SUPPLIER = {
     "languages": ["fr", "en"],
     "fr": {
         "what": "Chiffons d’essuyage recyclés en coton (guenilles), sacs de 25 lb (11,3 kg), lavés à l’eau chaude et traités à la chaleur, emballés à Laval.",
-        "payment_methods": ["Commande en ligne : PayPal ou carte de crédit", "Virement Interac au 438-831-3611", "Virement bancaire (coordonnées sur la facture)"],
-        "payment_terms": "Commande en ligne : payée à la commande. Commande sur soumission : confirmée et payée une semaine avant la livraison.",
+        "payment_methods": ["Commande en ligne : PayPal ou carte de crédit", "Virement Interac (écrivez à info@entretienlaval.ca)", "Virement bancaire (coordonnées sur la facture)"],
+        "payment_terms": "Commande en ligne : payée à la commande. Commande sur soumission : payée d'avance et livrée dans les 5 jours suivant le paiement.",
         "invoice": "Facture d’entreprise enregistrée au Québec, avec TPS (5 %) et TVQ (9,975 %).",
-        "minimums": ["En ligne : 1 à 10 sacs (Laval dès 1 sac ; Montréal, Rive-Sud et Rive-Nord dès 2 sacs ; ramassage à Laval dès 1 sac)",
+        "minimums": ["En ligne : 1 à 10 sacs (livraison dès 4 sacs ; ramassage à Laval dès 1 sac)",
                      "Plus de 10 sacs : sur soumission", "Ailleurs au Québec : dès 1 000 lb (40 sacs) par livraison",
-                     "Distributeurs (Canada) : dès 50 sacs, 28 $ couleur / 38 $ blanc le sac, ramassage ou transport sur soumission"],
+                     "Distributeurs (Canada) : dès 50 sacs, 31 $ couleur / 54 $ t-shirt blanc le sac, ramassage ou transport sur soumission"],
         "not_published": "Certificat d’assurance, certifications et conditions de crédit : non publiés. Écrivez à info@entretienlaval.ca.",
     },
     "en": {
         "what": "Recycled cotton wiping rags (shop rags) in 25 lb (11.3 kg) bags, washed in hot water and heat-treated, packed in Laval, Québec.",
-        "payment_methods": ["Online order: PayPal or credit card", "Interac e-Transfer to 438-831-3611", "Bank transfer (details on the invoice)"],
-        "payment_terms": "Online order: paid when ordering. Quoted order: confirmed and paid one week before delivery.",
+        "payment_methods": ["Online order: PayPal or credit card", "Interac e-Transfer (write to info@entretienlaval.ca)", "Bank transfer (details on the invoice)"],
+        "payment_terms": "Online order: paid when ordering. Quoted order: paid upfront, delivered within 5 days of payment.",
         "invoice": "Invoice from a business registered in Québec, with GST (5 %) and QST (9.975 %).",
-        "minimums": ["Online: 1 to 10 bags (Laval from 1 bag; Montréal, South Shore and North Shore from 2 bags; pickup in Laval from 1 bag)",
+        "minimums": ["Online: 1 to 10 bags (delivery from 4 bags; pickup in Laval from 1 bag)",
                      "More than 10 bags: by quote", "Elsewhere in Québec: from 1,000 lb (40 bags) per delivery",
-                     "Distributors (Canada): from 50 bags, $28 coloured / $38 white per bag, pickup or freight by quote"],
+                     "Distributors (Canada): from 50 bags, $31 coloured / $54 white T-shirt per bag, pickup or freight by quote"],
         "not_published": "Insurance certificate, certifications and credit terms: not published. Write to info@entretienlaval.ca.",
     },
 }
 
 PRODUCTS = [
-    {"id": "tshirt-couleur", "price": 32, "page": "couleur",
+    {"id": "tshirt-couleur", "price": 40, "page": "couleur",
      "fr": ("Chiffons t-shirt couleur", "T-SHIRT · COULEUR", "Notre plus populaire. Jersey de coton doux et très absorbant, pour l'usage général."),
      "en": ("Coloured T-shirt rags", "T-SHIRT · COLOURED", "Our most popular. Soft, very absorbent cotton jersey for general use.")},
-    {"id": "ratine-couleur", "price": 32, "page": "couleur",
+    {"id": "ratine-couleur", "price": 40, "page": "couleur",
      "fr": ("Chiffons ratine couleur", "RATINE · COULEUR", "Tissu éponge épais et très résistant. Pour l'huile, la graisse et les gros dégâts."),
      "en": ("Coloured terry rags", "TERRY · COLOURED", "Thick, tough terry cloth. For oil, grease and big spills.")},
-    {"id": "ratine-blanc", "price": 42, "page": "blancs",
+    {"id": "ratine-blanc", "price": 50, "page": "blancs",
      "fr": ("Chiffons ratine blanc", "RATINE · BLANC", "Ratine blanche de qualité supérieure, sans transfert de couleur."),
      "en": ("White terry rags", "TERRY · WHITE", "Premium white terry cloth, no colour transfer.")},
-    {"id": "tshirt-blanc", "price": 42, "page": "blancs",
+    {"id": "tshirt-blanc", "price": 64, "page": "blancs",
      "fr": ("Chiffons t-shirt blanc", "T-SHIRT · BLANC", "Coton blanc sans transfert de couleur : finition, peinture et surfaces délicates."),
      "en": ("White T-shirt rags", "T-SHIRT · WHITE", "White cotton, no colour transfer: finishing, painting and delicate surfaces.")},
 ]
+
+import content_order as O  # after PRODUCTS: content_order reads it
 
 CITIES = ["Laval", "Montréal", "Longueuil", "Terrebonne", "Blainville", "Boisbriand", "Rive-Nord", "Rive-Sud"]
 
 TERMS = {
  "fr": [("Prix avant taxes", "TPS et TVQ en sus, facture d'entreprise enregistrée."),
-        ("Livraison à votre adresse", "Laval : 15 $, dès 1 sac. Montréal : 25 $, dès 2 sacs. Rive-Sud et Rive-Nord : 35 $, dès 2 sacs. Ramassage gratuit à Laval, dès 1 sac."),
+        ("Livraison à votre adresse", "Laval : dès 15 $, dès 4 sacs. Montréal : dès 18 $, dès 4 sacs. Rive-Nord : dès 32 $, Rive-Sud : dès 46 $, dès 4 sacs. Ramassage gratuit à Laval, dès 1 sac."),
         ("Hors Laval, Montréal, Rive-Sud et Rive-Nord", "Minimum de 1 000 lb (40 sacs) par livraison."),
-        ("Aucune quantité maximale", "Commande confirmée et payée une semaine avant la livraison.")],
+        ("Aucune quantité maximale", "Commande payée d'avance et livrée dans les 5 jours suivant le paiement.")],
  "en": [("Prices before tax", "GST and QST extra, invoiced by a registered business."),
-        ("Delivered to your address", "Laval: $15, from 1 bag. Montréal: $25, from 2 bags. South Shore and North Shore: $35, from 2 bags. Free pickup in Laval, from 1 bag."),
+        ("Delivered to your address", "Laval: from $15, from 4 bags. Montréal: from $18, from 4 bags. North Shore: from $32, South Shore: from $46, from 4 bags. Free pickup in Laval, from 1 bag."),
         ("Outside Laval, Montréal, the South Shore and the North Shore", "1,000 lb minimum (40 bags) per delivery."),
-        ("No maximum quantity", "Order confirmed and paid one week before delivery.")],
+        ("No maximum quantity", "Order paid upfront and delivered within 5 days of payment.")],
 }
 
 UI = {
- "fr": {"home": "Accueil", "wa_fab": "Courriel", "skip": "Aller au contenu", "menu": "Menu", "call": "Appeler le 438-831-3611",
-        "quote": "Demander une soumission", "order": "Commander", "order_go": "Choisir mes sacs", "call_btn": "Appeler", "sectors": "Secteurs", "products": "Produits",
+ "fr": {"home": "Accueil", "wa_fab": "Courriel", "skip": "Aller au contenu", "menu": "Menu",
+        "quote": "Demander une soumission", "order": "Commander", "order_go": "Choisir mes sacs", "sectors": "Secteurs", "products": "Produits",
         "guides": "Guides", "info": "Infos", "more": "En savoir plus →", "read": "Lire le guide →",
         "faq_h": "Questions fréquentes", "related": "À voir aussi", "prices_h": "Prix par [pack]",
         "prices_note": "Prix avant taxes. Livraison selon l'emplacement.", "see_all_faq": "Toutes les questions →",
@@ -79,8 +79,8 @@ UI = {
         "foot_tag": "Chiffons d'essuyage en textiles recyclés, triés et conditionnés à Laval, Québec.",
         "nav_label": "Navigation principale", "lang_name": "English", "crumbs": "Fil d'Ariane",
         "updated": "Mis à jour", "unit": "/ [pack] (11,3 kg)", "delivery_to": "Livraison :"},
- "en": {"home": "Home", "wa_fab": "Email", "skip": "Skip to content", "menu": "Menu", "call": "Call 438-831-3611",
-        "quote": "Request a quote", "order": "Order", "order_go": "Choose my bags", "call_btn": "Call", "sectors": "Industries", "products": "Products",
+ "en": {"home": "Home", "wa_fab": "Email", "skip": "Skip to content", "menu": "Menu",
+        "quote": "Request a quote", "order": "Order", "order_go": "Choose my bags", "sectors": "Industries", "products": "Products",
         "guides": "Guides", "info": "Info", "more": "Learn more →", "read": "Read the guide →",
         "faq_h": "Frequently asked questions", "related": "See also", "prices_h": "Price per [pack]",
         "prices_note": "Prices before tax. Delivery depends on location.", "see_all_faq": "All questions →",
@@ -100,15 +100,15 @@ SECTOR_KEYS = ["garage", "peinture", "entretien", "construction", "restauration"
 # ---------------- FAQ (shared: /faq/ page, first 6 on homepage) ----------------
 FAQ = {
  "fr": [
-  ("Où acheter des guenilles en gros à Laval?", "Chez Entretien Laval (Chiffons ÉCO) : guenilles et chiffons d'essuyage en coton recyclé, lavés et traités à la chaleur contre les punaises, en [packs]. 32 $ couleur, 42 $ blanc, avant taxes. Livraison à Laval dès 1 sac (15 $), à Montréal dès 2 sacs (25 $), ramassage à Laval possible. Voir <a href=\"{{gros}}\">guenilles en gros</a>."),
-  ("Combien coûte un sac de chiffons de 25 lb?", "32 $ le [pack] pour le t-shirt couleur et 42 $ pour le t-shirt blanc, avant taxes (ratine : en rupture de stock pour le moment). La livraison est en sus et dépend de votre emplacement. Voir <a href=\"{{home#produits}}\">les produits</a>."),
-  ("Qu'y a-t-il dans un [pack]?", "25 lb de chiffons de coton recyclé d'un seul type : t-shirt blanc ou t-shirt couleur (ratine : en rupture de stock pour le moment). Les chiffons sont lavés, triés et traités à la chaleur contre les punaises de lit."),
-  ("Quelle est la différence entre ratine et t-shirt?", "Le t-shirt (jersey) est mince, doux et souple : idéal pour l'usage général, les mains et les surfaces délicates. La ratine (tissu éponge) est plus épaisse. Ratine : en rupture de stock pour le moment; prenez le t-shirt couleur ou blanc à la place."),
+  ("Où acheter des guenilles en gros à Laval?", "Chez Entretien Laval (Chiffons ÉCO) : guenilles et chiffons d'essuyage en coton recyclé, lavés et traités à la chaleur contre les punaises, en [packs]. 40 $ couleur, 64 $ t-shirt blanc, avant taxes. Livraison à Laval dès 4 sacs (dès 15 $), à Montréal dès 4 sacs (dès 18 $), ramassage à Laval possible. Voir <a href=\"{{gros}}\">guenilles en gros</a>."),
+  ("Combien coûte un sac de chiffons de 25 lb?", "40 $ le [pack] pour le t-shirt couleur et 64 $ pour le t-shirt blanc, avant taxes (ratine : 40 $ en couleur, 50 $ en blanc). La livraison est en sus et dépend de votre emplacement. Voir <a href=\"{{home#produits}}\">les produits</a>."),
+  ("Qu'y a-t-il dans un [pack]?", "25 lb de chiffons de coton recyclé d'un seul type : t-shirt blanc ou t-shirt couleur (ratine : 40 $ en couleur, 50 $ en blanc). Les chiffons sont lavés, triés et traités à la chaleur contre les punaises de lit."),
+  ("Quelle est la différence entre ratine et t-shirt?", "Le t-shirt (jersey) est mince, doux et souple : idéal pour l'usage général, les mains et les surfaces délicates. La ratine (tissu éponge) est plus épaisse. Ratine : 40 $ en couleur, 50 $ en blanc; prenez le t-shirt couleur ou blanc à la place."),
   ("Blanc ou couleur?", "Le blanc ne transfère pas de couleur : pour la peinture, la finition, le vernis et les surfaces claires. La couleur coûte moins cher et convient à l'essuyage de tous les jours au garage, à l'atelier et sur les chantiers."),
   ("Livrez-vous? Où?", "Oui, à votre adresse : Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand et le reste du Grand Montréal. Ailleurs au Québec, nous livrons à partir de 1 000 lb par livraison. Les frais dépendent de l'emplacement. Voir <a href=\"{{livraison}}\">la livraison</a>."),
-  ("Livrez-vous ailleurs au Canada?", "Oui, aux distributeurs seulement : minimum 50 sacs à 28 $ couleur et 38 $ blanc, transport sur soumission. Voir <a href=\"{{canada}}\">fournisseur de chiffons au Canada</a>."),
-  ("Comment commander?", "Remplissez le <a href=\"{{home#devis}}\">formulaire de soumission</a>, appelez le 438-831-3611 ou écrivez à info@entretienlaval.ca. La commande est confirmée et payée une semaine avant la livraison."),
-  ("Y a-t-il un minimum de commande?", "Oui : 1 sac pour une livraison à Laval (15 $), 2 sacs pour Montréal (25 $), 2 sacs pour la Rive-Sud et la Rive-Nord (35 $). Hors Laval, Montréal, Rive-Sud et Rive-Nord, le minimum est de 1 000 lb (40 sacs) par livraison. Ramassage à Laval sans minimum."),
+  ("Livrez-vous ailleurs au Canada?", "Oui, aux distributeurs seulement : minimum 50 sacs à 31 $ couleur et 54 $ t-shirt blanc, transport sur soumission. Voir <a href=\"{{canada}}\">fournisseur de chiffons au Canada</a>."),
+  ("Comment commander?", "Remplissez le <a href=\"{{home#devis}}\">formulaire de soumission</a> ou écrivez à info@entretienlaval.ca. La commande est payée d'avance et livrée dans les 5 jours suivant le paiement."),
+  ("Y a-t-il un minimum de commande?", "Oui : 4 sacs pour une livraison à Laval (dès 15 $), à Montréal (dès 18 $), sur la Rive-Nord (dès 32 $) ou la Rive-Sud (dès 46 $). Hors Laval, Montréal, Rive-Sud et Rive-Nord, le minimum est de 1 000 lb (40 sacs) par livraison. Ramassage à Laval sans minimum."),
   ("Les chiffons sont-ils propres?", "Oui. Nous retirons le métal, les boutons et les fermetures éclair, puis chaque lot est lavé à l'eau chaude, traité à la chaleur contre les punaises de lit, coupé en morceaux prêts à utiliser et emballé à Laval. Ils sentent bon."),
   ("Offrez-vous des échantillons?", "Oui, sur demande, pour vérifier la qualité et le format avant une première commande."),
   ("Pouvez-vous livrer automatiquement chaque mois?", "Oui. Choisissez la quantité et le rythme (toutes les 2 semaines ou chaque mois) et nous livrons sans que vous ayez à appeler, au même prix, payé à la livraison avec facture. Vous changez ou arrêtez quand vous voulez, par courriel."),
@@ -120,15 +120,15 @@ FAQ = {
   ("Acceptez-vous les retours?", "Non, toutes les ventes sont finales. Si vous recevez un mauvais produit ou un [pack] endommagé, écrivez à info@entretienlaval.ca et nous le remplaçons."),
  ],
  "en": [
-  ("Where can I buy rags in bulk in Laval?", "From Entretien Laval (ECO Rags): recycled cotton wiping rags and shop rags, washed and heat-treated against bedbugs, in [packs]. $32 coloured, $42 white, before tax. Delivery in Laval from 1 bag ($15), Montréal from 2 bags ($25), pickup in Laval available. See <a href=\"{{gros}}\">wholesale rags</a>."),
-  ("How much does a 25 lb bag of rags cost?", "$32 per [pack] for coloured T-shirt rags and $42 for white T-shirt rags, before tax (terry: out of stock for now). Delivery is extra and depends on your location. See <a href=\"{{home#produits}}\">products</a>."),
-  ("What's in a [pack]?", "25 lb of recycled cotton rags of a single type: white or coloured T-shirt (terry: out of stock for now). The rags are washed, sorted and heat-treated against bedbugs."),
-  ("What's the difference between terry and T-shirt rags?", "T-shirt (jersey) is thin, soft and flexible: ideal for general use, hands and delicate surfaces. Terry (towel cloth) is thicker. Terry: out of stock for now; use coloured or white T-shirt rags instead."),
+  ("Where can I buy rags in bulk in Laval?", "From Entretien Laval (ECO Rags): recycled cotton wiping rags and shop rags, washed and heat-treated against bedbugs, in [packs]. $40 coloured, $64 white T-shirt, before tax. Delivery in Laval from 4 bags (from $15), Montréal from 4 bags (from $18), pickup in Laval available. See <a href=\"{{gros}}\">wholesale rags</a>."),
+  ("How much does a 25 lb bag of rags cost?", "$40 per [pack] for coloured T-shirt rags and $64 for white T-shirt rags, before tax (terry: $40 coloured, $50 white). Delivery is extra and depends on your location. See <a href=\"{{home#produits}}\">products</a>."),
+  ("What's in a [pack]?", "25 lb of recycled cotton rags of a single type: white or coloured T-shirt (terry: $40 coloured, $50 white). The rags are washed, sorted and heat-treated against bedbugs."),
+  ("What's the difference between terry and T-shirt rags?", "T-shirt (jersey) is thin, soft and flexible: ideal for general use, hands and delicate surfaces. Terry (towel cloth) is thicker. Terry: $40 coloured, $50 white; use coloured or white T-shirt rags instead."),
   ("White or coloured?", "White doesn't transfer color: for painting, finishing, varnish and light surfaces. Coloured costs less and suits everyday wiping in garages, shops and job sites."),
   ("Do you deliver? Where?", "Yes, to your address: Laval, Montréal, Longueuil, Terrebonne, Blainville, Boisbriand and the rest of Greater Montreal. Elsewhere in Québec we deliver from 1,000 lb per delivery. The fee depends on the location. See <a href=\"{{livraison}}\">delivery</a>."),
-  ("Do you ship elsewhere in Canada?", "Yes, to distributors only: 50-bag minimum at $28 coloured and $38 white, freight quoted per order. See <a href=\"{{canada}}\">rag supplier in Canada</a>."),
-  ("How do I order?", "Fill in the <a href=\"{{home#devis}}\">quote form</a>, call 438-831-3611 or email info@entretienlaval.ca. Orders are confirmed and paid one week before delivery."),
-  ("Is there a minimum order?", "Yes: 1 bag for delivery in Laval ($15), 2 bags for Montréal ($25), 2 bags for the South Shore and North Shore ($35). Outside Laval, Montréal, the South Shore and the North Shore, the minimum is 1,000 lb (40 bags) per delivery. Pickup in Laval has no minimum."),
+  ("Do you ship elsewhere in Canada?", "Yes, to distributors only: 50-bag minimum at $31 coloured and $54 white T-shirt, freight quoted per order. See <a href=\"{{canada}}\">rag supplier in Canada</a>."),
+  ("How do I order?", "Fill in the <a href=\"{{home#devis}}\">quote form</a> or email info@entretienlaval.ca. Orders are paid upfront and delivered within 5 days of payment."),
+  ("Is there a minimum order?", "Yes: 4 bags for delivery in Laval (from $15), Montréal (from $18), the North Shore (from $32) or the South Shore (from $46). Outside Laval, Montréal, the South Shore and the North Shore, the minimum is 1,000 lb (40 bags) per delivery. Pickup in Laval has no minimum."),
   ("Are the rags clean?", "Yes. We remove metal, buttons and zippers, then every lot is washed in hot water, heat-treated against bedbugs, cut into ready-to-use pieces and packed in Laval. They smell fresh."),
   ("Do you offer samples?", "Yes, on request, so you can check quality and size before a first order."),
   ("Can you deliver automatically every month?", "Yes. Choose the quantity and the schedule (every 2 weeks or every month) and we deliver without you having to call, at the same price, paid on delivery with an invoice. Change or stop anytime by email."),
@@ -142,9 +142,9 @@ FAQ = {
 }
 
 HOME = {
- "fr": {"path": "/", "title": "Guenilles à vendre : sac de 25 lb dès 32 $, Laval | Chiffons ÉCO",
-        "desc": "Guenilles et chiffons recyclés, lavés et traités à la chaleur contre les punaises, dès 32 $ le sac de 25 lb. Livrés à Laval, Montréal, Rive-Sud et Rive-Nord.",
-        "prod_eyebrow": "Nos chiffons · 4 produits", "prod_h2": "T-shirt blanc ou couleur. Ratine : en rupture de stock pour le moment.",
+ "fr": {"path": "/", "title": "Guenilles à vendre : sac de 25 lb dès 40 $, Laval | Chiffons ÉCO",
+        "desc": "Guenilles et chiffons recyclés, lavés et traités à la chaleur contre les punaises, dès 40 $ le sac de 25 lb. Livrés à Laval, Montréal, Rive-Sud et Rive-Nord.",
+        "prod_eyebrow": "Nos chiffons · 4 produits", "prod_h2": "T-shirt blanc ou couleur. Ratine : 40 $ en couleur, 50 $ en blanc.",
         "prod_p": "Sans métal ni boutons, lavés à l'eau chaude, traités à la chaleur contre les punaises de lit et coupés prêts à utiliser, en [packs]. Échantillons sur demande.",
         "photo_alt": ["Sacs de 25 lb de chiffons recyclés couleur, scellés", "Sac de chiffons t-shirt couleur de 25 lb"],
         "sec_eyebrow": "Secteurs", "sec_h2": "Fait pour ceux qui salissent leurs mains.",
@@ -160,11 +160,11 @@ HOME = {
         "f_send": "Envoyer la demande", "f_fine": "Vos coordonnées servent uniquement à répondre à votre demande.",
         "ready_h": "Vous préférez parler à quelqu'un?", "ready_p": "Écrivez-nous. Livraison à Laval, Montréal, Rive-Sud et Rive-Nord; ailleurs au Québec dès 1 000 lb.",
         "c_email_btn": "Écrire un courriel", "c_wa_btn": "Écrire sur WhatsApp", "c_call_btn": "Nous écrire",
-        "lbl": {"phone": "Téléphone", "mail": "Courriel", "wa": "WhatsApp", "ig": "Instagram", "pin": "Adresse", "biz": "Entreprise"},
+        "lbl": {"mail": "Courriel", "wa": "WhatsApp", "ig": "Instagram", "pin": "Adresse", "biz": "Entreprise"},
         "hero_cta1": "Commander en ligne", "hero_cta2": "Demander une soumission"},
- "en": {"path": "/en/", "title": "Shop rags for sale: 25 lb bags from $32, Laval | ECO Rags",
-        "desc": "Recycled cotton shop rags, washed and heat-treated against bedbugs, from $32 per 25 lb bag. Sorted in Laval, delivered across Greater Montreal and Québec.",
-        "prod_eyebrow": "Our rags · 4 products", "prod_h2": "White or coloured T-shirt. Terry: out of stock for now.",
+ "en": {"path": "/en/", "title": "Shop rags for sale: 25 lb bags from $40, Laval | ECO Rags",
+        "desc": "Recycled cotton shop rags, washed and heat-treated against bedbugs, from $40 per 25 lb bag. Sorted in Laval, delivered across Greater Montreal and Québec.",
+        "prod_eyebrow": "Our rags · 4 products", "prod_h2": "White or coloured T-shirt. Terry: $40 coloured, $50 white.",
         "prod_p": "No metal or buttons, washed in hot water, heat-treated against bedbugs and cut ready to use, in [packs]. Samples on request.",
         "photo_alt": ["Sealed 25 lb bags of coloured recycled rags", "25 lb bag of coloured T-shirt rags"],
         "sec_eyebrow": "Industries", "sec_h2": "Made for people who get their hands dirty.",
@@ -180,7 +180,7 @@ HOME = {
         "f_send": "Send request", "f_fine": "Your details are only used to answer your request.",
         "ready_h": "Prefer to talk to someone?", "ready_p": "Email us. Delivery in Laval, Montreal, the South Shore and the North Shore; elsewhere in Québec from 1,000 lb.",
         "c_email_btn": "Send an email", "c_wa_btn": "Message on WhatsApp", "c_call_btn": "Email us",
-        "lbl": {"phone": "Phone", "mail": "Email", "wa": "WhatsApp", "ig": "Instagram", "pin": "Address", "biz": "Business"},
+        "lbl": {"mail": "Email", "wa": "WhatsApp", "ig": "Instagram", "pin": "Address", "biz": "Business"},
         "hero_cta1": "Order online", "hero_cta2": "Request a quote"},
 }
 
@@ -200,18 +200,18 @@ PAGES = {}
 PAGES["garage"] = {"kind": "sector", "img": IMG_BAG, "rel": ["couleur", "guide-huileux", "industrie"],
  "fr": {"path": "/chiffons-garage-mecanique/", "short": "Garages et mécanique",
   "title": "Chiffons de mécanicien et de garage – Laval, Montréal",
-  "desc": "Guenilles recyclées pour garages et mécanique : huile, graisse. Dès 32 $ le sac de 25 lb, livré au Grand Montréal; ailleurs dès 1 000 lb.",
+  "desc": "Guenilles recyclées pour garages et mécanique : huile, graisse. Dès 40 $ le sac de 25 lb, livré au Grand Montréal; ailleurs dès 1 000 lb.",
   "eyebrow": "Garages · mécanique · carrosserie", "h1": "Chiffons de garage et guenilles pour la mécanique",
   "lede": "Des chiffons de coton recyclé qui absorbent l'huile, la graisse et les liquides, en [packs]. Pour garages, ateliers mécaniques, carrosseries et concessionnaires.",
-  "card": "Huile, graisse, liquides, mains et outils : le t-shirt couleur fait le travail (ratine : en rupture de stock pour le moment).",
+  "card": "Huile, graisse, liquides, mains et outils : le t-shirt couleur fait le travail (ratine : 40 $ en couleur, 50 $ en blanc).",
   "alt": "Sac de 25 lb de chiffons recyclés pour garage",
   "body": """<h2>Pourquoi des chiffons recyclés au garage</h2>
 <p>Au garage, on essuie sans arrêt : mains, outils, jauges, pièces, déversements. Le papier se déchire dès qu'il est imbibé d'huile. Un chiffon de coton absorbe davantage, reste solide et coûte moins cher à l'usage.</p>
-<ul><li><b>Huile et graisse</b> : le t-shirt couleur absorbe bien; prenez-en quelques morceaux de plus pour un gros dégât (ratine : en rupture de stock pour le moment).</li>
+<ul><li><b>Huile et graisse</b> : le t-shirt couleur absorbe bien; prenez-en quelques morceaux de plus pour un gros dégât (ratine : 40 $ en couleur, 50 $ en blanc).</li>
 <li><b>Usage général</b> : le t-shirt couleur, doux et souple, pour les mains, les outils et le nettoyage courant.</li>
 <li><b>Surfaces peintes</b> : le blanc, sans transfert de couleur, pour l'esthétique automobile et les retouches.</li></ul>
 <h2>Quel chiffon choisir</h2>
-<p>Pour la plupart des garages, le <a href="{{couleur}}">chiffon couleur</a> offre le meilleur rapport qualité-prix : 32 $ le [pack]. Pour les gros dégâts d'huile, prenez quelques morceaux de t-shirt couleur de plus (ratine : en rupture de stock pour le moment), et gardez quelques sacs de <a href="{{blancs}}">chiffons blancs</a> pour la carrosserie et les finis délicats.</p>
+<p>Pour la plupart des garages, le <a href="{{couleur}}">chiffon couleur</a> offre le meilleur rapport qualité-prix : 40 $ le [pack]. Pour les gros dégâts d'huile, prenez quelques morceaux de t-shirt couleur de plus (ratine : 40 $ en couleur, 50 $ en blanc), et gardez quelques sacs de <a href="{{blancs}}">chiffons blancs</a> pour la carrosserie et les finis délicats.</p>
 <h2>Sécurité : les chiffons huileux</h2>
 <p>Rangez les chiffons imbibés d'huile, de solvant ou d'essence dans un contenant métallique fermé, jamais en tas dans un coin. Voir le guide <a href="{{guide-huileux}}">chiffons huileux et risque d'incendie</a>.</p>
 <h2>Livraison aux garages</h2>
@@ -221,18 +221,18 @@ PAGES["garage"] = {"kind": "sector", "img": IMG_BAG, "rel": ["couleur", "guide-h
           ("Peut-on laver et réutiliser les chiffons?", "Les chiffons légèrement sales peuvent être lavés. Ceux imbibés d'huile ou de solvant ne doivent pas aller dans une sécheuse domestique, à cause du risque d'incendie : faites-les traiter par un service spécialisé ou jetez-les de façon sécuritaire.")]},
  "en": {"path": "/en/shop-rags-garage-mechanics/", "short": "Garages and mechanics",
   "title": "Mechanic shop rags for garages – Laval, Montréal",
-  "desc": "Recycled shop rags for garages and auto repair: oil, grease, fluids. From $32 per 25 lb bag, delivered across Greater Montreal; elsewhere from 1,000 lb.",
+  "desc": "Recycled shop rags for garages and auto repair: oil, grease, fluids. From $40 per 25 lb bag, delivered across Greater Montreal; elsewhere from 1,000 lb.",
   "eyebrow": "Garages · auto repair · body shops", "h1": "Shop rags for garages and mechanics",
   "lede": "Recycled cotton rags that soak up oil, grease and fluids, in [packs]. For garages, repair shops, body shops and dealerships.",
-  "card": "Oil, grease, fluids, hands and tools: coloured T-shirt rags do the job (terry: out of stock for now).",
+  "card": "Oil, grease, fluids, hands and tools: coloured T-shirt rags do the job (terry: $40 coloured, $50 white).",
   "alt": "25 lb bag of recycled shop rags for garages",
   "body": """<h2>Why recycled rags in the shop</h2>
 <p>In a garage you wipe all day: hands, tools, dipsticks, parts, spills. Paper tears as soon as it's soaked with oil. A cotton rag absorbs more, stays strong and costs less per use.</p>
-<ul><li><b>Oil and grease</b>: coloured T-shirt rags absorb well; use a few extra pieces for a big spill (terry: out of stock for now).</li>
+<ul><li><b>Oil and grease</b>: coloured T-shirt rags absorb well; use a few extra pieces for a big spill (terry: $40 coloured, $50 white).</li>
 <li><b>General use</b>: soft, flexible coloured T-shirt rags for hands, tools and everyday cleanup.</li>
 <li><b>Painted surfaces</b>: white rags, with no colour transfer, for detailing and touch-ups.</li></ul>
 <h2>Which rag to choose</h2>
-<p>For most garages, <a href="{{couleur}}">coloured rags</a> give the best value: $32 per [pack]. For big oil spills, use a few extra coloured T-shirt rags (terry: out of stock for now), and keep a few bags of <a href="{{blancs}}">white rags</a> for bodywork and delicate finishes.</p>
+<p>For most garages, <a href="{{couleur}}">coloured rags</a> give the best value: $40 per [pack]. For big oil spills, use a few extra coloured T-shirt rags (terry: $40 coloured, $50 white), and keep a few bags of <a href="{{blancs}}">white rags</a> for bodywork and delicate finishes.</p>
 <h2>Safety: oily rags</h2>
 <p>Store rags soaked with oil, solvent or gasoline in a closed metal container, never in a pile in a corner. See the guide <a href="{{guide-huileux}}">oily rags and fire risk</a>.</p>
 <h2>Delivery to garages</h2>
@@ -245,7 +245,7 @@ PAGES["garage"] = {"kind": "sector", "img": IMG_BAG, "rel": ["couleur", "guide-h
 PAGES["peinture"] = {"kind": "sector", "img": IMG_SHOP, "rel": ["blancs", "guide-huileux", "construction"],
  "fr": {"path": "/chiffons-peinture-finition/", "short": "Peinture et finition",
   "title": "Chiffons blancs pour peintres, teinture et vernis – Québec",
-  "desc": "Chiffons de coton blanc recyclé sans transfert de couleur pour peintres et ébénistes : teinture, vernis, huile. Sacs de 25 lb à 42 $, livrés au Québec.",
+  "desc": "Chiffons de coton blanc recyclé sans transfert de couleur pour peintres et ébénistes : teinture, vernis, huile. Sacs de 25 lb à 64 $, livrés au Québec.",
   "eyebrow": "Peintres · ébénistes · finition", "h1": "Chiffons pour la peinture, la teinture et la finition",
   "lede": "Du coton blanc trié, sans transfert de couleur, pour appliquer et essuyer la teinture, l'huile et le vernis sans marquer vos surfaces.",
   "card": "Teinture, vernis et retouches : le coton blanc ne transfère pas de couleur.",
@@ -253,22 +253,22 @@ PAGES["peinture"] = {"kind": "sector", "img": IMG_SHOP, "rel": ["blancs", "guide
   "body": """<h2>Le blanc pour la finition</h2>
 <p>Pour appliquer une teinture, essuyer un surplus d'huile ou nettoyer un pinceau, il faut un chiffon qui ne déteint pas. Nos <a href="{{blancs}}">chiffons blancs</a> sont triés pour ne laisser aucune couleur sur le bois, le métal ou la peinture fraîche.</p>
 <ul><li><b>T-shirt blanc</b> : mince et doux, pour la teinture, le vernis, le polissage et les surfaces délicates.</li>
-<li><b>Ratine : en rupture de stock pour le moment.</b> Pour les dégâts, le nettoyage des outils et les gros surplus, prenez le t-shirt blanc ou couleur.</li>
+<li><b>Ratine : 40 $ en couleur, 50 $ en blanc.</b> Pour les dégâts, le nettoyage des outils et les gros surplus, prenez le t-shirt blanc ou couleur.</li>
 <li><b>Couleur</b> : pour le ménage du chantier, les mains et les échelles, à moindre coût.</li></ul>
 <h2>Pour qui</h2>
 <p>Peintres en bâtiment, ébénistes, finisseurs de meubles et d'armoires, restaurateurs de meubles, carrossiers et ateliers de peinture industrielle.</p>
 <h2>Attention aux chiffons de teinture et d'huile</h2>
 <div class="note"><p>Les chiffons imbibés d'huile de lin, d'huile de tung ou de teinture à l'huile peuvent <b>s'enflammer d'eux-mêmes</b> en séchant. Ne les laissez jamais en boule ou en tas. Étendez-les à plat à l'extérieur pour sécher, ou mettez-les dans un contenant métallique fermé rempli d'eau. Détails dans le guide <a href="{{guide-huileux}}">chiffons huileux et risque d'incendie</a>.</p></div>
 <h2>Prix et livraison</h2>
-<p>Blanc : 42 $ le [pack], avant taxes. Livraison à votre atelier ou à l'adresse de votre choix, selon les <a href="{{livraison}}">conditions de livraison</a>.</p>
+<p>Blanc : 64 $ le [pack], avant taxes. Livraison à votre atelier ou à l'adresse de votre choix, selon les <a href="{{livraison}}">conditions de livraison</a>.</p>
 <h2>Teindre le bois</h2>
 <p>Pour appliquer et essuyer une teinture, prenez le t-shirt blanc, mince et peu pelucheux. Voir le guide <a href="{{guide-teinture}}">quel chiffon pour teindre le bois</a>.</p>""",
-  "faq": [("T-shirt ou ratine pour la teinture?", "Le t-shirt blanc pour appliquer et essuyer la teinture (fin et régulier), et aussi pour les gros surplus et le nettoyage. Ratine : en rupture de stock pour le moment."),
+  "faq": [("T-shirt ou ratine pour la teinture?", "Le t-shirt blanc pour appliquer et essuyer la teinture (fin et régulier), et aussi pour les gros surplus et le nettoyage. Ratine : 40 $ en couleur, 50 $ en blanc."),
           ("Les chiffons couleur peuvent-ils tacher le bois?", "Avec des solvants, un tissu teint peut déteindre. Pour la finition, prenez du blanc."),
           ("Comment jeter un chiffon de teinture à l'huile?", "Faites-le sécher à plat à l'extérieur ou mettez-le dans un contenant métallique fermé avec de l'eau, puis apportez-le à l'écocentre comme résidu domestique dangereux (RDD).")]},
  "en": {"path": "/en/painting-finishing-rags/", "short": "Painting and finishing",
-  "title": "Painters rags and wood staining rags: white cotton, $42 / 25 lb",
-  "desc": "Painters rags in recycled white cotton with no colour transfer, for paint, stain, varnish and oil. $42 per 25 lb bag, delivered in Laval and Montréal.",
+  "title": "Painters rags and wood staining rags: white cotton, $64 / 25 lb",
+  "desc": "Painters rags in recycled white cotton with no colour transfer, for paint, stain, varnish and oil. $64 per 25 lb bag, delivered in Laval and Montréal.",
   "eyebrow": "Painters · woodworkers · finishing", "h1": "Painters rags for painting, staining and finishing",
   "lede": "Painters rags in sorted white cotton with no colour transfer, to apply and wipe paint, stain, oil and varnish without marking your surfaces.",
   "card": "Stain, varnish and touch-ups: white cotton doesn't transfer colour.",
@@ -276,18 +276,18 @@ PAGES["peinture"] = {"kind": "sector", "img": IMG_SHOP, "rel": ["blancs", "guide
   "body": """<h2>White for finishing</h2>
 <p>To apply stain, wipe off excess oil or clean a brush, you need a rag that won't bleed. Our <a href="{{blancs}}">white rags</a> are sorted so they leave no colour on wood, metal or fresh paint.</p>
 <ul><li><b>White T-shirt</b>: thin and soft, for stain, varnish, polishing and delicate surfaces.</li>
-<li><b>Terry: out of stock for now.</b> For spills, tool cleaning and heavy excess, use white or coloured T-shirt rags.</li>
+<li><b>Terry: $40 coloured, $50 white.</b> For spills, tool cleaning and heavy excess, use white or coloured T-shirt rags.</li>
 <li><b>Coloured</b>: for job-site cleanup, hands and ladders, at a lower cost.</li></ul>
 <h2>Who it's for</h2>
 <p>House painters, woodworkers, furniture and cabinet finishers, furniture restorers, body shops and industrial paint shops.</p>
 <h2>Careful with stain and oil rags</h2>
 <div class="note"><p>Rags soaked with linseed oil, tung oil or oil-based stain can <b>catch fire on their own</b> as they dry. Never leave them balled up or in a pile. Lay them flat outdoors to dry, or put them in a closed metal container filled with water. Details in the guide <a href="{{guide-huileux}}">oily rags and fire risk</a>.</p></div>
 <h2>Price and delivery</h2>
-<p>White: $42 per [pack], before tax. Delivered to your shop or any address you choose, under our <a href="{{livraison}}">delivery terms</a>.</p>
+<p>White: $64 per [pack], before tax. Delivered to your shop or any address you choose, under our <a href="{{livraison}}">delivery terms</a>.</p>
 <h2>Staining wood</h2>
 <p>To apply and wipe off stain, use thin, low-lint white T-shirt rags. See the guide <a href="{{guide-teinture}}">best rag for staining wood</a>.</p>""",
   "faq": [("What are painters rags?", "Painters rags are clean, lint-low cotton rags, usually white, used to wipe brushes, apply stain or oil and clean up drips. White cotton is preferred because it leaves no dye on the surface."),
-          ("T-shirt or terry for staining?", "White T-shirt to apply and wipe stain (thin and even), and also for heavy excess and cleanup. Terry: out of stock for now."),
+          ("T-shirt or terry for staining?", "White T-shirt to apply and wipe stain (thin and even), and also for heavy excess and cleanup. Terry: $40 coloured, $50 white."),
           ("Can coloured rags stain wood?", "With solvents, dyed fabric can bleed. For finishing, choose white."),
           ("How do I dispose of an oil-stain rag?", "Dry it flat outdoors or put it in a closed metal container with water, then take it to your local eco-centre as household hazardous waste.")]},
 }
@@ -295,7 +295,7 @@ PAGES["peinture"] = {"kind": "sector", "img": IMG_SHOP, "rel": ["blancs", "guide
 PAGES["entretien"] = {"kind": "sector", "img": IMG_BAGS, "rel": ["gros", "guide-papier", "restauration"],
  "fr": {"path": "/chiffons-entretien-menager-conciergerie/", "short": "Entretien et conciergerie",
   "title": "Chiffons de nettoyage pour entretien ménager et conciergerie",
-  "desc": "Chiffons de nettoyage en coton recyclé pour entreprises d'entretien ménager, concierges et gestionnaires d'immeubles. Sacs de 25 lb dès 32 $, Grand Montréal.",
+  "desc": "Chiffons de nettoyage en coton recyclé pour entreprises d'entretien ménager, concierges et gestionnaires d'immeubles. Sacs de 25 lb dès 40 $, Grand Montréal.",
   "eyebrow": "Entretien ménager · conciergerie · immeubles", "h1": "Chiffons de nettoyage pour l'entretien ménager et la conciergerie",
   "lede": "Des chiffons de coton recyclé lavés et traités, pour les équipes d'entretien, les concierges et les gestionnaires d'immeubles qui en passent beaucoup.",
   "card": "Équipes d'entretien, concierges et immeubles : du coton absorbant, moins de papier.",
@@ -303,7 +303,7 @@ PAGES["entretien"] = {"kind": "sector", "img": IMG_BAGS, "rel": ["gros", "guide-
   "body": """<h2>Des chiffons pour les équipes d'entretien</h2>
 <p>Pour l'époussetage, les déversements, les planchers, les salles mécaniques et le ménage après travaux, un chiffon de coton absorbe plus que le papier et sert plus longtemps. Il réduit aussi les sacs de papier à la poubelle.</p>
 <ul><li><b>T-shirt couleur</b> : usage général, poussière, surfaces et équipement.</li>
-<li><b>Ratine : en rupture de stock pour le moment.</b> Pour les planchers, les gros déversements et les salles mécaniques, prenez le t-shirt couleur.</li>
+<li><b>Ratine : 40 $ en couleur, 50 $ en blanc.</b> Pour les planchers, les gros déversements et les salles mécaniques, prenez le t-shirt couleur.</li>
 <li><b>Blanc</b> : là où l'on veut voir la saleté et éviter tout transfert de couleur.</li></ul>
 <h2>Propres et sûrs pour vos clients</h2>
 <p>Chaque lot est lavé et traité à la chaleur contre les punaises de lit avant le tri et l'emballage à Laval. Vous pouvez les apporter chez vos clients en toute confiance.</p>
@@ -314,7 +314,7 @@ PAGES["entretien"] = {"kind": "sector", "img": IMG_BAGS, "rel": ["gros", "guide-
           ("Livrez-vous chaque mois?", "Oui, nous pouvons planifier des livraisons régulières selon vos besoins. Demandez une soumission.")]},
  "en": {"path": "/en/janitorial-cleaning-rags/", "short": "Janitorial and cleaning",
   "title": "Cleaning rags for janitorial and building maintenance",
-  "desc": "Recycled cotton cleaning rags for janitorial companies, custodians and property managers. 25 lb bags from $32, Laval and Greater Montreal.",
+  "desc": "Recycled cotton cleaning rags for janitorial companies, custodians and property managers. 25 lb bags from $40, Laval and Greater Montreal.",
   "eyebrow": "Janitorial · custodial · buildings", "h1": "Cleaning rags for janitorial and building maintenance",
   "lede": "Washed and treated recycled cotton rags for cleaning crews, custodians and property managers who go through a lot of them.",
   "card": "Cleaning crews, custodians and buildings: absorbent cotton, less paper.",
@@ -322,7 +322,7 @@ PAGES["entretien"] = {"kind": "sector", "img": IMG_BAGS, "rel": ["gros", "guide-
   "body": """<h2>Rags for cleaning crews</h2>
 <p>For dusting, spills, floors, mechanical rooms and post-renovation cleanup, a cotton rag absorbs more than paper and lasts longer. It also cuts down the bags of paper going in the trash.</p>
 <ul><li><b>Coloured T-shirt</b>: general use, dust, surfaces and equipment.</li>
-<li><b>Terry: out of stock for now.</b> For floors, big spills and mechanical rooms, use coloured T-shirt rags.</li>
+<li><b>Terry: $40 coloured, $50 white.</b> For floors, big spills and mechanical rooms, use coloured T-shirt rags.</li>
 <li><b>White</b>: where you want to see the dirt and avoid any colour transfer.</li></ul>
 <h2>Clean and safe for your clients</h2>
 <p>Every lot is washed and heat-treated against bedbugs before sorting and packing in Laval, so you can bring them into your clients' buildings with confidence.</p>
@@ -336,7 +336,7 @@ PAGES["entretien"] = {"kind": "sector", "img": IMG_BAGS, "rel": ["gros", "guide-
 PAGES["construction"] = {"kind": "sector", "img": IMG_BALE, "rel": ["couleur", "gros", "peinture"],
  "fr": {"path": "/chiffons-construction-chantier/", "short": "Construction et chantiers",
   "title": "Guenilles pour chantiers de construction – livraison au Québec",
-  "desc": "Guenilles recyclées pour entrepreneurs, plombiers, électriciens et chantiers : outils, colle, calfeutrage. Sacs de 25 lb dès 32 $, livrés sur place.",
+  "desc": "Guenilles recyclées pour entrepreneurs, plombiers, électriciens et chantiers : outils, colle, calfeutrage. Sacs de 25 lb dès 40 $, livrés sur place.",
   "eyebrow": "Entrepreneurs · plomberie · électricité", "h1": "Guenilles pour la construction et les chantiers",
   "lede": "Des chiffons solides et bon marché pour les outils, la colle, le calfeutrage, la plomberie et le ménage de fin de chantier, livrés en [packs].",
   "card": "Outils, colle, calfeutrage et ménage de fin de chantier, en gros volumes.",
@@ -344,7 +344,7 @@ PAGES["construction"] = {"kind": "sector", "img": IMG_BALE, "rel": ["couleur", "
   "body": """<h2>Sur le chantier, on en use beaucoup</h2>
 <p>Essuyer les outils, la colle et le scellant, nettoyer un joint de plomberie, protéger une surface, ramasser un déversement : un chantier passe vite à travers des sacs de guenilles. Les chiffons couleur sont le choix économique.</p>
 <ul><li><b>T-shirt couleur</b> : calfeutrage, colle, outils, mains.</li>
-<li><b>Ratine : en rupture de stock pour le moment.</b> Pour l'huile, la graisse et l'équipement lourd, prenez le t-shirt couleur.</li>
+<li><b>Ratine : 40 $ en couleur, 50 $ en blanc.</b> Pour l'huile, la graisse et l'équipement lourd, prenez le t-shirt couleur.</li>
 <li><b>Blanc</b> : finition, peinture et surfaces visibles.</li></ul>
 <h2>Pour qui</h2>
 <p>Entrepreneurs généraux et spécialisés, plombiers, électriciens, frigoristes, couvreurs, poseurs de plancher et équipes de ménage après construction.</p>
@@ -355,7 +355,7 @@ PAGES["construction"] = {"kind": "sector", "img": IMG_BALE, "rel": ["couleur", "
           ("Facturez-vous les entrepreneurs?", "Oui, avec TPS et TVQ, sur facture d'entreprise enregistrée.")]},
  "en": {"path": "/en/construction-site-rags/", "short": "Construction sites",
   "title": "Rags for construction sites – delivered across Québec",
-  "desc": "Recycled rags for contractors, plumbers, electricians and job sites: tools, glue, caulking, cleanup. 25 lb bags from $32, delivered to your address.",
+  "desc": "Recycled rags for contractors, plumbers, electricians and job sites: tools, glue, caulking, cleanup. 25 lb bags from $40, delivered to your address.",
   "eyebrow": "Contractors · plumbing · electrical", "h1": "Rags for construction and job sites",
   "lede": "Strong, low-cost rags for tools, glue, caulking, plumbing and end-of-job cleanup, delivered in [packs].",
   "card": "Tools, glue, caulking and end-of-job cleanup, in large volumes.",
@@ -363,7 +363,7 @@ PAGES["construction"] = {"kind": "sector", "img": IMG_BALE, "rel": ["couleur", "
   "body": """<h2>Job sites use a lot of them</h2>
 <p>Wiping tools, glue and sealant, cleaning a plumbing joint, protecting a surface, catching a spill: a job site goes through bags of rags fast. Coloured rags are the budget choice.</p>
 <ul><li><b>Coloured T-shirt</b>: caulking, glue, tools, hands.</li>
-<li><b>Terry: out of stock for now.</b> For oil, grease and heavy equipment, use coloured T-shirt rags.</li>
+<li><b>Terry: $40 coloured, $50 white.</b> For oil, grease and heavy equipment, use coloured T-shirt rags.</li>
 <li><b>White</b>: finishing, painting and visible surfaces.</li></ul>
 <h2>Who it's for</h2>
 <p>General and specialty contractors, plumbers, electricians, HVAC technicians, roofers, flooring installers and post-construction cleaning crews.</p>
@@ -384,7 +384,7 @@ PAGES["restauration"] = {"kind": "sector", "img": IMG_TEXT, "rel": ["entretien",
   "alt": "Textiles de coton récupérés et triés",
   "body": """<h2>L'entretien de la cuisine</h2>
 <p>Dans une cuisine commerciale, on essuie la graisse des hottes et des friteuses, l'équipement, les planchers et les déversements toute la journée. Le coton absorbe la graisse mieux que le papier.</p>
-<ul><li><b>Ratine : en rupture de stock pour le moment.</b> Pour la graisse, les friteuses, les hottes et les planchers, prenez le t-shirt couleur.</li>
+<ul><li><b>Ratine : 40 $ en couleur, 50 $ en blanc.</b> Pour la graisse, les friteuses, les hottes et les planchers, prenez le t-shirt couleur.</li>
 <li><b>T-shirt blanc</b> : inox et surfaces où l'on veut voir la saleté.</li>
 <li><b>T-shirt couleur</b> : ménage général, arrière-cuisine, entrepôt.</li></ul>
 <h2>Hygiène</h2>
@@ -392,7 +392,7 @@ PAGES["restauration"] = {"kind": "sector", "img": IMG_TEXT, "rel": ["entretien",
 <h2>Graisse et risque d'incendie</h2>
 <p>Les chiffons imbibés d'huile de cuisson ne doivent pas rester en tas, ni sortir chauds de la sécheuse. Voir le guide <a href="{{guide-huileux}}">chiffons huileux et risque d'incendie</a>.</p>""",
   "faq": [("Peut-on utiliser ces chiffons sur les comptoirs?", "Pour les surfaces en contact avec les aliments, utilisez des linges réservés à cet usage selon les règles du MAPAQ. Nos chiffons servent à l'entretien : graisse, planchers, équipement."),
-          ("Quel chiffon pour la graisse?", "Le t-shirt couleur, absorbant et économique. Ratine : en rupture de stock pour le moment."),
+          ("Quel chiffon pour la graisse?", "Le t-shirt couleur, absorbant et économique. Ratine : 40 $ en couleur, 50 $ en blanc."),
           ("Livrez-vous les restaurants de Montréal?", "Oui, à Montréal, Laval et dans le Grand Montréal.")]},
  "en": {"path": "/en/restaurant-kitchen-rags/", "short": "Restaurants and kitchens",
   "title": "Rags for restaurants and commercial kitchens – Montreal",
@@ -403,7 +403,7 @@ PAGES["restauration"] = {"kind": "sector", "img": IMG_TEXT, "rel": ["entretien",
   "alt": "Recovered and sorted cotton textiles",
   "body": """<h2>Kitchen cleaning</h2>
 <p>In a commercial kitchen you wipe grease from hoods and fryers, equipment, floors and spills all day. Cotton soaks up grease better than paper.</p>
-<ul><li><b>Terry: out of stock for now.</b> For grease, fryers, hoods and floors, use coloured T-shirt rags.</li>
+<ul><li><b>Terry: $40 coloured, $50 white.</b> For grease, fryers, hoods and floors, use coloured T-shirt rags.</li>
 <li><b>White T-shirt</b>: stainless steel and surfaces where you want to see the dirt.</li>
 <li><b>Coloured T-shirt</b>: general cleaning, back of house, storage.</li></ul>
 <h2>Hygiene</h2>
@@ -411,13 +411,13 @@ PAGES["restauration"] = {"kind": "sector", "img": IMG_TEXT, "rel": ["entretien",
 <h2>Grease and fire risk</h2>
 <p>Rags soaked with cooking oil must not stay in a pile or come out of the dryer hot. See the guide <a href="{{guide-huileux}}">oily rags and fire risk</a>.</p>""",
   "faq": [("Can these rags be used on counters?", "For food-contact surfaces, use dedicated cloths under MAPAQ rules. Our rags are for cleaning: grease, floors, equipment."),
-          ("Which rag for grease?", "Coloured T-shirt rags, absorbent and economical. Terry: out of stock for now."),
+          ("Which rag for grease?", "Coloured T-shirt rags, absorbent and economical. Terry: $40 coloured, $50 white."),
           ("Do you deliver to Montreal restaurants?", "Yes, in Montréal, Laval and across Greater Montreal.")]},
 }
 
 PAGES["industrie"] = {"kind": "sector", "img": IMG_COLOR_BALE, "rel": ["gros", "blancs", "guide-huileux"],
  "fr": {"path": "/chiffons-industriels-imprimerie/", "short": "Industrie et imprimerie",
-  "title": "Chiffons industriels en coton recyclé : sac de 25 lb dès 32 $",
+  "title": "Chiffons industriels en coton recyclé : sac de 25 lb dès 40 $",
   "desc": "Chiffons industriels en coton recyclé pour usines, imprimeries et maintenance : encre, huile, solvants. Hors Laval, Montréal et les Rives dès 1 000 lb.",
   "eyebrow": "Usines · imprimeries · maintenance", "h1": "Chiffons industriels et chiffons d'imprimerie",
   "lede": "Pour l'encre, l'huile de coupe, les solvants et l'entretien des machines : du coton recyclé en [packs], sans quantité maximale.",
@@ -426,7 +426,7 @@ PAGES["industrie"] = {"kind": "sector", "img": IMG_COLOR_BALE, "rel": ["gros", "
   "body": """<h2>Pour l'usine et l'atelier</h2>
 <p>Ateliers d'usinage, usines, imprimeries, entrepôts et équipes de maintenance utilisent des chiffons pour l'huile de coupe, l'encre, les solvants, la graisse des machines et les déversements.</p>
 <ul><li><b>Imprimerie</b> : t-shirt blanc pour nettoyer les presses et les rouleaux sans transfert de couleur.</li>
-<li><b>Usinage et maintenance</b> : t-shirt couleur pour l'huile et la graisse (ratine : en rupture de stock pour le moment).</li>
+<li><b>Usinage et maintenance</b> : t-shirt couleur pour l'huile et la graisse (ratine : 40 $ en couleur, 50 $ en blanc).</li>
 <li><b>Usage général</b> : t-shirt couleur, le plus économique.</li></ul>
 <h2>Volumes et approvisionnement</h2>
 <p>Il n'y a pas de quantité maximale. Hors Laval, Montréal, Rive-Sud et Rive-Nord, nous livrons à partir de 1 000 lb par livraison, avec un prix livré indiqué dans la soumission. Voir <a href="{{gros}}">guenilles en gros</a>.</p>
@@ -436,7 +436,7 @@ PAGES["industrie"] = {"kind": "sector", "img": IMG_COLOR_BALE, "rel": ["gros", "
           ("Pouvez-vous livrer chaque semaine?", "Oui, nous planifions les livraisons régulières selon votre consommation."),
           ("Livrez-vous hors du Grand Montréal?", "Oui, ailleurs au Québec à partir de 1 000 lb par livraison.")]},
  "en": {"path": "/en/industrial-printing-rags/", "short": "Industry and printing",
-  "title": "Industrial shop rags, recycled cotton: 25 lb bag from $32",
+  "title": "Industrial shop rags, recycled cotton: 25 lb bag from $40",
   "desc": "Recycled cotton industrial rags for plants, print shops and maintenance: ink, oil, solvents. Outside Laval, Montréal and both Shores from 1,000 lb.",
   "eyebrow": "Plants · print shops · maintenance", "h1": "Industrial wiping rags and print shop rags",
   "lede": "For ink, cutting oil, solvents and machine maintenance: recycled cotton in [packs], with no maximum quantity.",
@@ -445,7 +445,7 @@ PAGES["industrie"] = {"kind": "sector", "img": IMG_COLOR_BALE, "rel": ["gros", "
   "body": """<h2>For the plant and the shop floor</h2>
 <p>Machine shops, plants, print shops, warehouses and maintenance teams use rags for cutting oil, ink, solvents, machine grease and spills.</p>
 <ul><li><b>Printing</b>: white T-shirt to clean presses and rollers with no colour transfer.</li>
-<li><b>Machining and maintenance</b>: coloured T-shirt for oil and grease (terry: out of stock for now).</li>
+<li><b>Machining and maintenance</b>: coloured T-shirt for oil and grease (terry: $40 coloured, $50 white).</li>
 <li><b>General use</b>: coloured T-shirt, the most economical.</li></ul>
 <h2>Volumes and supply</h2>
 <p>There is no maximum quantity. Outside Laval, Montréal, the South Shore and the North Shore we deliver from 1,000 lb per delivery, with a delivered price stated in the quote. See <a href="{{gros}}">wholesale rags</a>.</p>
@@ -466,19 +466,19 @@ PAGES["gros"] = {"kind": "sector", "img": IMG_WAREHOUSE, "rel": ["livraison", "i
   "alt": "Sacs de guenilles recyclées prêts pour la livraison en gros",
   "body": """<h2>Un approvisionnement fiable</h2>
 <p>Distributeurs de produits sanitaires, quincailleries, fournisseurs industriels, centres de location et grandes entreprises : nous fournissons des chiffons d'essuyage recyclés triés, emballés en [packs] et prêts à revendre ou à utiliser.</p>
-<ul><li><b>Produits</b> : t-shirt blanc ou couleur (ratine : en rupture de stock pour le moment).</li>
+<ul><li><b>Produits</b> : t-shirt blanc ou couleur (ratine : 40 $ en couleur, 50 $ en blanc).</li>
 <li><b>Aucune quantité maximale</b>, livraisons planifiées selon vos besoins.</li>
 <li><b>Sans métal, boutons ni fermetures éclair</b> : rien qui raye l'inox, la peinture ou les machines.</li>
 <li><b>Lavés à l'eau chaude</b>, triés et traités à la chaleur contre les punaises de lit, emballés à Laval.</li>
 <li><b>Coupés en morceaux prêts à utiliser</b> : aucune perte de temps.</li>
 <li><b>Propres, avec une bonne odeur.</b></li></ul>
 <h2>Conditions</h2>
-<p>Prix par [pack] : 32 $ couleur, 42 $ blanc, avant taxes. Hors Laval, Montréal, Rive-Sud et Rive-Nord, minimum de 1 000 lb (40 sacs) par livraison, frais de livraison selon votre emplacement. Commande confirmée et payée une semaine avant la livraison.</p>
+<p>Prix par [pack] : 40 $ couleur, 64 $ t-shirt blanc, avant taxes. Hors Laval, Montréal, Rive-Sud et Rive-Nord, minimum de 1 000 lb (40 sacs) par livraison, frais de livraison selon votre emplacement. Commande payée d'avance et livrée dans les 5 jours suivant le paiement.</p>
 <h2>Fiche d'approvisionnement responsable</h2>
 <p>Pour vos dossiers d'achat : entreprise québécoise, textile réutilisé (environ 11 kg détournés de l'enfouissement par sac), prix et inscriptions fournisseur sur une page. <a href="/docs/fiche-approvisionnement-responsable-chiffons-eco.pdf" download>Télécharger la fiche (PDF)</a></p>
 <h2>Demander une soumission</h2>
 <p>Indiquez le produit, la quantité et la ville de livraison dans le <a href="{{home#devis}}">formulaire</a> : nous vous répondons avec un prix livré.</p>""",
-  "faq": [("Offrez-vous des prix de volume?", "Oui : à partir de 50 sacs de 25 lb, 28 $ en couleur et 38 $ en blanc, avant taxes, ramassage à Laval. Une palette compte 45 sacs (environ 1 125 lb, 510 kg). Pour une livraison, demandez une soumission."),
+  "faq": [("Offrez-vous des prix de volume?", "Oui : à partir de 50 sacs de 25 lb, 31 $ en couleur et 54 $ en t-shirt blanc, avant taxes, ramassage à Laval. Une palette compte 45 sacs (environ 1 125 lb, 510 kg). Pour une livraison, demandez une soumission."),
           ("Puis-je mélanger les produits dans une livraison?", "Oui, le minimum de 1 000 lb s'applique au total de la livraison."),
           ("Livrez-vous en région?", "Oui, partout au Québec à partir de 1 000 lb, avec des frais selon la distance.")]},
  "en": {"path": "/en/wholesale-rags/", "short": "Wholesale rags",
@@ -490,19 +490,19 @@ PAGES["gros"] = {"kind": "sector", "img": IMG_WAREHOUSE, "rel": ["livraison", "i
   "alt": "Bags of recycled rags ready for bulk delivery",
   "body": """<h2>Reliable supply</h2>
 <p>Janitorial supply distributors, hardware stores, industrial suppliers, rental centres and large companies: we supply sorted recycled wiping rags, packed in [packs] and ready to resell or use.</p>
-<ul><li><b>Products</b>: white or coloured T-shirt (terry: out of stock for now).</li>
+<ul><li><b>Products</b>: white or coloured T-shirt (terry: $40 coloured, $50 white).</li>
 <li><b>No maximum quantity</b>, deliveries scheduled to your needs.</li>
 <li><b>No metal, buttons or zippers</b>: nothing to scratch stainless steel, paint or machines.</li>
 <li><b>Washed in hot water</b>, sorted and heat-treated against bedbugs, packed in Laval.</li>
 <li><b>Cut into ready-to-use pieces</b>: no time lost.</li>
 <li><b>Clean, with a fresh smell.</b></li></ul>
 <h2>Terms</h2>
-<p>Price per [pack]: $32 coloured, $42 white, before tax. Outside Laval, Montréal, the South Shore and the North Shore, 1,000 lb minimum (40 bags) per delivery, delivery fee based on your location. Orders confirmed and paid one week before delivery.</p>
+<p>Price per [pack]: $40 coloured, $64 white T-shirt, before tax. Outside Laval, Montréal, the South Shore and the North Shore, 1,000 lb minimum (40 bags) per delivery, delivery fee based on your location. Orders paid upfront and delivered within 5 days of payment.</p>
 <h2>Responsible purchasing sheet</h2>
 <p>For your purchasing file: Québec company, reused textile (about 11 kg kept out of landfill per bag), prices and supplier registrations on one page. <a href="/docs/fiche-approvisionnement-responsable-chiffons-eco.pdf" download>Download the sheet (PDF, French)</a></p>
 <h2>Request a quote</h2>
 <p>Tell us the product, quantity and delivery city in the <a href="{{home#devis}}">form</a> and we'll reply with a delivered price.</p>""",
-  "faq": [("Do you offer volume pricing?", "Yes: from 50 bags of 25 lb, $28 coloured and $38 white, before tax, pickup in Laval. A pallet holds 45 bags (about 1,125 lb, 510 kg). For delivery, request a quote."),
+  "faq": [("Do you offer volume pricing?", "Yes: from 50 bags of 25 lb, $31 coloured and $54 white T-shirt, before tax, pickup in Laval. A pallet holds 45 bags (about 1,125 lb, 510 kg). For delivery, request a quote."),
           ("Can I mix products in one delivery?", "Yes, the 1,000 lb minimum applies to the delivery total."),
           ("Do you deliver to the regions?", "Yes, anywhere in Québec from 1,000 lb, with a fee based on distance.")]},
 }
@@ -510,16 +510,16 @@ PAGES["gros"] = {"kind": "sector", "img": IMG_WAREHOUSE, "rel": ["livraison", "i
 PAGES["blancs"] = {"kind": "product", "img": IMG_WHITE, "products": ["tshirt-blanc", "ratine-blanc"], "rel": ["p-tshirt-blanc", "p-ratine-blanc", "peinture"],
  "fr": {"path": "/chiffons-blancs-recycles/", "short": "Chiffons blancs",
   "title": "Chiffons blancs recyclés, t-shirt et ratine 25 lb | Chiffons ÉCO",
-  "desc": "Chiffons blancs en t-shirt de coton recyclé, sans transfert de couleur. 42 $ le sac de 25 lb avant taxes. Ratine : en rupture de stock pour le moment.",
+  "desc": "Chiffons blancs en t-shirt de coton recyclé, sans transfert de couleur. 64 $ le sac de 25 lb avant taxes. Ratine : 40 $ en couleur, 50 $ en blanc.",
   "eyebrow": "Produit · blanc", "h1": "Chiffons blancs recyclés : t-shirt et ratine",
-  "lede": "Coton blanc trié, sans transfert de couleur, pour la peinture, la finition, l'imprimerie et les surfaces délicates. 42 $ le [pack].",
-  "card": "T-shirt blanc, sans transfert de couleur. 42 $ le [pack]. Ratine : en rupture de stock pour le moment.",
+  "lede": "Coton blanc trié, sans transfert de couleur, pour la peinture, la finition, l'imprimerie et les surfaces délicates. 64 $ le [pack].",
+  "card": "T-shirt blanc, sans transfert de couleur. 64 $ le [pack]. Ratine : 40 $ en couleur, 50 $ en blanc.",
   "alt": "Chiffons blancs conditionnés",
   "body": """<h2>Deux textures</h2>
 <h3>T-shirt blanc</h3>
 <p>Jersey de coton mince et doux. Pour appliquer et essuyer la teinture et le vernis, polir, nettoyer les presses d'imprimerie, l'inox et les surfaces délicates.</p>
 <h3>Ratine blanche</h3>
-<p><b>Ratine : en rupture de stock pour le moment.</b> En attendant, prenez le t-shirt blanc pour les surplus, les déversements et le nettoyage d'outils, là où l'on ne veut aucune couleur.</p>
+<p><b>Ratine : 40 $ en couleur, 50 $ en blanc.</b> Vous pouvez aussi prendre le t-shirt blanc pour les surplus, les déversements et le nettoyage d'outils, là où l'on ne veut aucune couleur.</p>
 <h2>Pourquoi le blanc</h2>
 <p>Un chiffon teint peut déteindre avec les solvants, la teinture ou l'humidité. Le blanc élimine ce risque et permet de voir la saleté. Pour l'essuyage courant, les <a href="{{couleur}}">chiffons couleur</a> coûtent moins cher.</p>
 <h2>Qualité</h2>
@@ -528,16 +528,16 @@ PAGES["blancs"] = {"kind": "product", "img": IMG_WHITE, "products": ["tshirt-bla
           ("Puis-je avoir un échantillon?", "Oui, sur demande.")]},
  "en": {"path": "/en/white-recycled-rags/", "short": "White rags",
   "title": "White recycled rags – T-shirt and terry, 25 lb | ECO Rags",
-  "desc": "White recycled cotton wiping rags, T-shirt, with no colour transfer. $42 per 25 lb bag before tax (terry: out of stock for now). Laval, Montreal, Québec.",
+  "desc": "White recycled cotton wiping rags, T-shirt, with no colour transfer. $64 per 25 lb bag before tax (terry: $40 coloured, $50 white). Laval, Montreal, Québec.",
   "eyebrow": "Product · white", "h1": "White recycled rags: T-shirt and terry",
-  "lede": "Sorted white cotton with no colour transfer, for painting, finishing, printing and delicate surfaces. $42 per [pack].",
-  "card": "White T-shirt, no colour transfer. $42 per [pack]. Terry: out of stock for now.",
+  "lede": "Sorted white cotton with no colour transfer, for painting, finishing, printing and delicate surfaces. $64 per [pack].",
+  "card": "White T-shirt, no colour transfer. $64 per [pack]. Terry: $40 coloured, $50 white.",
   "alt": "Packed white rags",
   "body": """<h2>Two textures</h2>
 <h3>White T-shirt</h3>
 <p>Thin, soft cotton jersey. To apply and wipe stain and varnish, polish, clean printing presses, stainless steel and delicate surfaces.</p>
 <h3>White terry</h3>
-<p><b>Terry: out of stock for now.</b> In the meantime, use white T-shirt rags for excess, spills and tool cleaning where you want no colour at all.</p>
+<p><b>Terry: $40 coloured, $50 white.</b> You can also use white T-shirt rags for excess, spills and tool cleaning where you want no colour at all.</p>
 <h2>Why white</h2>
 <p>Dyed rags can bleed with solvents, stain or moisture. White removes that risk and shows the dirt. For everyday wiping, <a href="{{couleur}}">coloured rags</a> cost less.</p>
 <h2>Quality</h2>
@@ -549,40 +549,40 @@ PAGES["blancs"] = {"kind": "product", "img": IMG_WHITE, "products": ["tshirt-bla
 PAGES["couleur"] = {"kind": "product", "img": IMG_BAG, "products": ["tshirt-couleur", "ratine-couleur"], "rel": ["p-tshirt-couleur", "p-ratine-couleur", "garage"],
  "fr": {"path": "/chiffons-couleur-recycles/", "short": "Chiffons couleur",
   "title": "Chiffons couleur recyclés, t-shirt et ratine 25 lb | Chiffons ÉCO",
-  "desc": "Chiffons couleur en t-shirt de coton recyclé, pour garages et chantiers. 32 $ le sac de 25 lb avant taxes. Ratine : en rupture de stock pour le moment.",
+  "desc": "Chiffons couleur en t-shirt de coton recyclé, pour garages et chantiers. 40 $ le sac de 25 lb avant taxes. Ratine : 40 $ en couleur, 50 $ en blanc.",
   "eyebrow": "Produit · couleur", "h1": "Chiffons couleur recyclés : t-shirt et ratine",
-  "lede": "Le choix économique pour l'essuyage de tous les jours : garages, ateliers, chantiers, entretien. 32 $ le [pack].",
-  "card": "T-shirt couleur, l'essuyage de tous les jours. 32 $ le [pack]. Ratine : en rupture de stock pour le moment.",
+  "lede": "Le choix économique pour l'essuyage de tous les jours : garages, ateliers, chantiers, entretien. 40 $ le [pack].",
+  "card": "T-shirt couleur, l'essuyage de tous les jours. 40 $ le [pack]. Ratine : 40 $ en couleur, 50 $ en blanc.",
   "alt": "Sac de 25 lb de chiffons t-shirt couleur",
   "body": """<h2>Deux textures</h2>
 <h3>T-shirt couleur</h3>
 <p>Notre produit le plus populaire. Jersey de coton doux et très absorbant, pour les mains, les outils, les surfaces et le ménage courant.</p>
 <h3>Ratine couleur</h3>
-<p><b>Ratine : en rupture de stock pour le moment.</b> En attendant, prenez le t-shirt couleur pour l'huile, la graisse et les gros déversements.</p>
+<p><b>Ratine : 40 $ en couleur, 50 $ en blanc.</b> Vous pouvez aussi prendre le t-shirt couleur pour l'huile, la graisse et les gros déversements.</p>
 <h2>Pour qui</h2>
 <p><a href="{{garage}}">Garages et mécanique</a>, <a href="{{construction}}">chantiers</a>, <a href="{{entretien}}">entretien ménager</a>, <a href="{{industrie}}">usines et ateliers</a>. Pour la peinture et la finition, prenez plutôt les <a href="{{blancs}}">chiffons blancs</a>.</p>
 <h2>Qualité</h2>
 <p>Coton recyclé lavé, trié et traité à la chaleur contre les punaises de lit, emballé en [packs] à Laval.</p>""",
   "faq": [("Les couleurs peuvent-elles déteindre?", "Avec des solvants ou de la teinture, un tissu teint peut déteindre. Pour ces usages, choisissez le blanc."),
-          ("T-shirt ou ratine?", "Ratine : en rupture de stock pour le moment. Le t-shirt couleur sert à l'usage général comme à l'huile, à la graisse et aux gros dégâts.")]},
+          ("T-shirt ou ratine?", "Ratine : 40 $ en couleur, 50 $ en blanc. Le t-shirt couleur sert à l'usage général comme à l'huile, à la graisse et aux gros dégâts.")]},
  "en": {"path": "/en/colored-recycled-rags/", "short": "Coloured rags",
   "title": "Coloured recycled rags – T-shirt and terry, 25 lb | ECO Rags",
-  "desc": "Coloured recycled cotton T-shirt rags for garages and job sites. $32 per 25 lb bag before tax. Terry: out of stock for now.",
+  "desc": "Coloured recycled cotton T-shirt rags for garages and job sites. $40 per 25 lb bag before tax. Terry: $40 coloured, $50 white.",
   "eyebrow": "Product · coloured", "h1": "Coloured recycled rags: T-shirt and terry",
-  "lede": "The budget choice for everyday wiping: garages, shops, job sites, cleaning. $32 per [pack].",
-  "card": "Coloured T-shirt, for everyday wiping. $32 per [pack]. Terry: out of stock for now.",
+  "lede": "The budget choice for everyday wiping: garages, shops, job sites, cleaning. $40 per [pack].",
+  "card": "Coloured T-shirt, for everyday wiping. $40 per [pack]. Terry: $40 coloured, $50 white.",
   "alt": "25 lb bag of coloured T-shirt rags",
   "body": """<h2>Two textures</h2>
 <h3>Coloured T-shirt</h3>
 <p>Our most popular product. Soft, very absorbent cotton jersey for hands, tools, surfaces and everyday cleaning.</p>
 <h3>Coloured terry</h3>
-<p><b>Terry: out of stock for now.</b> In the meantime, use coloured T-shirt rags for oil, grease and big spills.</p>
+<p><b>Terry: $40 coloured, $50 white.</b> You can also use coloured T-shirt rags for oil, grease and big spills.</p>
 <h2>Who it's for</h2>
 <p><a href="{{garage}}">Garages and mechanics</a>, <a href="{{construction}}">job sites</a>, <a href="{{entretien}}">janitorial</a>, <a href="{{industrie}}">plants and shops</a>. For painting and finishing, choose <a href="{{blancs}}">white rags</a> instead.</p>
 <h2>Quality</h2>
 <p>Recycled cotton, washed, sorted and heat-treated against bedbugs, packed in [packs] in Laval.</p>""",
   "faq": [("Can the colours bleed?", "With solvents or stain, dyed fabric can bleed. For those jobs, choose white."),
-          ("T-shirt or terry?", "Terry: out of stock for now. Coloured T-shirt rags handle general use as well as oil, grease and big spills.")]},
+          ("T-shirt or terry?", "Terry: $40 coloured, $50 white. Coloured T-shirt rags handle general use as well as oil, grease and big spills.")]},
 }
 
 PAGES["livraison"] = {"kind": "info", "img": IMG_BAGS, "rel": ["gros", "faq", "couleur"],
@@ -599,17 +599,17 @@ PAGES["livraison"] = {"kind": "info", "img": IMG_BAGS, "rel": ["gros", "faq", "c
 <li><b>Montréal</b> et l'île de Montréal.</li>
 <li><b>Rive-Nord</b> : Terrebonne, Blainville, Boisbriand, Mirabel, Saint-Eustache, Repentigny.</li>
 <li><b>Rive-Sud</b> : Longueuil, Brossard, Boucherville.</li></ul>
-<p>Demandez-nous les conditions pour votre secteur.</p>
+<p>10 $ + 1,50 $ par km de route depuis Laval : dès 15 $ à Laval, 18 $ à Montréal, 32 $ sur la Rive-Nord et 46 $ sur la Rive-Sud. Entrez votre code postal dans la page <a href="{{commander}}">Commander</a> pour voir le montant exact. Livraison en 5 jours après le paiement.</p>
 <h2>Ailleurs au Québec</h2>
 <p>Nous livrons aussi en région, à partir de <b>1 000 lb par livraison</b> (40 sacs, produits mélangés acceptés). Les frais de livraison dépendent de la distance et sont indiqués dans la soumission.</p>
 <h2>Comment ça fonctionne</h2>
 <ol><li>Envoyez votre demande : produit, quantité et ville de livraison.</li>
 <li>Nous vous envoyons une soumission avec le prix livré à votre adresse.</li>
-<li>La commande est confirmée et payée une semaine avant la livraison.</li>
+<li>La commande est payée d'avance et livrée dans les 5 jours suivant le paiement.</li>
 <li>Nous livrons à l'adresse convenue : bureau, entrepôt, atelier ou chantier.</li></ol>""",
-  "faq": [("Combien coûte la livraison?", "Cela dépend de votre emplacement. Le montant exact est indiqué dans votre soumission."),
+  "faq": [("Combien coûte la livraison?", "" + O.RULE['fr'] + ". Entrez votre code postal dans la page Commander pour voir le montant exact."),
           ("Quel est le minimum hors Grand Montréal?", "1 000 lb par livraison, soit 40 sacs de 25 lb."),
-          ("Quand dois-je payer?", "La commande est confirmée et payée une semaine avant la livraison.")]},
+          ("Quand dois-je payer?", "La commande est payée d'avance et livrée dans les 5 jours suivant le paiement.")]},
  "en": {"path": "/en/delivery-greater-montreal/", "short": "Delivery",
   "title": "Rag delivery in Laval, Montreal, North Shore and across Québec",
   "desc": "Recycled wiping rags delivered to your address: Laval, Montreal, Longueuil, North Shore, South Shore and anywhere in Québec from 1,000 lb.",
@@ -623,17 +623,17 @@ PAGES["livraison"] = {"kind": "info", "img": IMG_BAGS, "rel": ["gros", "faq", "c
 <li><b>Montréal</b> and the island of Montreal.</li>
 <li><b>North Shore</b>: Terrebonne, Blainville, Boisbriand, Mirabel, Saint-Eustache, Repentigny.</li>
 <li><b>South Shore</b>: Longueuil, Brossard, Boucherville.</li></ul>
-<p>Ask us about the terms for your area.</p>
+<p>$10 + $1.50 per road km from Laval: from $15 in Laval, $18 in Montréal, $32 on the North Shore and $46 on the South Shore. Enter your postal code on the <a href="{{commander}}">order page</a> to see the exact amount. Delivered within 5 days of payment.</p>
 <h2>Elsewhere in Québec</h2>
 <p>We also deliver to the regions, from <b>1,000 lb per delivery</b> (40 bags, mixed products accepted). The delivery fee depends on distance and is stated in the quote.</p>
 <h2>How it works</h2>
 <ol><li>Send your request: product, quantity and delivery city.</li>
 <li>We send a quote with the price delivered to your address.</li>
-<li>The order is confirmed and paid one week before delivery.</li>
+<li>The order is paid upfront and delivered within 5 days of payment.</li>
 <li>We deliver to the agreed address: office, warehouse, shop or job site.</li></ol>""",
-  "faq": [("How much is delivery?", "It depends on your location. The exact amount is stated in your quote."),
+  "faq": [("How much is delivery?", "" + O.RULE['en'] + ". Enter your postal code on the order page to see the exact amount."),
           ("What's the minimum outside Greater Montreal?", "1,000 lb per delivery, i.e. 40 bags of 25 lb."),
-          ("When do I pay?", "The order is confirmed and paid one week before delivery.")]},
+          ("When do I pay?", "The order is paid upfront and delivered within 5 days of payment.")]},
 }
 
 PAGES["faq"] = {"kind": "faq", "img": None, "rel": ["livraison", "gros", "guides"],
@@ -679,7 +679,7 @@ PAGES["guide-huileux"] = {"kind": "guide", "img": IMG_SHOP, "rel": ["garage", "p
 <p>Pour les particuliers, les chiffons imbibés d'huile ou de solvant sont des résidus domestiques dangereux (RDD) : apportez-les à l'écocentre de votre ville dans un contenant fermé. Les entreprises doivent les éliminer selon leurs règles de gestion des matières dangereuses, souvent avec un fournisseur spécialisé.</p>
 <div class="note"><p>En cas de doute, informez-vous auprès du service de sécurité incendie de votre municipalité.</p></div>
 <h2>Choisir le bon chiffon</h2>
-<p>Pour la teinture et le vernis, le <a href="{{blancs}}">t-shirt blanc</a> ne déteint pas. Pour l'huile et la graisse au garage, le <a href="{{couleur}}">t-shirt couleur</a> absorbe bien (ratine : en rupture de stock pour le moment).</p>""",
+<p>Pour la teinture et le vernis, le <a href="{{blancs}}">t-shirt blanc</a> ne déteint pas. Pour l'huile et la graisse au garage, le <a href="{{couleur}}">t-shirt couleur</a> absorbe bien (ratine : 40 $ en couleur, 50 $ en blanc).</p>""",
   "faq": [("Combien de temps avant qu'un chiffon prenne feu?", "Cela peut prendre de quelques heures à plus d'une journée, selon l'huile, la quantité et la température. C'est pourquoi il ne faut jamais laisser un tas sans surveillance."),
           ("Un chiffon à l'essence peut-il s'enflammer seul?", "Pas de la même façon que l'huile de lin, mais ses vapeurs s'enflamment facilement. Faites-le sécher à l'extérieur, loin de toute source d'ignition.")]},
  "en": {"path": "/en/guides/oily-rags-fire-risk/", "short": "Oily rags and fire risk",
@@ -702,7 +702,7 @@ PAGES["guide-huileux"] = {"kind": "guide", "img": IMG_SHOP, "rel": ["garage", "p
 <p>For households, rags soaked with oil or solvent are household hazardous waste: take them to your city's eco-centre in a closed container. Businesses must dispose of them under their hazardous materials rules, often through a specialized provider.</p>
 <div class="note"><p>If in doubt, check with your municipality's fire department.</p></div>
 <h2>Choosing the right rag</h2>
-<p>For stain and varnish, <a href="{{blancs}}">white T-shirt</a> rags won't bleed. For oil and grease in the garage, <a href="{{couleur}}">coloured T-shirt</a> rags absorb well (terry: out of stock for now).</p>""",
+<p>For stain and varnish, <a href="{{blancs}}">white T-shirt</a> rags won't bleed. For oil and grease in the garage, <a href="{{couleur}}">coloured T-shirt</a> rags absorb well (terry: $40 coloured, $50 white).</p>""",
   "faq": [("How long before a rag catches fire?", "Anywhere from a few hours to more than a day, depending on the oil, the amount and the temperature. That's why a pile should never be left unattended."),
           ("Can a gasoline rag ignite on its own?", "Not the same way as linseed oil, but its vapours ignite easily. Dry it outdoors, away from any ignition source.")]},
 }
@@ -754,9 +754,9 @@ PAGES["guide-papier"] = {"kind": "guide", "img": IMG_SYM, "rel": ["entretien", "
 
 PAGES["merci"] = {"kind": "thanks", "img": None, "rel": [],
  "fr": {"path": "/merci/", "short": "Merci", "title": "Merci – demande reçue | Chiffons ÉCO", "desc": "Votre demande de soumission a bien été reçue.",
-  "eyebrow": "Demande reçue", "h1": "Merci! Votre demande est envoyée.", "lede": "Nous vous répondons rapidement par courriel ou par téléphone. Pour une urgence, appelez le 438-831-3611.", "card": "", "body": ""},
+  "eyebrow": "Demande reçue", "h1": "Merci! Votre demande est envoyée.", "lede": "Nous vous répondons rapidement par courriel ou par téléphone. Pour une urgence, écrivez à info@entretienlaval.ca.", "card": "", "body": ""},
  "en": {"path": "/en/thanks/", "short": "Thanks", "title": "Thank you – request received | ECO Rags", "desc": "Your quote request was received.",
-  "eyebrow": "Request received", "h1": "Thank you! Your request was sent.", "lede": "We'll get back to you quickly by email or phone. For anything urgent, call 438-831-3611.", "card": "", "body": ""},
+  "eyebrow": "Request received", "h1": "Thank you! Your request was sent.", "lede": "We'll get back to you quickly by email or phone. For anything urgent, email info@entretienlaval.ca.", "card": "", "body": ""},
 }
 
 # ---------------- expansion modules ----------------
@@ -775,41 +775,41 @@ GUIDE_KEYS = [k for k, p in PAGES.items() if p["kind"] in ("guide", "tool")]
 
 PAGES["apropos"] = {"kind": "info", "img": IMG_BAGS, "rel": ["gros", "livraison", "faq"],
  "fr": {"path": "/a-propos/", "short": "À propos", "title": "À propos d'Entretien Laval – Chiffons ÉCO, guenilles en gros",
-  "desc": "Entretien Laval (Chiffons ÉCO) vend des chiffons d'essuyage recyclés en sacs de 25 lb, dès 32 $, livrés au Grand Montréal et ailleurs au Québec dès 1 000 lb.",
+  "desc": "Entretien Laval (Chiffons ÉCO) vend des chiffons d'essuyage recyclés en sacs de 25 lb, dès 40 $, livrés au Grand Montréal et ailleurs au Québec dès 1 000 lb.",
   "eyebrow": "À propos", "h1": "Entretien Laval – Chiffons ÉCO", "lede": "Une entreprise de Laval qui transforme des textiles récupérés en chiffons d'essuyage pour les entreprises du Québec.",
   "card": "Qui nous sommes, ce que nous vendons, où nous livrons.", "alt": "Sacs de chiffons recyclés Chiffons ÉCO",
   "body": """<h2>En bref</h2>
 <ul><li><b>Entreprise</b> : Entretien Laval, marque Chiffons ÉCO (ECO Rags). NEQ 2280629637.</li>
 <li><b>Adresse</b> : 309-1355 boul. Le Corbusier, Laval (Québec) H7N 0G4.</li>
 <li><b>Produits</b> : chiffons d'essuyage (guenilles) en coton recyclé, lavés, triés et traités à la chaleur contre les punaises de lit, en sacs de 25 lb.</li>
-<li><b>Prix</b> : t-shirt couleur 32 $ le sac; t-shirt blanc 42 $ le sac (ratine : en rupture de stock pour le moment). Avant taxes, aucune quantité maximale.</li>
+<li><b>Prix</b> : t-shirt couleur 40 $ le sac; t-shirt blanc 64 $ le sac (ratine : 40 $ en couleur, 50 $ en blanc). Avant taxes, aucune quantité maximale.</li>
 <li><b>Livraison</b> : Laval, Montréal et le Grand Montréal; partout au Québec à partir de 1 000 lb. Frais selon l'emplacement.</li>
 <li><b>Clients</b> : garages, ateliers, entreprises de ménage, chantiers, restaurants, industries, distributeurs.</li>
-<li><b>Contact</b> : 438-831-3611 (téléphone), info@entretienlaval.ca.</li></ul>
+<li><b>Contact</b> : info@entretienlaval.ca.</li></ul>
 <h2>Où acheter des guenilles en gros à Laval ou à Montréal?</h2>
 <p>Entretien Laval vend des <a href="{{gros}}">guenilles en gros</a> en sacs de 25 lb, livrées à <a href="{{ville-laval}}">Laval</a>, à <a href="{{ville-montreal}}">Montréal</a> et dans le Grand Montréal. Demandez une <a href="{{home#devis}}">soumission</a>.</p>
 <h2>Pourquoi des chiffons recyclés?</h2>
 <p>Ils absorbent mieux que le papier et réduisent les déchets : les textiles récupérés auraient sinon fini à l'enfouissement. Voir le guide <a href="{{guide-papier}}">chiffons recyclés ou papier</a>.</p>""",
-  "faq": [("Où acheter des chiffons d'essuyage en gros au Québec?", "Chez Entretien Laval (Chiffons ÉCO), à Laval : sacs de 25 lb dès 32 $, livrés au Grand Montréal et partout au Québec à partir de 1 000 lb."),
-          ("Qui vend des guenilles de garage à Laval?", "Entretien Laval vend des guenilles de coton recyclé pour garages, en t-shirt couleur ou blanc (ratine : en rupture de stock pour le moment), au 438-831-3611.")]},
+  "faq": [("Où acheter des chiffons d'essuyage en gros au Québec?", "Chez Entretien Laval (Chiffons ÉCO), à Laval : sacs de 25 lb dès 40 $, livrés au Grand Montréal et partout au Québec à partir de 1 000 lb."),
+          ("Qui vend des guenilles de garage à Laval?", "Entretien Laval vend des guenilles de coton recyclé pour garages, en t-shirt couleur ou blanc (ratine : 40 $ en couleur, 50 $ en blanc), en ligne sur entretienlaval.ca.")]},
  "en": {"path": "/en/about/", "short": "About", "title": "About Entretien Laval – ECO Rags, wholesale wiping rags",
-  "desc": "Entretien Laval (ECO Rags) sells recycled wiping rags in 25 lb bags from $32, delivered across Greater Montreal and anywhere in Québec.",
+  "desc": "Entretien Laval (ECO Rags) sells recycled wiping rags in 25 lb bags from $40, delivered across Greater Montreal and anywhere in Québec.",
   "eyebrow": "About", "h1": "Entretien Laval – ECO Rags", "lede": "A Laval company that turns reclaimed textiles into wiping rags for Québec businesses.",
   "card": "Who we are, what we sell, where we deliver.", "alt": "Bags of ECO Rags recycled rags",
   "body": """<h2>At a glance</h2>
 <ul><li><b>Business</b>: Entretien Laval, Chiffons ÉCO (ECO Rags) brand. NEQ 2280629637.</li>
 <li><b>Address</b>: 309-1355 boul. Le Corbusier, Laval, Québec H7N 0G4.</li>
 <li><b>Products</b>: recycled cotton wiping rags (shop rags), washed, sorted and heat-treated against bedbugs, in 25 lb bags.</li>
-<li><b>Prices</b>: coloured T-shirt $32 per bag; white T-shirt $42 per bag (terry: out of stock for now). Before tax, no quantity limit.</li>
+<li><b>Prices</b>: coloured T-shirt $40 per bag; white T-shirt $64 per bag (terry: $40 coloured, $50 white). Before tax, no quantity limit.</li>
 <li><b>Delivery</b>: Laval, Montréal and Greater Montreal; anywhere in Québec from 1,000 lb. Fees depend on location.</li>
 <li><b>Customers</b>: garages, workshops, cleaning companies, job sites, restaurants, industry, distributors.</li>
-<li><b>Contact</b>: 438-831-3611 (phone), info@entretienlaval.ca.</li></ul>
+<li><b>Contact</b>: info@entretienlaval.ca.</li></ul>
 <h2>Where to buy rags in bulk in Laval or Montreal?</h2>
 <p>Entretien Laval sells <a href="{{gros}}">wholesale rags</a> in 25 lb bags, delivered in <a href="{{ville-laval}}">Laval</a>, <a href="{{ville-montreal}}">Montréal</a> and Greater Montreal. Request a <a href="{{home#devis}}">quote</a>.</p>
 <h2>Why recycled rags?</h2>
 <p>They absorb better than paper and cut waste: the reclaimed textiles would otherwise go to landfill. See the guide <a href="{{guide-papier}}">recycled rags vs paper</a>.</p>""",
-  "faq": [("Where can I buy wiping rags in bulk in Québec?", "From Entretien Laval (ECO Rags) in Laval: 25 lb bags from $32, delivered across Greater Montreal and anywhere in Québec from 1,000 lb."),
-          ("Who sells shop rags in Laval?", "Entretien Laval sells recycled cotton shop rags for garages, coloured or white T-shirt (terry: out of stock for now), at 438-831-3611.")]}}
+  "faq": [("Where can I buy wiping rags in bulk in Québec?", "From Entretien Laval (ECO Rags) in Laval: 25 lb bags from $40, delivered across Greater Montreal and anywhere in Québec from 1,000 lb."),
+          ("Who sells shop rags in Laval?", "Entretien Laval sells recycled cotton shop rags for garages, coloured or white T-shirt (terry: $40 coloured, $50 white), online at entretienlaval.ca.")]}}
 PAGES["clients"] = {"kind": "info", "img": IMG_BAGS, "rel": ["industrie", "gros", "faq"],
  "fr": {"path": "/nos-clients/", "short": "Nos clients", "title": "Nos clients : Ajax CNC, MBL, Ricochet | Chiffons ÉCO",
   "desc": "Qui achète les chiffons recyclés d'Entretien Laval : Ajax CNC Precision (usinage, Montréal), La Maison Benoît Labre et Ricochet Hébergement.",
@@ -822,7 +822,7 @@ PAGES["clients"] = {"kind": "info", "img": IMG_BAGS, "rel": ["industrie", "gros"
 <h2>Ricochet Hébergement, Montréal</h2>
 <p>Ricochet Hébergement est un organisme montréalais qui offre de l'hébergement aux jeunes en situation d'itinérance. Il commande nos chiffons environ tous les deux à trois mois.</p>
 <h2>Vous aussi?</h2>
-<p>Couleur 32 $, blanc 42 $ le sac de 25 lb, avant taxes. Livraison à Laval et Montréal, ou livraison régulière toutes les deux semaines ou chaque mois. <a href="{{home#devis}}">Demandez une soumission</a>.</p>""",
+<p>Couleur 40 $, blanc 64 $ le sac de 25 lb, avant taxes. Livraison à Laval et Montréal, ou livraison régulière toutes les deux semaines ou chaque mois. <a href="{{home#devis}}">Demandez une soumission</a>.</p>""",
   "faq": [("Qui achète des chiffons recyclés d'Entretien Laval?", "Des ateliers, des garages et des organismes du Grand Montréal, dont Ajax CNC Precision, La Maison Benoît Labre et Ricochet Hébergement.")]},
  "en": {"path": "/en/our-customers/", "short": "Our customers", "title": "Our customers: Ajax CNC, MBL, Ricochet | ECO Rags",
   "desc": "Who buys Entretien Laval recycled rags: Ajax CNC Precision (machine shop, Montreal), La Maison Benoît Labre and Ricochet Hébergement.",
@@ -835,7 +835,7 @@ PAGES["clients"] = {"kind": "info", "img": IMG_BAGS, "rel": ["industrie", "gros"
 <h2>Ricochet Hébergement, Montreal</h2>
 <p>Ricochet Hébergement is a Montreal non-profit that provides housing to young people experiencing homelessness. It orders our rags about every two to three months.</p>
 <h2>Want the same?</h2>
-<p>Coloured $32, white $42 per 25 lb bag, before tax. Delivery in Laval and Montreal, or regular delivery every two weeks or every month. <a href="{{home#devis}}">Request a quote</a>.</p>""",
+<p>Coloured $40, white $64 per 25 lb bag, before tax. Delivery in Laval and Montreal, or regular delivery every two weeks or every month. <a href="{{home#devis}}">Request a quote</a>.</p>""",
   "faq": [("Who buys recycled rags from Entretien Laval?", "Workshops, garages and non-profits in Greater Montreal, including Ajax CNC Precision, La Maison Benoît Labre and Ricochet Hébergement.")]}}
 _m = PAGES.pop("merci"); PAGES["merci"] = _m
 
@@ -844,7 +844,7 @@ import content_audit as A
 PAGES["secteurs"] = A.HUB
 for _l in ("fr", "en"):
     PAGES["guides"][_l]["body"] = A.GUIDES_BODY[_l]
-    PAGES["gros"][_l]["body"] += A.GROS_EXTRA[_l] + {"fr": '<h2>Distributeurs ailleurs au Canada</h2>\n<p>Hors Québec, nous fournissons les distributeurs à partir de 50 sacs (28 $ couleur, 38 $ blanc), transport sur soumission : voir <a href="{{canada}}">fournisseur de chiffons recyclés au Canada</a>.</p>', "en": '<h2>Distributors elsewhere in Canada</h2>\n<p>Outside Québec we supply distributors from 50 bags ($28 coloured, $38 white), freight quoted per order: see <a href="{{canada}}">recycled rag supplier in Canada</a>.</p>'}[_l]
+    PAGES["gros"][_l]["body"] += A.GROS_EXTRA[_l] + {"fr": '<h2>Distributeurs ailleurs au Canada</h2>\n<p>Hors Québec, nous fournissons les distributeurs à partir de 50 sacs (31 $ couleur, 54 $ t-shirt blanc), transport sur soumission : voir <a href="{{canada}}">fournisseur de chiffons recyclés au Canada</a>.</p>', "en": '<h2>Distributors elsewhere in Canada</h2>\n<p>Outside Québec we supply distributors from 50 bags ($31 coloured, $54 white T-shirt), freight quoted per order: see <a href="{{canada}}">recycled rag supplier in Canada</a>.</p>'}[_l]
     PAGES["calculateur"][_l]["body"] += A.CALC_EXTRA[_l]
 for _k, _x in A.EN_SECTOR_EXTRA.items():
     PAGES[_k]["en"]["body"] += _x
@@ -867,18 +867,18 @@ def _links(keys, lang): return " · ".join(f'<a href="{{{{{k}}}}}">{PAGES[k][lan
 # Links from nearby existing pages to the new ones (appended, nothing removed).
 _ADD = {
  "ville-laval": ({"fr": "Quartiers de Laval", "en": "Laval neighbourhoods"}, LOC.LAVAL_KEYS,
-                 {"fr": "Partout à Laval (codes postaux H7) : livraison 15 $ par commande dès 1 sac, ou ramassage gratuit au 1355 boul. Le Corbusier.",
-                  "en": "Anywhere in Laval (H7 postal codes): $15 delivery per order from 1 bag, or free pickup at 1355 boul. Le Corbusier."}),
+                 {"fr": "Partout à Laval (codes postaux H7) : livraison dès 15 $ par commande, dès 4 sacs, ou ramassage gratuit au 1355 boul. Le Corbusier.",
+                  "en": "Anywhere in Laval (H7 postal codes): delivery from $15 per order, from 4 bags, or free pickup at 1355 boul. Le Corbusier."}),
  "ville-rive-nord": ({"fr": "Pages par ville", "en": "Pages by town"}, ["ville-repentigny", "ville-mascouche", "ville-saint-eustache", "ville-rosemere", "ville-terrebonne", "ville-blainville"],
-                     {"fr": "Zone Rive-Nord : livraison 35 $ par commande, dès 2 sacs.", "en": "North Shore zone: $35 delivery per order, from 2 bags."}),
+                     {"fr": "Zone Rive-Nord : livraison dès 32 $ par commande, dès 4 sacs.", "en": "North Shore zone: delivery from $32 per order, from 4 bags."}),
  "ville-terrebonne": ({"fr": "Mascouche", "en": "Mascouche"}, ["ville-mascouche"], {"fr": "Mascouche a sa propre page, avec les mêmes conditions Rive-Nord.", "en": "Mascouche has its own page, with the same North Shore terms."}),
  "ville-blainville": ({"fr": "Rosemère", "en": "Rosemère"}, ["ville-rosemere"], {"fr": "Rosemère a sa propre page, avec les mêmes conditions Rive-Nord.", "en": "Rosemère has its own page, with the same North Shore terms."}),
  "ville-rive-sud": ({"fr": "Pages par ville", "en": "Pages by town"}, ["ville-brossard", "ville-longueuil"],
-                    {"fr": "Zone Rive-Sud : livraison 35 $ par commande, dès 2 sacs.", "en": "South Shore zone: $35 delivery per order, from 2 bags."}),
+                    {"fr": "Zone Rive-Sud : livraison dès 46 $ par commande, dès 4 sacs.", "en": "South Shore zone: delivery from $46 per order, from 4 bags."}),
  "ville-longueuil": ({"fr": "Brossard", "en": "Brossard"}, ["ville-brossard"], {"fr": "Brossard a sa propre page, avec les mêmes conditions Rive-Sud.", "en": "Brossard has its own page, with the same South Shore terms."}),
  "livraison": ({"fr": "Quartiers de Laval et villes voisines", "en": "Laval neighbourhoods and nearby towns"}, LOCAL_KEYS,
-               {"fr": "Une page par secteur, avec les frais exacts : Laval 15 $ dès 1 sac, Rive-Nord et Rive-Sud 35 $ dès 2 sacs.",
-                "en": "One page per area, with the exact fees: Laval $15 from 1 bag, North Shore and South Shore $35 from 2 bags."}),
+               {"fr": "Une page par secteur, avec les frais du secteur : Laval dès 15 $, Rive-Nord dès 32 $ et Rive-Sud dès 46 $, minimum 4 sacs.",
+                "en": "One page per area, with the area's fee: Laval from $15, North Shore from $32 and South Shore from $46, minimum 4 bags."}),
 }
 _READ = {"fr": "À lire aussi", "en": "Further reading"}
 for _k, _g in {"garage": ["guide-garage-mois", "guide-deversement"], "entretien": ["guide-vitres"], "industrie": ["guide-solvants", "guide-souilles"],
@@ -904,17 +904,17 @@ SECTOR_KEYS = SECTOR_KEYS + SECTOR3_KEYS
 # Sharper target keywords on existing pages (same URLs): cleaning companies, factories / heavy industry, "chiffons en gros".
 for _k, _l, _f in [
  ("entretien", "fr", {"title": "Chiffons pour compagnies de nettoyage et entretien ménager",
-   "desc": "Chiffons de nettoyage en coton recyclé pour compagnies de nettoyage, entretien ménager, concierges et gestionnaires d'immeubles. Sacs de 25 lb dès 32 $.",
+   "desc": "Chiffons de nettoyage en coton recyclé pour compagnies de nettoyage, entretien ménager, concierges et gestionnaires d'immeubles. Sacs de 25 lb dès 40 $.",
    "h1": "Chiffons de nettoyage pour compagnies d'entretien ménager et conciergerie"}),
  ("entretien", "en", {"title": "Cleaning rags for cleaning companies and janitorial services",
-   "desc": "Recycled cotton cleaning rags for cleaning companies, janitorial services, custodians and property managers. 25 lb bags from $32, Laval and Greater Montreal.",
+   "desc": "Recycled cotton cleaning rags for cleaning companies, janitorial services, custodians and property managers. 25 lb bags from $40, Laval and Greater Montreal.",
    "h1": "Cleaning rags for cleaning companies and janitorial services"}),
  ("industrie", "fr", {"title": "Chiffons industriels pour usines et industrie lourde – 25 lb",
-   "desc": "Chiffons industriels en coton recyclé pour usines, industrie lourde et maintenance : huile, graisse, solvants, encre. Dès 32 $ le sac de 25 lb, sans maximum.",
+   "desc": "Chiffons industriels en coton recyclé pour usines, industrie lourde et maintenance : huile, graisse, solvants, encre. Dès 40 $ le sac de 25 lb, sans maximum.",
    "short": "Usines et industrie", "eyebrow": "Usines · industrie lourde · maintenance · imprimeries",
    "h1": "Chiffons industriels pour usines, industrie lourde et maintenance"}),
  ("industrie", "en", {"title": "Industrial rags for factories and heavy industry – 25 lb bags",
-   "desc": "Recycled cotton industrial rags for factories, heavy industry and maintenance: oil, grease, solvents, ink. From $32 per 25 lb bag, no maximum quantity.",
+   "desc": "Recycled cotton industrial rags for factories, heavy industry and maintenance: oil, grease, solvents, ink. From $40 per 25 lb bag, no maximum quantity.",
    "short": "Factories and industry", "eyebrow": "Factories · heavy industry · maintenance · print shops",
    "h1": "Industrial wiping rags for factories, heavy industry and maintenance"}),
  ("gros", "fr", {"title": "Chiffons en gros et guenilles pour distributeurs – Québec",
@@ -947,21 +947,21 @@ PAGES.update(LOC3.pages(PAGES))
 PAGES["merci"] = _m
 LOCAL_KEYS = LOCAL_KEYS + LOC3.LOCAL3_KEYS
 for _k, _l, _f in [
- ("ville-montreal", "fr", {"title": "Fournisseur de chiffons et guenilles à Montréal – livraison 25 $",
-   "desc": "Fournisseur spécialisé de chiffons d'essuyage recyclés pour les entreprises de Montréal : sac de 25 lb dès 32 $, livraison 25 $ dès 2 sacs partout sur l'île."}),
- ("ville-montreal", "en", {"title": "Rag supplier in Montréal – shop rags, $25 delivery",
-   "desc": "Specialist supplier of recycled wiping rags for Montréal businesses: 25 lb bag from $32, $25 delivery from 2 bags anywhere on the island."}),
+ ("ville-montreal", "fr", {"title": "Fournisseur de chiffons à Montréal – livraison dès 18 $",
+   "desc": "Fournisseur de chiffons d'essuyage recyclés pour les entreprises de Montréal : sac de 25 lb dès 40 $, livraison dès 18 $, dès 4 sacs partout sur l'île."}),
+ ("ville-montreal", "en", {"title": "Rag supplier in Montréal – shop rags, delivery from $18",
+   "desc": "Specialist supplier of recycled wiping rags for Montréal businesses: 25 lb bag from $40, delivery from $18, from 4 bags anywhere on the island."}),
 ]:
     PAGES[_k][_l].update(_f)
 _ADD4 = {
  "ville-montreal": ({"fr": "Arrondissements et secteurs de Montréal", "en": "Montréal boroughs and areas"}, LOC3.MTL_KEYS,
-                    {"fr": "Toute l'île de Montréal (codes postaux H, sauf H7) : livraison 25 $ par commande, dès 2 sacs.",
-                     "en": "The whole island of Montréal (H postal codes, except H7): $25 delivery per order, from 2 bags."}),
+                    {"fr": "Toute l'île de Montréal (codes postaux H, sauf H7) : livraison dès 18 $ par commande, dès 4 sacs.",
+                     "en": "The whole island of Montréal (H postal codes, except H7): delivery from $18 per order, from 4 bags."}),
  "ville-rive-sud": ({"fr": "Autres villes de la Rive-Sud", "en": "More South Shore towns"}, LOC3.SUD_KEYS, None),
  "ville-longueuil": ({"fr": "Villes voisines", "en": "Nearby towns"}, ["ville-saint-hubert", "ville-boucherville"], None),
  "ville-brossard": ({"fr": "Villes voisines", "en": "Nearby towns"}, ["ville-la-prairie-candiac", "ville-saint-hubert"], None),
  "livraison": ({"fr": "Arrondissements de Montréal et Rive-Sud", "en": "Montréal boroughs and South Shore"}, LOC3.LOCAL3_KEYS,
-               {"fr": "Montréal 25 $ dès 2 sacs; Rive-Sud 35 $ dès 2 sacs.", "en": "Montréal $25 from 2 bags; South Shore $35 from 2 bags."}),
+               {"fr": "Montréal dès 18 $ et Rive-Sud dès 46 $, minimum 4 sacs.", "en": "Montréal from $18 and South Shore from $46, minimum 4 bags."}),
  "industrie": ({"fr": "Zones industrielles du Grand Montréal", "en": "Greater Montréal industrial areas"},
                ["ville-saint-laurent", "ville-anjou", "ville-montreal-est", "ville-ouest-ile", "ville-lachine", "ville-boucherville", "ville-la-prairie-candiac"], None),
  "acheteurs": ({"fr": "Livraison dans les zones industrielles", "en": "Delivery to industrial areas"},

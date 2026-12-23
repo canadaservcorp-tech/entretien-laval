@@ -6,8 +6,8 @@ import content_order as O
 
 ZONES = {z["id"]: z for z in O.CHECKOUT["zones"]}
 ZONE_NAME = {"laval": ("Laval", "Laval"), "montreal": ("Montréal", "Montréal"), "rive-sud": ("Rive-Sud", "South Shore"), "rive-nord": ("Rive-Nord", "North Shore")}
-TERRY_FR = "Ratine : en rupture de stock pour le moment."
-TERRY_EN = "Terry: out of stock for now."
+TERRY_FR = "Ratine : 40 $ en couleur, 50 $ en blanc."
+TERRY_EN = "Terry: $40 coloured, $50 white."
 
 BAG, BAGS, BALE = "sac-chiffons-t-shirt-couleur-25-lb.webp", "sacs-chiffons-couleur-25-lb.webp", "balle-compressee-de-chiffons-eco-en-textiles-recyc.webp"
 
@@ -154,12 +154,12 @@ C = [
   rel=["soudure", "usinage", "gros"]),
  dict(key="ville-saint-jerome", name="Saint-Jérôme et Mirabel", fr="/chiffons-guenilles-saint-jerome-mirabel/", en="/en/rags-saint-jerome-mirabel/", core=False, img=BAG, far=False, dist=45,
   hoods=["Saint-Jérôme", "Mirabel", "Saint-Janvier", "Saint-Colomban", "Prévost", "Sainte-Sophie"],
-  intro_fr="Saint-Jérôme et Mirabel sont à environ 45 km au nord de Laval par l'autoroute 15. Leurs parcs industriels, autour de l'aéroport de Mirabel et le long de l'autoroute, comptent beaucoup d'ateliers et de garages. Mirabel (codes postaux J7J) fait partie de notre zone Rive-Nord : commande en ligne dès " + str(ZONES["rive-nord"]["min_bags"]) + " sacs, livraison " + str(ZONES["rive-nord"]["fee"]) + " $. Saint-Jérôme et les autres villes : à partir de 1 000 lb.",
-  intro_en="Saint-Jérôme and Mirabel are about 45 km north of Laval on Highway 15. Their industrial parks, around Mirabel airport and along the highway, have many shops and garages. Mirabel (J7J postal codes) is in our North Shore zone: order online from " + str(ZONES["rive-nord"]["min_bags"]) + " bags, $" + str(ZONES["rive-nord"]["fee"]) + " delivery. Saint-Jérôme and the other towns: from 1,000 lb.",
-  terms_fr="Mirabel (codes postaux J7J) : livraison " + str(ZONES["rive-nord"]["fee"]) + " $ par commande, dès " + str(ZONES["rive-nord"]["min_bags"]) + " sacs, en <a href=\"{{commander}}\">commandant en ligne</a>. Saint-Jérôme et les autres villes : livraison à partir de 1 000 lb (40 sacs de 25 lb), produits mélangés acceptés, frais indiqués dans votre soumission.",
-  fee_fr="Mirabel : " + str(ZONES["rive-nord"]["fee"]) + " $ dès " + str(ZONES["rive-nord"]["min_bags"]) + " sacs.",
-  fee_en="Mirabel: $" + str(ZONES["rive-nord"]["fee"]) + " from " + str(ZONES["rive-nord"]["min_bags"]) + " bags.",
-  terms_en="Mirabel (J7J postal codes): $" + str(ZONES["rive-nord"]["fee"]) + " delivery per order, from " + str(ZONES["rive-nord"]["min_bags"]) + " bags, when you <a href=\"{{commander}}\">order online</a>. Saint-Jérôme and the other towns: delivery from 1,000 lb (40 bags of 25 lb), mixed products welcome, fees shown in your quote.",
+  intro_fr="Saint-Jérôme et Mirabel sont à environ 45 km au nord de Laval par l'autoroute 15. Leurs parcs industriels, autour de l'aéroport de Mirabel et le long de l'autoroute, comptent beaucoup d'ateliers et de garages. Mirabel (codes postaux J7J) fait partie de notre zone Rive-Nord : commande en ligne dès " + str(ZONES["rive-nord"]["min_bags"]) + " sacs, livraison " + str(O.fsa_fee("J7J")) + " $. Saint-Jérôme et les autres villes : à partir de 1 000 lb.",
+  intro_en="Saint-Jérôme and Mirabel are about 45 km north of Laval on Highway 15. Their industrial parks, around Mirabel airport and along the highway, have many shops and garages. Mirabel (J7J postal codes) is in our North Shore zone: order online from " + str(ZONES["rive-nord"]["min_bags"]) + " bags, $" + str(O.fsa_fee("J7J")) + " delivery. Saint-Jérôme and the other towns: from 1,000 lb.",
+  terms_fr="Mirabel (codes postaux J7J) : livraison " + str(O.fsa_fee("J7J")) + " $ par commande, dès " + str(ZONES["rive-nord"]["min_bags"]) + " sacs, en <a href=\"{{commander}}\">commandant en ligne</a>. Saint-Jérôme et les autres villes : livraison à partir de 1 000 lb (40 sacs de 25 lb), produits mélangés acceptés, frais indiqués dans votre soumission.",
+  fee_fr="Mirabel : " + str(O.fsa_fee("J7J")) + " $ dès " + str(ZONES["rive-nord"]["min_bags"]) + " sacs.",
+  fee_en="Mirabel: $" + str(O.fsa_fee("J7J")) + " from " + str(ZONES["rive-nord"]["min_bags"]) + " bags.",
+  terms_en="Mirabel (J7J postal codes): $" + str(O.fsa_fee("J7J")) + " delivery per order, from " + str(ZONES["rive-nord"]["min_bags"]) + " bags, when you <a href=\"{{commander}}\">order online</a>. Saint-Jérôme and the other towns: delivery from 1,000 lb (40 bags of 25 lb), mixed products welcome, fees shown in your quote.",
   ind_fr="garages, entreprises de transport, ateliers d'usinage, usines et entrepreneurs",
   ind_en="garages, trucking companies, machine shops, plants and contractors",
   rel=["camions", "ville-rive-nord", "garage"]),
@@ -181,17 +181,18 @@ def _page(d):
     z = ZONES.get(d.get("zone"))
     if z:
         zn_fr, zn_en = ZONE_NAME[z["id"]]
+        fk = d["key"] if d["key"] in O.CITY_FSA else z["id"]; ff, fe = O.fee_range(fk, "fr"), O.fee_range(fk, "en")
         mn_fr = "dès 1 sac" if z["min_bags"] <= 1 else f"dès {z['min_bags']} sacs"
         mn_en = "from 1 bag" if z["min_bags"] <= 1 else f"from {z['min_bags']} bags"
         out_fr = (" Pour une adresse hors de ces villes, <a href=\"{{home#devis}}\">contactez-nous</a>." if d.get("partial") else "")
         out_en = (" For an address outside these towns, <a href=\"{{home#devis}}\">contact us</a>." if d.get("partial") else "")
-        terms_fr = (f"Livraison {a_fr} : <b>{z['fee']} $ par commande, {mn_fr}</b>, avant taxes. <a href=\"{{{{commander}}}}\">Commandez en ligne</a> et payez par PayPal ou carte, "
+        terms_fr = (f"Livraison {a_fr} : <b>{ff} par commande, {mn_fr}</b>, avant taxes. <a href=\"{{{{commander}}}}\">Commandez en ligne</a> et payez par PayPal ou carte, "
                     f"ou choisissez le ramassage gratuit à Laval. Zone {zn_fr} : {z['fr']}.{out_fr}")
-        terms_en = (f"Delivery {a_en}: <b>${z['fee']} per order, {mn_en}</b>, before tax. <a href=\"{{{{commander}}}}\">Order online</a> and pay with PayPal or card, "
+        terms_en = (f"Delivery {a_en}: <b>{fe} per order, {mn_en}</b>, before tax. <a href=\"{{{{commander}}}}\">Order online</a> and pay with PayPal or card, "
                     f"or choose free pickup in Laval. {zn_en} zone: {z['en']}.{out_en}")
-        fee_fr, fee_en = f"Livraison {z['fee']} $ {mn_fr}.", f"Delivery ${z['fee']} {mn_en}."
-        cost_fr = f"{z['fee']} $ par commande avant taxes, {mn_fr}, pour une adresse de la zone {zn_fr} ({z['fr']}). Le ramassage à Laval est gratuit." + out_fr
-        cost_en = f"${z['fee']} per order before tax, {mn_en}, for an address in the {zn_en} zone ({z['en']}). Pickup in Laval is free." + out_en
+        fee_fr, fee_en = f"Livraison {ff} {mn_fr}.", f"Delivery {fe} {mn_en}."
+        cost_fr = f"{ff} par commande avant taxes, {mn_fr}, pour une adresse de la zone {zn_fr} ({z['fr']}). Le ramassage à Laval est gratuit." + out_fr
+        cost_en = f"{fe} per order before tax, {mn_en}, for an address in the {zn_en} zone ({z['en']}). Pickup in Laval is free." + out_en
     elif "terms_fr" in d:
         terms_fr, terms_en = d["terms_fr"], d["terms_en"]
     elif core:
@@ -223,11 +224,11 @@ def _page(d):
 <h2>Pour quelles entreprises</h2>
 <p>Nos chiffons servent aux {d['ind_fr']}. Voir nos pages <a href="{{{{garage}}}}">garages</a>, <a href="{{{{entretien}}}}">entretien ménager</a>, <a href="{{{{construction}}}}">chantiers</a> et <a href="{{{{industrie}}}}">industrie</a>.</p>
 <h2>Nos chiffons et nos prix</h2>
-<ul><li><a href="{{{{couleur}}}}">T-shirt couleur</a> : 32 $ le [pack], pour l'huile, la graisse et l'usage général.</li>
-<li><a href="{{{{blancs}}}}">T-shirt blanc</a> : 42 $ le [pack], sans transfert de couleur, pour la finition et la peinture.</li>
+<ul><li><a href="{{{{couleur}}}}">T-shirt couleur</a> : 40 $ le [pack], pour l'huile, la graisse et l'usage général.</li>
+<li><a href="{{{{blancs}}}}">T-shirt blanc</a> : 64 $ le [pack], sans transfert de couleur, pour la finition et la peinture.</li>
 <li>{TERRY_FR}</li></ul>
 <h2>Commander</h2>
-<p>{order_fr}emandez une <a href="{{{{home#devis}}}}">soumission en ligne</a>, appelez le 438-831-3611 ou écrivez à info@entretienlaval.ca. Indiquez votre adresse {a_fr} et la quantité souhaitée.</p>""" if lang == "fr" else f"""<h2>Delivery {a_en}</h2>
+<p>{order_fr}emandez une <a href="{{{{home#devis}}}}">soumission en ligne</a> ou écrivez à info@entretienlaval.ca. Indiquez votre adresse {a_fr} et la quantité souhaitée.</p>""" if lang == "fr" else f"""<h2>Delivery {a_en}</h2>
 <p>{d['intro_en']}</p>
 <p>{terms_en}</p>
 <h2>Areas we serve</h2>
@@ -235,33 +236,33 @@ def _page(d):
 <h2>Who uses our rags</h2>
 <p>Our rags are used by {d['ind_en']}. See our pages for <a href="{{{{garage}}}}">garages</a>, <a href="{{{{entretien}}}}">janitorial</a>, <a href="{{{{construction}}}}">job sites</a> and <a href="{{{{industrie}}}}">industry</a>.</p>
 <h2>Our rags and prices</h2>
-<ul><li><a href="{{{{couleur}}}}">Coloured T-shirt</a>: $32 per [pack], for oil, grease and general use.</li>
-<li><a href="{{{{blancs}}}}">White T-shirt</a>: $42 per [pack], no colour transfer, for finishing and painting.</li>
+<ul><li><a href="{{{{couleur}}}}">Coloured T-shirt</a>: $40 per [pack], for oil, grease and general use.</li>
+<li><a href="{{{{blancs}}}}">White T-shirt</a>: $64 per [pack], no colour transfer, for finishing and painting.</li>
 <li>{TERRY_EN}</li></ul>
 <h2>How to order</h2>
-<p>{order_en}equest a <a href="{{{{home#devis}}}}">quote online</a>, call 438-831-3611 or email info@entretienlaval.ca. Include your address {a_en} and the quantity you need.</p>""")
+<p>{order_en}equest a <a href="{{{{home#devis}}}}">quote online</a> or email info@entretienlaval.ca. Include your address {a_en} and the quantity you need.</p>""")
     lab_fr = "Guenilles et chiffons " + ("à " + n if not n.startswith("la ") else "sur " + n)
     return {"kind": "city", "img": d["img"], "rel": d["rel"], "city": n, "city_en": ne, "core": core, "zone": d.get("zone"),
      "fr": {"path": d["fr"], "short": n[0].upper() + n[1:],
       "title": (f"Chiffons d'essuyage et guenilles {a_fr} – livraison" if len(n) < 20 else f"Chiffons d'essuyage et guenilles {a_fr}"),
-      "desc": f"Guenilles et chiffons d'essuyage recyclés livrés {a_fr} : t-shirt couleur ou blanc, dès 32 $ le sac de 25 lb. " + fee_fr,
+      "desc": f"Guenilles et chiffons recyclés livrés {a_fr} : t-shirt couleur ou blanc, dès 40 $ le sac de 25 lb. " + fee_fr,
       "eyebrow": "Livraison · " + n, "h1": lab_fr,
       "lede": f"Chiffons de coton recyclé, lavés, triés et traités à la chaleur contre les punaises, livrés {a_fr} en [packs].",
       "card": card_fr + " " + ", ".join(d["hoods"][:3]) + "…",
       "alt": f"Sac de chiffons recyclés de 25 lb livré {a_fr}", "body": body("fr"),
       "faq": [(f"Livrez-vous {a_fr}?", f"Oui. Nous livrons {a_fr}, notamment à {_lst(towns[:6], 'et')}. {terms_fr}"),
               (f"Combien coûte la livraison {a_fr}?", cost_fr),
-              (f"Quel chiffon choisir pour une entreprise {a_fr}?", "Le t-shirt couleur (32 $ le [pack]) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (42 $) évite le transfert de couleur pour la peinture et la finition. " + TERRY_FR)]},
+              (f"Quel chiffon choisir pour une entreprise {a_fr}?", "Le t-shirt couleur (40 $ le [pack]) convient à la plupart des usages, y compris l'huile et la graisse. Le t-shirt blanc (64 $) évite le transfert de couleur pour la peinture et la finition. " + TERRY_FR)]},
      "en": {"path": d["en"], "short": ne[0].upper() + ne[1:],
       "title": f"Wiping rags and shop rags {a_en} – delivery",
-      "desc": f"Recycled wiping rags and shop rags delivered {a_en}: coloured or white T-shirt rags, from $32 per 25 lb bag. " + fee_en,
+      "desc": f"Recycled wiping rags delivered {a_en}: coloured or white T-shirt rags, from $40 per 25 lb bag. " + fee_en,
       "eyebrow": "Delivery · " + ne.replace("the ", "").title() if ne.startswith("the ") else "Delivery · " + ne, "h1": f"Rags and shop rags {a_en}",
       "lede": f"Recycled cotton rags, washed, sorted and heat-treated against bedbugs, delivered {a_en} in [packs].",
       "card": card_en + " " + ", ".join(d["hoods"][:3]) + "…",
       "alt": f"25 lb bag of recycled rags delivered {a_en}", "body": body("en"),
       "faq": [(f"Do you deliver {a_en}?", f"Yes. We deliver {a_en}, including {_lst(towns[:6], 'and')}. {terms_en}"),
               (f"How much is delivery {a_en}?", cost_en),
-              (f"Which rag should a business {a_en} choose?", "Coloured T-shirt rags ($32 per [pack]) suit most uses, oil and grease included. White T-shirt rags ($42) avoid colour transfer for painting and finishing. " + TERRY_EN)]}}
+              (f"Which rag should a business {a_en} choose?", "Coloured T-shirt rags ($40 per [pack]) suit most uses, oil and grease included. White T-shirt rags ($64) avoid colour transfer for painting and finishing. " + TERRY_EN)]}}
 
 CITY_PAGES = {d["key"]: _page(d) for d in C}
 CITY_KEYS = list(CITY_PAGES)
