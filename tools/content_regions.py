@@ -4,7 +4,7 @@ Each region gets its own economy paragraph, a worked 1,000 lb example (40 bags, 
 delivery fee left to the quote), a reseller paragraph and two FAQ entries. Facts stay general (well-known
 industries of the region); no client names, no invented fees.
 """
-PRICE = {"c": 32, "b": 42}
+PRICE = {"c": 40, "b": 64}
 NAME = {"fr": {"c": "t-shirt couleur", "b": "t-shirt blanc"}, "en": {"c": "coloured T-shirt", "b": "white T-shirt"}}
 
 R = {
@@ -24,8 +24,8 @@ R = {
   eco_fr="Sherbrooke est la capitale de l'Estrie, avec un grand parc industriel régional, des usines de fabrication, des ateliers de métal et beaucoup d'entreprises de services autour des universités et des hôpitaux. Magog et les petites villes voisines ajoutent des ateliers et des garages.",
   eco_en="Sherbrooke is the capital of the Eastern Townships, with a large regional industrial park, manufacturing plants, metal shops and many service businesses around its universities and hospitals. Magog and the nearby towns add workshops and garages.",
   ex=[("c", 35), ("b", 5)], who_fr="Une usine du parc industriel de Sherbrooke qui commande pour sa maintenance", who_en="A Sherbrooke industrial park plant ordering for its maintenance",
-  dist_fr="Un distributeur de l'Estrie peut revendre nos sacs aux garages et ateliers de la région : le prix distributeur dès 50 sacs (28 $ couleur, 38 $ blanc) s'applique en ramassage à Laval.",
-  dist_en="An Eastern Townships distributor can resell our bags to garages and shops in the region: the distributor price from 50 bags ($28 coloured, $38 white) applies with pickup in Laval.",
+  dist_fr="Un distributeur de l'Estrie peut revendre nos sacs aux garages et ateliers de la région : le prix distributeur dès 50 sacs (31 $ couleur, 54 $ t-shirt blanc) s'applique en ramassage à Laval.",
+  dist_en="An Eastern Townships distributor can resell our bags to garages and shops in the region: the distributor price from 50 bags ($31 coloured, $54 white T-shirt) applies with pickup in Laval.",
   faq_fr=[("Livrez-vous Magog et Granby dans la même tournée?", "Si l'adresse de livraison est unique et la commande atteint 1 000 lb, oui. Pour plusieurs adresses, demandez une soumission."),
           ("Quel chiffon pour un atelier de métal?", "Le t-shirt couleur pour l'huile de coupe et la graisse; le blanc pour essuyer les pièces finies avant la peinture.")],
   faq_en=[("Can Magog and Granby be on the same run?", "If there is one delivery address and the order reaches 1,000 lb, yes. For several addresses, ask for a quote."),
@@ -82,19 +82,19 @@ R = {
   dist_fr="Un entrepôt reçoit déjà des palettes : une livraison de 1 000 lb (40 sacs) s'intègre facilement à la réception.",
   dist_en="A warehouse already receives pallets: a 1,000 lb delivery (40 bags) fits easily into receiving.",
   faq_fr=[("Vaudreuil-Dorion est-elle dans la zone Montréal?", "Non : elle est hors de l'île, donc livrée dès 1 000 lb. L'Ouest-de-l'Île (Pointe-Claire, Dorval) est dans la zone Montréal, dès 2 sacs."),
-          ("Quel chiffon pour une flotte de camions?", "Le t-shirt couleur à 32 $ le sac : il absorbe l'huile et la graisse courantes.")],
+          ("Quel chiffon pour une flotte de camions?", "Le t-shirt couleur à 40 $ le sac : il absorbe l'huile et la graisse courantes.")],
   faq_en=[("Is Vaudreuil-Dorion in the Montréal zone?", "No: it's off the island, so delivery starts at 1,000 lb. The West Island (Pointe-Claire, Dorval) is in the Montréal zone, from 2 bags."),
-          ("Which rag for a truck fleet?", "Coloured T-shirt rags at $32 per bag: they soak up everyday oil and grease.")]),
+          ("Which rag for a truck fleet?", "Coloured T-shirt rags at $40 per bag: they soak up everyday oil and grease.")]),
  "ville-joliette": dict(
   h_fr="L'économie de Lanaudière", h_en="The Lanaudière economy",
   eco_fr="Joliette est le centre de Lanaudière : fabrication, transformation du bois et du métal, agriculture et beaucoup de garages et d'entrepreneurs qui servent les municipalités de la région.",
   eco_en="Joliette is the hub of Lanaudière: manufacturing, wood and metal processing, farming, and many garages and contractors serving the region's towns.",
   ex=[("c", 30), ("b", 10)], who_fr="Un atelier de fabrication de Joliette", who_en="A Joliette fabrication shop",
-  dist_fr="Plus près de Laval, Repentigny, Terrebonne et Mascouche sont dans notre zone Rive-Nord : livraison 35 $ dès 2 sacs.",
-  dist_en="Closer to Laval, Repentigny, Terrebonne and Mascouche are in our North Shore zone: $35 delivery from 2 bags.",
-  faq_fr=[("Pourquoi Repentigny est-elle livrée dès 2 sacs et pas Joliette?", "Repentigny est dans la zone Rive-Nord (35 $ dès 2 sacs). Joliette est plus loin : livraison dès 1 000 lb ou ramassage gratuit à Laval."),
+  dist_fr="Plus près de Laval, Repentigny, Terrebonne et Mascouche sont dans notre zone Rive-Nord : livraison dès 32 $, dès 2 sacs.",
+  dist_en="Closer to Laval, Repentigny, Terrebonne and Mascouche are in our North Shore zone: delivery from $32, from 2 bags.",
+  faq_fr=[("Pourquoi Repentigny est-elle livrée dès 2 sacs et pas Joliette?", "Repentigny est dans la zone Rive-Nord (dès 32 $ dès 2 sacs). Joliette est plus loin : livraison dès 1 000 lb ou ramassage gratuit à Laval."),
           ("Avez-vous des chiffons pour l'ébénisterie?", "Oui : le t-shirt blanc pour la teinture, le vernis et l'huile, sans transfert de couleur.")],
-  faq_en=[("Why does Repentigny get delivery from 2 bags but not Joliette?", "Repentigny is in the North Shore zone ($35 from 2 bags). Joliette is farther: delivery from 1,000 lb, or free pickup in Laval."),
+  faq_en=[("Why does Repentigny get delivery from 2 bags but not Joliette?", "Repentigny is in the North Shore zone (from $32 from 2 bags). Joliette is farther: delivery from 1,000 lb, or free pickup in Laval."),
           ("Do you have rags for woodworking?", "Yes: white T-shirt rags for stain, varnish and oil, with no colour transfer.")]),
  "ville-granby": dict(
   h_fr="L'industrie de Granby", h_en="Granby's industry",
@@ -114,9 +114,9 @@ R = {
   ex=[("c", 36), ("b", 4)], who_fr="Un manufacturier de Drummondville", who_en="A Drummondville manufacturer",
   dist_fr="Avec autant d'usines, un distributeur local de fournitures industrielles peut revendre nos sacs : prix distributeur dès 50 sacs, en ramassage à Laval.",
   dist_en="With so many plants, a local industrial supply distributor can resell our bags: distributor price from 50 bags, with pickup in Laval.",
-  faq_fr=[("Vendez-vous aux distributeurs de Drummondville?", "Oui : dès 50 sacs, 28 $ couleur et 38 $ blanc, en ramassage à Laval. Voir notre page guenilles en gros."),
+  faq_fr=[("Vendez-vous aux distributeurs de Drummondville?", "Oui : dès 50 sacs, 31 $ couleur et 54 $ t-shirt blanc, en ramassage à Laval. Voir notre page guenilles en gros."),
           ("Faites-vous des livraisons régulières?", "Oui, par livraisons de 1 000 lb planifiées d'avance, avec facture.")],
-  faq_en=[("Do you sell to Drummondville distributors?", "Yes: from 50 bags, $28 coloured and $38 white, with pickup in Laval. See our wholesale rags page."),
+  faq_en=[("Do you sell to Drummondville distributors?", "Yes: from 50 bags, $31 coloured and $54 white T-shirt, with pickup in Laval. See our wholesale rags page."),
           ("Do you do regular deliveries?", "Yes, as 1,000 lb deliveries planned ahead, with an invoice.")]),
  "ville-victoriaville": dict(
   h_fr="Le meuble et le bois des Bois-Francs", h_en="Furniture and wood in the Bois-Francs",

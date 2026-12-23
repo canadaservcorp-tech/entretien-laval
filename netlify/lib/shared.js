@@ -15,7 +15,10 @@ const json = (statusCode, obj) => ({
 
 function zoneFor(pc) {
   const p = String(pc || '').toUpperCase().replace(/\s+/g, '');
-  return (CAT.zones || []).find((z) => (z.prefixes || []).some((x) => p.startsWith(x))) || null;
+  const z = (CAT.zones || []).find((q) => (q.prefixes || []).some((x) => p.startsWith(x)));
+  if (!z) return null;
+  // Fee by distance: one amount per postal area (first 3 characters); an area missing from the table pays the zone's highest fee.
+  return { ...z, fee: Object.hasOwn(z.fees, p.slice(0, 3)) ? z.fees[p.slice(0, 3)] : z.fee_max };
 }
 
 function totals(lines, zone) {

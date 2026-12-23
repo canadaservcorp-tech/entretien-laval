@@ -31,7 +31,10 @@ document.addEventListener('DOMContentLoaded', function () {
     if (mode() === 'pickup') return C.pickup;
     var p = postal().replace(/\s+/g, '');
     for (var i = 0; i < C.zones.length; i++)
-      for (var j = 0; j < C.zones[i].prefixes.length; j++) if (p.indexOf(C.zones[i].prefixes[j]) === 0) return C.zones[i];
+      for (var j = 0; j < C.zones[i].prefixes.length; j++) if (p.indexOf(C.zones[i].prefixes[j]) === 0) {
+        var z = C.zones[i], f = z.fees[p.slice(0, 3)];
+        return p.length < 3 ? null : { id: z.id, name: z.name, min_bags: z.min_bags, fee: f === undefined ? z.fee_max : f };
+      }
     return null;
   }
   function syncMode() {
@@ -56,10 +59,10 @@ document.addEventListener('DOMContentLoaded', function () {
   function render() {
     var z = zone(), t = totals(lines(), z);
     $('o-goods').textContent = money(t.goods);
-    $('o-del').textContent = !z ? '–' : (t.bags && t.del === 0 ? U.free : money(t.del)) + (t.bags ? ' · ' + (mode() === 'pickup' ? U.pickup : z.name) : '');
-    $('o-gst').textContent = money(t.gst);
-    $('o-qst').textContent = money(t.qst);
-    $('o-total').textContent = money(t.total);
+    $('o-del').textContent = !z ? (postal().length < 3 ? U.fee_hint : '–') : (t.bags && t.del === 0 ? U.free : money(t.del)) + (t.bags ? ' · ' + (mode() === 'pickup' ? U.pickup : z.name) : '');
+    $('o-gst').textContent = z ? money(t.gst) : '–';
+    $('o-qst').textContent = z ? money(t.qst) : '–';
+    $('o-total').textContent = z ? money(t.total) : '–';
   }
   function post(fn, body) {
     return fetch(C.fn + '/' + fn, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })

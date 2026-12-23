@@ -27,18 +27,24 @@ const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p
   ok(r.structuredContent.recommended === 'tshirt-blanc', 'accented word (ébénisterie) -> white');
   ok(/replace\(\/\[\\u0300-\\u036f\]\/g/.test(require('fs').readFileSync(path.join(R, 'netlify/lib/agent.js'), 'utf8')), 'accent range written as \\u escapes (survives the Netlify bundle)');
 
-  // same numbers as the checkout test: 2 coloured to Laval = 64 + 15 + 3.95 + 7.88 = 90.83
+  // same numbers as the checkout test: 2 coloured to Laval = 80 + 17 + 4.85 + 9.68 = 111.53
   r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'h7n 0g4' })).structuredContent;
-  ok(r.ok && r.totals.total === 90.83 && r.totals.delivery === 15, 'order total 2 coloured to Laval = 90.83');
+  ok(r.ok && r.totals.total === 111.53 && r.totals.delivery === 17, 'order total 2 coloured to Laval = 111.53');
   ok(r.order_link === 'https://entretienlaval.ca/commander/?tshirt-couleur=2&code_postal=H7N0G4', 'pre-filled order link');
   r = (await call('quote_order', { lines: [{ id: 'tshirt-blanc', qty: 1 }], pickup: true })).structuredContent;
-  ok(r.ok && r.totals.delivery === 0 && r.totals.total === 48.29, 'pickup 1 white = 42 + taxes = 48.29');
+  ok(r.ok && r.totals.delivery === 0 && r.totals.total === 73.58, 'pickup 1 white = 64 + taxes = 73.58');
   r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 1 }], postal_code: 'H2X 1Y4' })).structuredContent;
   ok(!r.ok && /minimum 2/.test(r.message), 'Montréal needs 2 bags');
   r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 60 }], postal_code: 'H7N 0G4', lang: 'en' })).structuredContent;
-  ok(!r.ok && r.use === 'request_quote' && /\$28 coloured/.test(r.message), '60 bags -> request_quote with distributor price');
+  ok(!r.ok && r.use === 'request_quote' && /\$31 coloured/.test(r.message), '60 bags -> request_quote with distributor price');
+  r = (await call('quote_order', { lines: [{ id: 'ratine-blanc', qty: 1 }], pickup: true })).structuredContent;
+  ok(r.ok && r.totals.total === 57.49, 'white terry on sale: 50 + taxes = 57.49');
+  const CATP = require(path.join(R, 'netlify/lib/shared.js')).CAT.products; CATP['ratine-blanc'].available = false;
   r = (await call('quote_order', { lines: [{ id: 'ratine-blanc', qty: 1 }], pickup: true })).structuredContent;
   ok(!r.ok && /out of stock/.test(r.errors[0]), 'out-of-stock product refused');
+  CATP['ratine-blanc'].available = true;
+  r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'H2X 1Y4' })).structuredContent;
+  ok(r.ok && r.totals.delivery === require(path.join(R, 'netlify/lib/shared.js')).CAT.zones.find(z => z.id === 'montreal').fees.H2X, 'Montréal fee follows the distance table');
   r = (await call('quote_order', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'K1A 0B1' })).structuredContent;
   ok(!r.ok, 'Ontario postal code refused');
 
@@ -53,19 +59,19 @@ const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p
   ok(names.includes('supplier_profile'), 'tools/list has supplier_profile');
   r = (await call('supplier_profile', {})).structuredContent;
   ok(r.neq === '2280629637' && r.gst_number === '78313 2566 RT0001' && r.qst_number === '40 5402 5241 TQ0001', 'supplier profile: NEQ, GST, QST');
-  ok(r.address.postal_code === 'H7N 0G4' && /Interac/.test(r.payment_methods.join(' ')) && r.lead_time === '1 à 3 jours ouvrables', 'supplier profile: address, Interac, lead time (fr)');
+  ok(r.address.postal_code === 'H7N 0G4' && /Interac/.test(r.payment_methods.join(' ')) && r.lead_time === '5 jours', 'supplier profile: address, Interac, lead time (fr)');
   ok(/non publiés/.test(r.not_published) && !/assur[ée]s? (pour|à hauteur)/.test(JSON.stringify(r)), 'supplier profile: no invented insurance or credit terms');
   r = (await get('/api/agent/supplier')).body;
   ok(r.catalog && r.catalog.csv === 'https://entretienlaval.ca/catalogue.csv', 'REST supplier profile with catalogue links');
   const en = (await call('supplier_profile', { lang: 'en' })).structuredContent;
-  ok(/one week before delivery/.test(en.payment_terms) && en.unspsc.code === '47131501', 'supplier profile in English');
+  ok(/within 5 days of payment/.test(en.payment_terms) && en.unspsc.code === '47131501', 'supplier profile in English');
   const fs = require('fs');
   const csv = fs.readFileSync(path.join(R, 'catalogue.csv'), 'utf8').trim().split(/\r?\n/);
-  ok(csv.length === 5 && /"tshirt-couleur",.*"32","CAD","true"/.test(csv[1]) && /"ratine-blanc".*"false"/.test(csv[3]), 'catalogue.csv: 4 products, prices and stock');
+  ok(csv.length === 5 && /"tshirt-couleur",.*"40","CAD","true"/.test(csv[1]) && /"ratine-blanc".*"50","CAD","true"/.test(csv[3]), 'catalogue.csv: 4 products, prices and stock');
   const sheet = fs.readFileSync(path.join(R, 'fiche-fournisseur/index.html'), 'utf8');
   ok(/2280629637/.test(sheet) && /78313 2566 RT0001/.test(sheet) && /Supplier information sheet/.test(sheet), 'printable supplier sheet FR + EN');
   ok((await get('/api/agent/products')).body.products.length === 4, 'REST products');
-  ok((await post('/api/agent/order-total', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'H7N0G4' })).body.totals.total === 90.83, 'REST order total');
+  ok((await post('/api/agent/order-total', { lines: [{ id: 'tshirt-couleur', qty: 2 }], postal_code: 'H7N0G4' })).body.totals.total === 111.53, 'REST order total');
   ok((await get('/.well-known/agent-card.json')).body.url === 'https://entretienlaval.ca/mcp', 'agent card');
   ok((await get('/api/agent/openapi.json')).body.paths['/api/agent/quote'], 'OpenAPI');
   ok((await get('/api/agent/nope')).status === 404, 'unknown route 404');
@@ -74,11 +80,11 @@ const post = async (p, b) => { const r = await api({ httpMethod: 'POST', path: p
   // resources and prompts (MCP directories and clients list them)
   const caps = init.body.result.capabilities;
   ok(caps.resources && caps.prompts && init.body.result.serverInfo.icons[0].src.endsWith('.png'), 'initialize advertises resources, prompts and an icon');
-  ok(!/T-shirt and terry/.test(init.body.result.instructions) && /terry out of stock/.test(init.body.result.instructions), 'instructions: terry out of stock');
+  ok(!/out of stock/.test(init.body.result.instructions) && /terry/.test(init.body.result.instructions), 'instructions: terry offered');
   const res = (await rpc({ jsonrpc: '2.0', id: 20, method: 'resources/list' })).body.result.resources;
   ok(res.length === 4 && res.every(x => x.uri && x.mimeType === 'application/json'), 'resources/list has 4 resources');
   const rd = (await rpc({ jsonrpc: '2.0', id: 21, method: 'resources/read', params: { uri: 'chiffons-eco://supplier-profile?lang=en' } })).body.result.contents[0];
-  ok(/2280629637/.test(rd.text) && /one week before delivery/.test(rd.text), 'resources/read supplier profile (EN)');
+  ok(/2280629637/.test(rd.text) && /within 5 days of payment/.test(rd.text), 'resources/read supplier profile (EN)');
   const prodRes = JSON.parse((await rpc({ jsonrpc: '2.0', id: 22, method: 'resources/read', params: { uri: 'chiffons-eco://products' } })).body.result.contents[0].text);
   ok(prodRes.products.length === 4, 'resources/read products');
   ok((await rpc({ jsonrpc: '2.0', id: 23, method: 'resources/read', params: { uri: 'chiffons-eco://nope' } })).body.error.code === -32002, 'unknown resource -> error');

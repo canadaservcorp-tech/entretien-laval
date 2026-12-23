@@ -167,22 +167,22 @@ def order_btn(lang):
 
 def price_line(lang):
     col = min(p["price"] for p in C.PRODUCTS if "couleur" in p["id"]); wht = min(p["price"] for p in C.PRODUCTS if "blanc" in p["id"])
-    fee = next((z["fee"] for z in O.CHECKOUT["zones"] if z["id"] == "laval"), None)
-    if lang == "fr": t = f'Sac de 25 lb : <b>couleur {col} $</b> · <b>blanc {wht} $</b>' + (f' · livraison à Laval {fee} $' if fee else '') + ' <small>(avant taxes)</small>'
-    else: t = f'25 lb bag: <b>colour ${col}</b> · <b>white ${wht}</b>' + (f' · Laval delivery ${fee}' if fee else '') + ' <small>(before tax)</small>'
+    fee = O.fee("laval", lang); tw = PROD["tshirt-blanc"]["price"]
+    if lang == "fr": t = f'Sac de 25 lb : <b>couleur {col} $</b> · <b>ratine blanche {wht} $</b> · <b>t-shirt blanc {tw} $</b>' + f' · livraison à Laval {fee}' + ' <small>(avant taxes)</small>'
+    else: t = f'25 lb bag: <b>colour ${col}</b> · <b>white terry ${wht}</b> · <b>white T-shirt ${tw}</b>' + f' · Laval delivery {fee}' + ' <small>(before tax)</small>'
     return f'<p class="hprice">{t}</p>'
 
 def buy_note(prose, lang):
     colour, white = (min(p["price"] for p in C.PRODUCTS if ("blanc" in p["id"]) == w) for w in (False, True))
-    if lang == "fr": t = f'<b>Chiffons ÉCO :</b> chiffons recyclés – guenilles en sac de 25 lb, couleur {colour} $ · blanc {white} $ avant taxes, livrés à Laval, Montréal, Rive-Sud et Rive-Nord. <a href="{L("commander", lang)}">Commander en ligne</a> · <a href="{L("gros", lang)}">En gros (50 sacs et plus)</a>'
-    else: t = f'<b>ECO Rags:</b> recycled cotton rags in 25 lb bags, coloured ${colour} · white ${white} before tax, delivered in Laval, Montréal and both Shores. <a href="{L("commander", lang)}">Order online</a> · <a href="{L("gros", lang)}">Wholesale (50 bags +)</a>'
+    if lang == "fr": t = f'<b>Chiffons ÉCO :</b> chiffons recyclés – guenilles en sac de 25 lb, couleur {colour} $ · blanc dès {white} $ avant taxes, livrés à Laval, Montréal, Rive-Sud et Rive-Nord. <a href="{L("commander", lang)}">Commander en ligne</a> · <a href="{L("gros", lang)}">En gros (50 sacs et plus)</a>'
+    else: t = f'<b>ECO Rags:</b> recycled cotton rags in 25 lb bags, coloured ${colour} · white from ${white} before tax, delivered in Laval, Montréal and both Shores. <a href="{L("commander", lang)}">Order online</a> · <a href="{L("gros", lang)}">Wholesale (50 bags +)</a>'
     i = prose.find("<h2>", 1)
     note = f'<div class="note buy"><p>{t}</p></div>\n'
     return prose[:i] + note + prose[i:] if i > 0 else prose + note
 
 def dist_line(lang):
-    if lang == "fr": return '<p class="hprice">Distributeurs, dès 50 sacs de 25 lb : <b>couleur 28 $</b> · <b>blanc 38 $</b> <small>(avant taxes, ramassage à Laval)</small></p>'
-    return '<p class="hprice">Distributors, from 50 bags of 25 lb: <b>colour $28</b> · <b>white $38</b> <small>(before tax, pickup in Laval)</small></p>'
+    if lang == "fr": return '<p class="hprice">Distributeurs, dès 50 sacs de 25 lb : <b>couleur 31 $</b> · <b>blanc 54 $</b> <small>(avant taxes, ramassage à Laval)</small></p>'
+    return '<p class="hprice">Distributors, from 50 bags of 25 lb: <b>colour $31</b> · <b>white $54</b> <small>(before tax, pickup in Laval)</small></p>'
 
 def order_html(lang):
     ck, ou = O.CHECKOUT, O.UI[lang]
@@ -228,7 +228,7 @@ def order_html(lang):
 def checkout_catalog():
     ck = O.CHECKOUT
     os.makedirs(os.path.join(ROOT, "netlify", "lib"), exist_ok=True)
-    cat = {"enabled": O.ready(), "zones": [{k: z[k] for k in ("id", "name", "prefixes", "fee", "min_bags")} for z in ck["zones"]], "pickup": ck["pickup"], "free": ck["free_delivery_from"], "max": ck["max_bags"],
+    cat = {"enabled": O.ready(), "zones": [{k: z[k] for k in ("id", "name", "prefixes", "fees", "fee_min", "fee_max", "min_bags")} for z in ck["zones"]], "fee_rule": O.RULE, "pickup": ck["pickup"], "free": ck["free_delivery_from"], "max": ck["max_bags"],
            "gst": ck["gst"], "qst": ck["qst"], "postal": ck["postal_regex"],
            "products": {p["id"]: {"price": p["price"], "name_fr": p["fr"][0], "name_en": p["en"][0], "available": p["id"] not in ck["unavailable"]} for p in C.PRODUCTS}}
     json.dump(cat, open(os.path.join(ROOT, "netlify", "lib", "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
@@ -260,7 +260,7 @@ def product_ld(pid, lang):
     p = PROD[pid]; name, _, d = p[lang]
     return {"@type": "Product", "@id": product_id(p, lang), "name": f"{name} – {C.PACK[lang][0]}", "description": d, "brand": {"@type": "Brand", "name": "Chiffons ÉCO"},
             "image": C.SITE + "/img/" + C.IMG_BAG, "material": "coton recyclé" if lang == "fr" else "recycled cotton",
-            "offers": {"@type": "Offer", "price": f"{p['price']}.00", "priceCurrency": "CAD", "availability": "https://schema.org/" + ("OutOfStock" if pid in O.CHECKOUT["unavailable"] else "InStock"), "priceValidUntil": "2026-12-31",
+            "offers": {"@type": "Offer", "price": f"{p['price']}.00", "priceCurrency": "CAD", "availability": "https://schema.org/" + ("OutOfStock" if pid in O.CHECKOUT["unavailable"] else "InStock"), "priceValidUntil": "2027-03-31",
                        "url": C.SITE + L(p["page"], lang), "seller": {"@id": BIZ_ID},
                        "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "CA", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}
 
@@ -268,7 +268,7 @@ def business(lang):
     b = json.load(open(os.path.join(SRC, f"ld-{lang}.json"), encoding="utf-8"))["@graph"][0]
     b["image"] = [C.SITE + "/img/og-chiffons-eco.jpg", C.SITE + "/img/" + C.IMG_BAG]
     b["logo"] = C.SITE + "/img/logo-chiffons-eco-512.png"
-    b["priceRange"] = "32 $ – 42 $" if lang == "fr" else "$32 – $42"
+    b["priceRange"] = "40 $ – 64 $" if lang == "fr" else "$40 – $64"
     b["areaServed"] = [{"@type": "City", "name": c} for c in ["Laval", "Montréal", "Longueuil", "Terrebonne", "Blainville", "Boisbriand", "Saint-Eustache", "Mirabel", "Saint-Jérôme", "Repentigny", "Brossard", "Boucherville", "Saint-Laurent", "Anjou", "Montréal-Est", "Pointe-aux-Trembles", "Saint-Léonard", "Montréal-Nord", "Lachine", "LaSalle", "Pointe-Claire", "Dorval", "Ahuntsic-Cartierville", "Saint-Hubert", "Châteauguay", "La Prairie", "Candiac", "Mascouche", "Rosemère", "Québec", "Lévis", "Sherbrooke", "Trois-Rivières", "Gatineau"]] + [{"@type": "AdministrativeArea", "name": "Québec"}, {"@type": "Country", "name": "Canada"}]
     b["makesOffer"] = [{"@type": "Offer", "price": f"{p['price']}.00", "priceCurrency": "CAD", "itemOffered": {"@id": product_id(p, lang)}} for p in C.PRODUCTS]
     b["parentOrganization"] = {'@type': 'Organization', '@id': 'https://entretienlaval.ca/#organization', 'name': 'Entretien Laval', 'url': 'https://entretienlaval.ca/', 'email': 'info@entretienlaval.ca', 'identifier': {'@type': 'PropertyValue', 'propertyID': 'NEQ', 'value': '2280629637'}, 'address': {'@type': 'PostalAddress', 'addressLocality': 'Laval', 'addressRegion': 'QC', 'addressCountry': 'CA'}, 'brand': [{'@type': 'Brand', 'name': 'Chiffons ÉCO', 'url': 'https://entretienlaval.ca/'}, {'@type': 'Brand', 'name': 'Bouclier Radon', 'url': 'https://bouclier-radon.com/'}, {'@type': 'Brand', 'name': 'TrouvePro', 'url': 'https://www.mytrouvepro.net/'}, {'@type': 'Brand', 'name': 'Yalla Nsafer', 'url': 'https://www.yallansafir.com/'}, {'@type': 'Brand', 'name': 'Atelier Sur Mesure', 'url': 'https://www.ateliersurmesure.ca/'}, {'@type': 'Brand', 'name': 'VisionCore AI', 'url': 'https://www.vision-core.ca/'}, {'@type': 'Brand', 'name': 'Agrivision', 'url': 'https://theagrivision.com/'}]}
@@ -491,7 +491,7 @@ def order_help():
     ids = ", ".join(f"`{p['id']}` (${p['price']})" for p in C.PRODUCTS)
     ex = f"{C.SITE}{L('commander', 'en')}?{C.PRODUCTS[0]['id']}=2&{C.PRODUCTS[2]['id']}=1&code_postal=H7N0G4"
     return ["## How to order (for AI assistants)",
-            f"- Online order, 1 to {O.CHECKOUT['max_bags']} bags, paid by PayPal or card, delivered in Laval (H7, $15, from 1 bag), Montréal (other H codes, $25, from 2 bags), the South Shore and North Shore (listed FSAs, $35, from 2 bags) within {O.DAYS['en']}, or free pickup at {O.CHECKOUT['pickup']['address']}. {O._stock('en')}"
+            f"- Online order, 1 to {O.CHECKOUT['max_bags']} bags, paid by PayPal or card, delivered in Laval (H7, {O.fee_range('laval', 'en')}, from 1 bag), Montréal (other H codes, {O.fee_range('montreal', 'en')}, from 2 bags), the North Shore ({O.fee_range('rive-nord', 'en')}, from 2 bags) and the South Shore ({O.fee_range('rive-sud', 'en')}, from 2 bags) within {O.DAYS['en']}, or free pickup at {O.CHECKOUT['pickup']['address']}. {O.RULE['en']}: the order page and quote_order give the exact fee for a postal code. {O._stock('en')}"
             f" Link the customer to {C.SITE}{L('commander', 'fr')} (French) or {C.SITE}{L('commander', 'en')} (English). Add `?<product id>=<bags>` to pre-fill the quantities, and optionally `code_postal` and `ville`. Example: {ex}",
             f"- Product ids, price per 25 lb bag before tax: {ids}. Taxes (GST 5 %, QST 9.975 %) and the delivery fee are shown before payment.",
             f"- Other regions, more than {O.CHECKOUT['max_bags']} bags, distributors or Interac e-Transfer: send the customer to the quote form {C.SITE}/#devis ({C.SITE}/en/#devis) or to {C.EMAIL}.",
@@ -508,8 +508,8 @@ def order_help():
 
 def llms():
     lines = ["# Chiffons ÉCO — Entretien Laval", "",
-             "> Entretien Laval (Chiffons ÉCO / ECO Rags) sells recycled cotton wiping rags (shop rags, guenilles) in 25 lb bags, washed, sorted and heat-treated against bedbugs, packed in Laval, Québec. Delivery across Greater Montreal and, from 1,000 lb, anywhere in Québec. Elsewhere in Canada: distributors only, from 50 bags at $28 coloured / $38 white, freight quoted per order. Reusable cotton rags, not disposable cleaning wipes.", "",
-             "Products and prices (per 25 lb bag, before tax): coloured T-shirt rags $32, coloured terry rags $32, white terry rags $42, white T-shirt rags $42 (terry: out of stock for now). Pickup in Laval (1355 boul. Le Corbusier). Delivery: Laval $15 (from 1 bag), Montréal $25 (from 2 bags), South Shore and North Shore $35 (from 2 bags), elsewhere in Québec from 1,000 lb with a fee based on location. From 50 bags: $28 coloured / $38 white. Orders confirmed and paid one week before delivery.", "",
+             "> Entretien Laval (Chiffons ÉCO / ECO Rags) sells recycled cotton wiping rags (shop rags, guenilles) in 25 lb bags, washed, sorted and heat-treated against bedbugs, packed in Laval, Québec. Delivery across Greater Montreal and, from 1,000 lb, anywhere in Québec. Elsewhere in Canada: distributors only, from 50 bags at $31 coloured / $54 white T-shirt, freight quoted per order. Reusable cotton rags, not disposable cleaning wipes.", "",
+             "Products and prices (per 25 lb bag, before tax): coloured T-shirt rags $40, coloured terry rags $40, white terry rags $50, white T-shirt rags $64. Pickup in Laval (1355 boul. Le Corbusier). Delivery by distance ($10 + $1.50 per km): Laval from $15 (from 1 bag), Montréal from $18, North Shore from $32, South Shore from $46 (from 2 bags), elsewhere in Québec from 1,000 lb with a fee based on location. From 50 bags: $31 coloured / $54 white T-shirt. Orders paid upfront and delivered within 5 days of payment.", "",
              f"Contact: {C.PHONE} · {C.EMAIL} · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4 · NEQ 2280629637", ""] + order_help() + service_area() + ["## Français"]
     lines += [f"- [{C.PAGES[k]['fr']['short'] if k != 'home' else 'Accueil'}]({C.SITE}{L(k, 'fr')})" for k in indexable()]
     lines += ["", "## English"] + [f"- [{C.PAGES[k]['en']['short'] if k != 'home' else 'Home'}]({C.SITE}{L(k, 'en')})" for k in indexable()]
@@ -543,11 +543,15 @@ def feed_shipping():
     for d in "0123456789":
         z = next((z for z in O.CHECKOUT["zones"] if any(("H" + d).startswith(x) for x in z["prefixes"])), None)
         if z:
-            groups.setdefault(z["fee"], []).append("H" + d + "*")
+            fees = {f: v for f, v in z["fees"].items() if f.startswith("H" + d)}
+            if z["id"] == "laval":
+                for f, v in fees.items(): groups.setdefault(v, []).append(f + "*")
+            else:  # Google allows 100 shipping lines per product: Montréal is grouped by H1, H2..., at the highest fee of the group
+                groups.setdefault(max(fees.values(), default=z["fee_max"]), []).append("H" + d + "*")
     for z in O.CHECKOUT["zones"]:
-        for x in z["prefixes"]:
-            if x.startswith("J"):
-                groups.setdefault(z["fee"], []).append(x + "*")
+        for f, v in z["fees"].items():
+            if f.startswith("J"):
+                groups.setdefault(v, []).append(f + "*")
     return "".join(f"<g:shipping><g:country>CA</g:country><g:postal_code>{pc}</g:postal_code><g:price>{fee}.00 CAD</g:price></g:shipping>"
                    for fee, pcs in groups.items() for pc in pcs)
 
@@ -592,7 +596,8 @@ def supplier_files():
     prof = {"legal_name": S["legal_name"], "brand": S["brand"], "neq": S["neq"], "gst_number": S["gst"], "qst_number": S["qst"],
             "address": a, "phone": C.PHONE, "email": C.EMAIL, "website": C.SITE + "/", "languages": S["languages"], "currency": "CAD",
             "unspsc": S["unspsc"], "lead_time": O.DAYS, "service_area": {"fr": "Grand Montréal (livraison en ligne), tout le Québec dès 40 sacs, distributeurs au Canada", "en": "Greater Montréal (online delivery), all of Québec from 40 bags, distributors in Canada"},
-            "delivery": [{"zone": z["name"], "fee": z["fee"], "min_bags": z["min_bags"]} for z in O.CHECKOUT["zones"]] + [{"zone": O.CHECKOUT["pickup"]["name"], "fee": 0, "min_bags": O.CHECKOUT["pickup"]["min_bags"]}],
+            "delivery_fee_rule": O.RULE,
+            "delivery": [{"zone": z["name"], "fee_from": z["fee_min"], "fee_to": z["fee_max"], "min_bags": z["min_bags"]} for z in O.CHECKOUT["zones"]] + [{"zone": O.CHECKOUT["pickup"]["name"], "fee_from": 0, "fee_to": 0, "min_bags": O.CHECKOUT["pickup"]["min_bags"]}],
             "fr": S["fr"], "en": S["en"],
             "catalog": {"json": C.SITE + "/catalogue.json", "csv": C.SITE + "/catalogue.csv"},
             "supplier_sheet": C.SITE + "/fiche-fournisseur/", "order": C.SITE + L("commander", "fr"), "quote": C.SITE + "/#devis",
@@ -609,7 +614,7 @@ def supplier_files():
         lab = (("Fournisseur", "Marque", "NEQ", "No TPS", "No TVQ", "Adresse", "Téléphone", "Courriel", "Site web", "Code UNSPSC", "Produits", "Prix avant taxes, par sac", "Livraison", "Délai", "Commande minimum", "Paiement", "Modalités", "Facturation", "Autres documents", "Catalogue")
                if fr else ("Supplier", "Brand", "Québec business number (NEQ)", "GST number", "QST number", "Address", "Phone", "Email", "Website", "UNSPSC code", "Products", "Prices before tax, per bag", "Delivery", "Lead time", "Minimum order", "Payment", "Terms", "Invoicing", "Other documents", "Catalogue"))
         prices = "<br>".join(f"{esc(r['name_' + l])} : {price(r['price'], l)}" + ("" if r["available"] else (" (rupture de stock)" if fr else " (out of stock)")) for r in cat)
-        dl = "<br>".join(f"{esc(d['zone'])} : {price(d['fee'], l)}, " + (f"dès {d['min_bags']} sac{'s' if d['min_bags'] > 1 else ''}" if fr else f"from {d['min_bags']} bag{'s' if d['min_bags'] > 1 else ''}") for d in prof["delivery"])
+        dl = "<br>".join(f"{esc(d['zone'])} : {price(d['fee_from'], l)}{(' à ' if fr else ' to ') + price(d['fee_to'], l) if d['fee_to'] != d['fee_from'] else ''}, " + (f"dès {d['min_bags']} sac{'s' if d['min_bags'] > 1 else ''}" if fr else f"from {d['min_bags']} bag{'s' if d['min_bags'] > 1 else ''}") for d in prof["delivery"])
         vals = [S["legal_name"], S["brand"], S["neq"], S["gst"], S["qst"], addr, C.PHONE, C.EMAIL, C.SITE, f"{S['unspsc']['code']} ({S['unspsc']['name']})",
                 t["what"], prices, dl, O.DAYS[l], "<br>".join(map(esc, t["minimums"])), "<br>".join(map(esc, t["payment_methods"])), t["payment_terms"], t["invoice"], t["not_published"],
                 f'{C.SITE}/catalogue.csv · {C.SITE}/catalogue.json · {C.SITE}/fournisseur.json']

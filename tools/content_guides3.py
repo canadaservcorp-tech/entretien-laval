@@ -6,7 +6,7 @@
 - soiled rags at work: storage, pickup and disposal rules for businesses
 - buying rags in bulk for a business (end users, not resellers)
 - cleaning up an oil spill with rags
-Terry is out of stock: these guides only recommend the T-shirt rags.
+These guides mostly recommend the T-shirt rags.
 """
 BAG, SHOP, WHITE, BAGS, WARE = ("sac-chiffons-t-shirt-couleur-25-lb.webp", "sac-de-chiffons-d-atelier-conditionnes-prets-a-l-u.webp",
     "sacs-chiffons-blancs-25-lb.webp", "sacs-chiffons-couleur-25-lb.webp", "entrepot-sacs-chiffons-blancs-et-couleur.webp")
@@ -27,12 +27,12 @@ P["guide-garage-mois"] = {"kind": "guide", "img": BAG, "rel": ["calculateur", "g
 <li><b>Notez la date où il est vide.</b> Après deux ou trois sacs, vous avez une moyenne fiable.</li>
 <li><b>Calculez</b> : livres par semaine = 25 lb × nombre de sacs utilisés ÷ nombre de semaines. Entrez ce chiffre dans le <a href="{{calculateur}}">calculateur</a> pour obtenir vos sacs par mois et votre budget avec taxes.</li></ol>
 <h2>Exemples chiffrés</h2>
-<p>Le calcul se fait avec un mois de 52 ÷ 12 semaines, arrondi au sac supérieur, au prix du t-shirt couleur (32 $ le [pack], avant taxes) :</p>
-<table><thead><tr><th>Si vous utilisez…</th><th>Sacs par mois</th><th>Ramassage à Laval</th><th>Livré à Laval (15 $)</th></tr></thead><tbody>
-<tr><td>1 sac toutes les 2 semaines (12,5 lb/sem.)</td><td>3</td><td>96 $</td><td>111 $</td></tr>
-<tr><td>1 sac par semaine (25 lb/sem.)</td><td>5</td><td>160 $</td><td>175 $</td></tr>
-<tr><td>2 sacs par semaine (50 lb/sem.)</td><td>9</td><td>288 $</td><td>303 $</td></tr></tbody></table>
-<p>Ce sont des exemples de calcul, pas des moyennes de l'industrie. La livraison coûte 15 $ par commande à Laval (dès 1 sac), 25 $ à Montréal et 35 $ sur la Rive-Nord et la Rive-Sud (dès 2 sacs). Ailleurs, <a href="{{home#devis}}">contactez-nous</a>.</p>
+<p>Le calcul se fait avec un mois de 52 ÷ 12 semaines, arrondi au sac supérieur, au prix du t-shirt couleur (40 $ le [pack], avant taxes) :</p>
+<table><thead><tr><th>Si vous utilisez…</th><th>Sacs par mois</th><th>Ramassage à Laval</th><th>Livré à Laval (dès 15 $)</th></tr></thead><tbody>
+<tr><td>1 sac toutes les 2 semaines (12,5 lb/sem.)</td><td>3</td><td>120 $</td><td>135 $</td></tr>
+<tr><td>1 sac par semaine (25 lb/sem.)</td><td>5</td><td>200 $</td><td>215 $</td></tr>
+<tr><td>2 sacs par semaine (50 lb/sem.)</td><td>9</td><td>360 $</td><td>375 $</td></tr></tbody></table>
+<p>Ce sont des exemples de calcul, pas des moyennes de l'industrie. La livraison coûte à partir de 15 $ par commande à Laval (dès 1 sac), 18 $ à Montréal et 32 $ sur la Rive-Nord et 46 $ sur la Rive-Sud (dès 2 sacs), selon la distance. Ailleurs, <a href="{{home#devis}}">contactez-nous</a>.</p>
 <h2>Réduire la consommation sans perdre de temps</h2>
 <ul><li><b>Un bac par baie</b> : les chiffons restent à portée de main et ne traînent pas sur les établis.</li>
 <li><b>Le bon chiffon au bon endroit</b> : couleur pour la mécanique, <a href="{{p-tshirt-blanc}}">blanc</a> seulement pour la carrosserie et les surfaces peintes.</li>
@@ -41,7 +41,7 @@ P["guide-garage-mois"] = {"kind": "guide", "img": BAG, "rel": ["calculateur", "g
 <h2>Commander au bon rythme</h2>
 <p>Une fois votre consommation connue, vous pouvez demander une livraison automatique toutes les 2 semaines ou chaque mois, au même prix. Voir aussi les <a href="{{garage}}">chiffons de garage</a>.</p>""",
   "faq": [("Combien de chiffons y a-t-il dans un sac de 25 lb?", "Nous vendons au poids, car la taille des morceaux varie. C'est pourquoi la méthode se base sur les livres utilisées par semaine plutôt que sur un nombre de chiffons."),
-          ("Quel chiffon commander pour un garage?", "Le t-shirt couleur à 32 $ le [pack] pour la mécanique. Gardez du t-shirt blanc à 42 $ pour la carrosserie. La ratine est en rupture de stock pour le moment."),
+          ("Quel chiffon commander pour un garage?", "Le t-shirt couleur à 40 $ le [pack] pour la mécanique. Gardez du t-shirt blanc à 64 $ pour la carrosserie. La ratine coûte 40 $ en couleur et 50 $ en blanc."),
           ("Peut-on être livré chaque mois sans rappeler?", "Oui. Choisissez la quantité et le rythme (toutes les 2 semaines ou chaque mois) : nous livrons au même prix, avec facture.")]},
  "en": {"path": "/en/guides/how-many-rags-per-month-garage/", "short": "How many rags a garage uses per month",
   "title": "How many shop rags does a garage use per month?",
@@ -57,12 +57,12 @@ P["guide-garage-mois"] = {"kind": "guide", "img": BAG, "rel": ["calculateur", "g
 <li><b>Write the date it's empty.</b> After two or three bags, you have a reliable average.</li>
 <li><b>Calculate</b>: pounds per week = 25 lb × bags used ÷ number of weeks. Enter that number in the <a href="{{calculateur}}">calculator</a> to get your bags per month and budget with tax.</li></ol>
 <h2>Worked examples</h2>
-<p>Calculated with a month of 52 ÷ 12 weeks, rounded up to the next bag, at the coloured T-shirt price ($32 per [pack], before tax):</p>
-<table><thead><tr><th>If you use…</th><th>Bags per month</th><th>Pickup in Laval</th><th>Delivered in Laval ($15)</th></tr></thead><tbody>
-<tr><td>1 bag every 2 weeks (12.5 lb/week)</td><td>3</td><td>$96</td><td>$111</td></tr>
-<tr><td>1 bag a week (25 lb/week)</td><td>5</td><td>$160</td><td>$175</td></tr>
-<tr><td>2 bags a week (50 lb/week)</td><td>9</td><td>$288</td><td>$303</td></tr></tbody></table>
-<p>These are example calculations, not industry averages. Delivery is $15 per order in Laval (from 1 bag), $25 in Montréal and $35 on the North and South Shores (from 2 bags). Elsewhere, <a href="{{home#devis}}">contact us</a>.</p>
+<p>Calculated with a month of 52 ÷ 12 weeks, rounded up to the next bag, at the coloured T-shirt price ($40 per [pack], before tax):</p>
+<table><thead><tr><th>If you use…</th><th>Bags per month</th><th>Pickup in Laval</th><th>Delivered in Laval (from $15)</th></tr></thead><tbody>
+<tr><td>1 bag every 2 weeks (12.5 lb/week)</td><td>3</td><td>$120</td><td>$135</td></tr>
+<tr><td>1 bag a week (25 lb/week)</td><td>5</td><td>$200</td><td>$215</td></tr>
+<tr><td>2 bags a week (50 lb/week)</td><td>9</td><td>$360</td><td>$375</td></tr></tbody></table>
+<p>These are example calculations, not industry averages. Delivery is from $15 per order in Laval (from 1 bag), from $18 in Montréal and from $46 on the North and South Shores (from 2 bags). Elsewhere, <a href="{{home#devis}}">contact us</a>.</p>
 <h2>Using fewer rags without losing time</h2>
 <ul><li><b>One bin per bay</b>: rags stay within reach and don't pile up on benches.</li>
 <li><b>The right rag in the right place</b>: coloured for mechanics, <a href="{{p-tshirt-blanc}}">white</a> only for body work and painted surfaces.</li>
@@ -71,7 +71,7 @@ P["guide-garage-mois"] = {"kind": "guide", "img": BAG, "rel": ["calculateur", "g
 <h2>Ordering at the right pace</h2>
 <p>Once you know your usage, you can ask for automatic delivery every 2 weeks or every month, at the same price. See also <a href="{{garage}}">garage shop rags</a>.</p>""",
   "faq": [("How many rags are in a 25 lb bag?", "We sell by weight because piece sizes vary. That's why the method uses pounds per week rather than a number of rags."),
-          ("Which rag should a garage order?", "Coloured T-shirt rags at $32 per [pack] for mechanics. Keep white T-shirt rags at $42 for body work. Terry is out of stock for now."),
+          ("Which rag should a garage order?", "Coloured T-shirt rags at $40 per [pack] for mechanics. Keep white T-shirt rags at $64 for body work. Terry: $40 coloured, $50 white."),
           ("Can I get monthly delivery without calling?", "Yes. Choose the quantity and schedule (every 2 weeks or every month): we deliver at the same price, with an invoice.")]}}
 
 P["guide-vitres"] = {"kind": "guide", "img": WHITE, "rel": ["p-tshirt-blanc", "entretien", "esthetique-auto"],
@@ -100,7 +100,7 @@ P["guide-vitres"] = {"kind": "guide", "img": WHITE, "rel": ["p-tshirt-blanc", "e
 <li><b>Même chiffon pour tout</b> : gardez des chiffons blancs réservés aux vitres, séparés de ceux de la cuisine ou de l'atelier.</li></ul>
 <h2>Où on l'utilise</h2>
 <p>Halls d'immeubles, vitrines, cuisines commerciales, ascenseurs, salles de bain, ateliers d'esthétique automobile. Voir <a href="{{entretien}}">entretien ménager et conciergerie</a> et <a href="{{restauration}}">restaurants et cuisines</a>.</p>""",
-  "faq": [("Quel chiffon pour laver les vitres sans traces?", "Un chiffon de coton blanc mince, propre et sec pour la finition. Parmi nos produits : le t-shirt blanc, 42 $ le [pack] de 25 lb avant taxes."),
+  "faq": [("Quel chiffon pour laver les vitres sans traces?", "Un chiffon de coton blanc mince, propre et sec pour la finition. Parmi nos produits : le t-shirt blanc, 64 $ le [pack] de 25 lb avant taxes."),
           ("Faut-il essuyer l'inox en cercles?", "Non. Essuyez dans le sens du grain du métal pour éviter les marques, puis séchez avec un chiffon sec."),
           ("Le coton recyclé remplace-t-il la microfibre pour les vitres?", "Pour la plupart des vitres et de l'inox, un t-shirt blanc propre fait bien le travail. La microfibre reste utile pour les surfaces très délicates ou les écrans.")]},
  "en": {"path": "/en/guides/rags-for-glass-stainless-steel/", "short": "Rags for glass and stainless steel",
@@ -128,7 +128,7 @@ P["guide-vitres"] = {"kind": "guide", "img": WHITE, "rel": ["p-tshirt-blanc", "e
 <li><b>One rag for everything</b>: keep white rags just for glass, separate from kitchen or shop rags.</li></ul>
 <h2>Where it's used</h2>
 <p>Building lobbies, shop windows, commercial kitchens, elevators, washrooms, car detailing shops. See <a href="{{entretien}}">janitorial and building maintenance</a> and <a href="{{restauration}}">restaurants and kitchens</a>.</p>""",
-  "faq": [("Which rag cleans windows without streaks?", "A thin white cotton rag, clean, with a dry one for the final wipe. Among our products: white T-shirt rags, $42 per 25 lb [pack] before tax."),
+  "faq": [("Which rag cleans windows without streaks?", "A thin white cotton rag, clean, with a dry one for the final wipe. Among our products: white T-shirt rags, $64 per 25 lb [pack] before tax."),
           ("Should stainless steel be wiped in circles?", "No. Wipe with the grain of the metal to avoid marks, then dry with a dry rag."),
           ("Does recycled cotton replace microfiber for glass?", "For most glass and stainless steel, a clean white T-shirt rag does the job well. Microfiber is still useful for very delicate surfaces or screens.")]}}
 
@@ -223,7 +223,7 @@ P["guide-souilles"] = {"kind": "guide", "img": SHOP, "rel": ["guide-huileux", "g
 <li>Chiffons propres séparés des chiffons souillés.</li>
 <li>Un collecteur ou un service de lavage choisi, avec preuves de collecte conservées.</li>
 <li>FDS accessibles et équipe formée.</li></ul>
-<p>Pour vos chiffons neufs : <a href="{{p-tshirt-couleur}}">t-shirt couleur</a> à 32 $ ou <a href="{{p-tshirt-blanc}}">t-shirt blanc</a> à 42 $ le [pack]. Voir aussi les <a href="{{industrie}}">chiffons industriels</a>.</p>""",
+<p>Pour vos chiffons neufs : <a href="{{p-tshirt-couleur}}">t-shirt couleur</a> à 40 $ ou <a href="{{p-tshirt-blanc}}">t-shirt blanc</a> à 64 $ le [pack]. Voir aussi les <a href="{{industrie}}">chiffons industriels</a>.</p>""",
   "faq": [("Un chiffon huileux peut-il aller à la poubelle de l'entreprise?", "Non. Gardez-le dans un contenant métallique fermé et faites-le collecter par une entreprise spécialisée ou un service de lavage de chiffons industriels, selon les règles qui s'appliquent à vous."),
           ("Les chiffons souillés sont-ils des matières dangereuses?", "Cela dépend du produit absorbé et des quantités. Selon le cas, ils peuvent être des matières dangereuses résiduelles au sens du Règlement sur les matières dangereuses du Québec. Vérifiez avec votre collecteur ou le ministère de l'Environnement."),
           ("Faut-il un contenant spécial pour les chiffons huileux?", "Un contenant métallique avec un couvercle à fermeture automatique, conçu pour les chiffons huileux, est la pratique recommandée. Videz-le chaque jour.")]},
@@ -259,7 +259,7 @@ P["guide-souilles"] = {"kind": "guide", "img": SHOP, "rel": ["guide-huileux", "g
 <li>Clean rags kept apart from soiled rags.</li>
 <li>A waste hauler or laundry service chosen, with proof of pickup kept.</li>
 <li>SDSs available and the team trained.</li></ul>
-<p>For new rags: <a href="{{p-tshirt-couleur}}">coloured T-shirt</a> at $32 or <a href="{{p-tshirt-blanc}}">white T-shirt</a> at $42 per [pack]. See also <a href="{{industrie}}">industrial rags</a>.</p>""",
+<p>For new rags: <a href="{{p-tshirt-couleur}}">coloured T-shirt</a> at $40 or <a href="{{p-tshirt-blanc}}">white T-shirt</a> at $64 per [pack]. See also <a href="{{industrie}}">industrial rags</a>.</p>""",
   "faq": [("Can an oily rag go in the company trash?", "No. Keep it in a closed metal container and have it collected by a specialized company or an industrial rag laundry service, under the rules that apply to you."),
           ("Are soiled rags hazardous waste?", "It depends on what they absorbed and the quantities. Sometimes they are residual hazardous materials under Québec's Regulation respecting hazardous materials. Check with your waste hauler or the Ministry of the Environment."),
           ("Do oily rags need a special container?", "A metal container with a self-closing lid, designed for oily rags, is the recommended practice. Empty it every day.")]}}
@@ -272,19 +272,20 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
   "lede": "Vous achetez des chiffons pour votre propre entreprise, pas pour les revendre? Voici comment choisir, combien commander, comment se faire livrer et ce qu'il faut pour votre comptabilité.",
   "card": "Produit, quantité, livraison, facture : acheter en volume pour son entreprise.", "alt": "Entrepôt de sacs de chiffons blancs et couleur",
   "body": """<h2>1. Choisir le produit</h2>
-<ul><li><a href="{{p-tshirt-couleur}}">T-shirt couleur</a>, 32 $ le [pack] : huile, graisse, outils, mains, ménage courant. Le choix de la plupart des entreprises.</li>
-<li><a href="{{p-tshirt-blanc}}">T-shirt blanc</a>, 42 $ le [pack] : peinture, teinture, solvants, vitres, inox, surfaces pâles.</li>
-<li>La ratine (couleur et blanche) est en rupture de stock pour le moment.</li></ul>
+<ul><li><a href="{{p-tshirt-couleur}}">T-shirt couleur</a>, 40 $ le [pack] : huile, graisse, outils, mains, ménage courant. Le choix de la plupart des entreprises.</li>
+<li><a href="{{p-tshirt-blanc}}">T-shirt blanc</a>, 64 $ le [pack] : peinture, teinture, solvants, vitres, inox, surfaces pâles.</li>
+<li><b>Ratine</b> (40 $ en couleur, 50 $ en blanc) : plus épaisse, pour absorber beaucoup de liquide.</li></ul>
 <p>Tous les chiffons sont en coton recyclé, lavés à l'eau chaude, triés et traités à la chaleur, sans boutons ni fermetures éclair, en [packs] (11,3 kg). Échantillons sur demande.</p>
 <h2>2. Estimer la quantité</h2>
 <p>Commencez avec quelques sacs, notez combien de temps ils durent, puis utilisez le <a href="{{calculateur}}">calculateur</a>. Pour un garage, voir <a href="{{guide-garage-mois}}">combien de chiffons par mois</a>. Prévoyez de la place : un sac de 25 lb est compact, mais 20 sacs occupent un coin d'entrepôt.</p>
 <h2>3. Choisir la livraison ou le ramassage</h2>
 <table><thead><tr><th>Zone</th><th>Frais par commande</th><th>Minimum</th></tr></thead><tbody>
-<tr><td>Laval</td><td>15 $</td><td>1 sac</td></tr>
-<tr><td>Montréal</td><td>25 $</td><td>2 sacs</td></tr>
-<tr><td>Rive-Nord et Rive-Sud</td><td>35 $</td><td>2 sacs</td></tr>
+<tr><td>Laval</td><td>dès 15 $</td><td>1 sac</td></tr>
+<tr><td>Montréal</td><td>dès 18 $</td><td>2 sacs</td></tr>
+<tr><td>Rive-Nord</td><td>dès 32 $</td><td>2 sacs</td></tr>
+<tr><td>Rive-Sud</td><td>dès 46 $</td><td>2 sacs</td></tr>
 <tr><td>Ramassage au 1355 boul. Le Corbusier, Laval</td><td>Gratuit</td><td>1 sac</td></tr></tbody></table>
-<p>Livraison en 1 à 3 jours ouvrables après le paiement. Hors de ces zones, <a href="{{home#devis}}">contactez-nous</a> : nous vous dirons ce qui est possible pour votre adresse. Voir les villes desservies dans la page <a href="{{livraison}}">livraison</a>.</p>
+<p>Livraison en 5 jours après le paiement. Hors de ces zones, <a href="{{home#devis}}">contactez-nous</a> : nous vous dirons ce qui est possible pour votre adresse. Voir les villes desservies dans la page <a href="{{livraison}}">livraison</a>.</p>
 <h2>4. Commander et payer</h2>
 <ul><li><b>Jusqu'à 10 sacs</b> : <a href="{{commander}}">commande en ligne</a>, paiement par PayPal ou carte de crédit ou de débit.</li>
 <li><b>Plus de 10 sacs, ou virement Interac</b> : demandez une <a href="{{home#devis}}">soumission</a> ou écrivez à info@entretienlaval.ca.</li>
@@ -292,8 +293,8 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <h2>5. Pour la comptabilité</h2>
 <p>Vous recevez une facture d'entreprise enregistrée avec TPS et TVQ (Entretien Laval, NEQ 2280629637). Pour vos dossiers d'achat responsable, une fiche fournisseur est offerte dans la page <a href="{{gros}}">guenilles en gros</a>.</p>
 <h2>6. Le prix de volume</h2>
-<p>Dès 50 sacs, le prix distributeur s'applique : 28 $ en couleur et 38 $ en blanc le [pack], avant taxes, en <b>ramassage seulement</b> à Laval. Une palette compte 45 sacs. Si vous revendez les chiffons, voir <a href="{{guide-revendeur}}">démarrer une entreprise de revente</a>.</p>""",
-  "faq": [("Quel est le prix des guenilles en gros pour une entreprise?", "32 $ le [pack] en t-shirt couleur et 42 $ en t-shirt blanc, avant taxes. Dès 50 sacs : 28 $ et 38 $, en ramassage seulement à Laval."),
+<p>Dès 50 sacs, le prix distributeur s'applique : 31 $ en couleur et 54 $ en t-shirt blanc le [pack], avant taxes, en <b>ramassage seulement</b> à Laval. Une palette compte 45 sacs. Si vous revendez les chiffons, voir <a href="{{guide-revendeur}}">démarrer une entreprise de revente</a>.</p>""",
+  "faq": [("Quel est le prix des guenilles en gros pour une entreprise?", "40 $ le [pack] en t-shirt couleur et 64 $ en t-shirt blanc, avant taxes. Dès 50 sacs : 31 $ et 54 $, en ramassage seulement à Laval."),
           ("Livrez-vous les entreprises hors du Grand Montréal?", "La livraison en ligne couvre Laval, Montréal, la Rive-Nord et la Rive-Sud. Ailleurs, contactez-nous au 438-831-3611 ou à info@entretienlaval.ca pour savoir ce qui est possible."),
           ("Puis-je avoir un échantillon avant une grosse commande?", "Oui, sur demande, pour vérifier la qualité et la taille des morceaux.")]},
  "en": {"path": "/en/guides/buying-rags-in-bulk-for-business/", "short": "Buying rags in bulk for a business",
@@ -303,19 +304,20 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
   "lede": "Buying rags for your own business, not to resell? Here's how to choose, how much to order, how delivery works and what you need for your books.",
   "card": "Product, quantity, delivery, invoice: buying in volume for your business.", "alt": "Warehouse of white and coloured rag bags",
   "body": """<h2>1. Choose the product</h2>
-<ul><li><a href="{{p-tshirt-couleur}}">Coloured T-shirt</a>, $32 per [pack]: oil, grease, tools, hands, everyday cleaning. Most businesses' pick.</li>
-<li><a href="{{p-tshirt-blanc}}">White T-shirt</a>, $42 per [pack]: paint, stain, solvents, glass, stainless steel, pale surfaces.</li>
-<li>Terry (coloured and white) is out of stock for now.</li></ul>
+<ul><li><a href="{{p-tshirt-couleur}}">Coloured T-shirt</a>, $40 per [pack]: oil, grease, tools, hands, everyday cleaning. Most businesses' pick.</li>
+<li><a href="{{p-tshirt-blanc}}">White T-shirt</a>, $64 per [pack]: paint, stain, solvents, glass, stainless steel, pale surfaces.</li>
+<li><b>Terry</b> ($40 coloured, $50 white): thicker, for soaking up a lot of liquid.</li></ul>
 <p>All rags are recycled cotton, washed in hot water, sorted and heat-treated, with no buttons or zippers, in [packs] (11.3 kg). Samples on request.</p>
 <h2>2. Estimate the quantity</h2>
 <p>Start with a few bags, note how long they last, then use the <a href="{{calculateur}}">calculator</a>. For a garage, see <a href="{{guide-garage-mois}}">how many rags per month</a>. Plan the space: a 25 lb bag is compact, but 20 bags fill a corner of a warehouse.</p>
 <h2>3. Choose delivery or pickup</h2>
 <table><thead><tr><th>Zone</th><th>Fee per order</th><th>Minimum</th></tr></thead><tbody>
-<tr><td>Laval</td><td>$15</td><td>1 bag</td></tr>
-<tr><td>Montréal</td><td>$25</td><td>2 bags</td></tr>
-<tr><td>North Shore and South Shore</td><td>$35</td><td>2 bags</td></tr>
+<tr><td>Laval</td><td>from $15</td><td>1 bag</td></tr>
+<tr><td>Montréal</td><td>from $18</td><td>2 bags</td></tr>
+<tr><td>North Shore</td><td>from $32</td><td>2 bags</td></tr>
+<tr><td>South Shore</td><td>from $46</td><td>2 bags</td></tr>
 <tr><td>Pickup at 1355 boul. Le Corbusier, Laval</td><td>Free</td><td>1 bag</td></tr></tbody></table>
-<p>Delivered within 1 to 3 business days of payment. Outside these zones, <a href="{{home#devis}}">contact us</a>: we'll tell you what's possible for your address. See the towns we serve on the <a href="{{livraison}}">delivery</a> page.</p>
+<p>Delivered within 5 days of payment. Outside these zones, <a href="{{home#devis}}">contact us</a>: we'll tell you what's possible for your address. See the towns we serve on the <a href="{{livraison}}">delivery</a> page.</p>
 <h2>4. Order and pay</h2>
 <ul><li><b>Up to 10 bags</b>: <a href="{{commander}}">order online</a>, pay with PayPal or a credit or debit card.</li>
 <li><b>More than 10 bags, or Interac e-Transfer</b>: request a <a href="{{home#devis}}">quote</a> or email info@entretienlaval.ca.</li>
@@ -323,8 +325,8 @@ P["guide-entreprise"] = {"kind": "guide", "img": WARE, "rel": ["gros", "calculat
 <h2>5. For your books</h2>
 <p>You get a registered business invoice with GST and QST (Entretien Laval, NEQ 2280629637). For responsible purchasing files, a supplier sheet is available on the <a href="{{gros}}">wholesale rags</a> page.</p>
 <h2>6. The volume price</h2>
-<p>From 50 bags, the distributor price applies: $28 coloured and $38 white per [pack], before tax, <b>pickup only</b> in Laval. A pallet holds 45 bags. If you resell the rags, see <a href="{{guide-revendeur}}">start a rag resale business</a>.</p>""",
-  "faq": [("What do bulk rags cost for a business?", "$32 per [pack] for coloured T-shirt and $42 for white T-shirt, before tax. From 50 bags: $28 and $38, pickup only in Laval."),
+<p>From 50 bags, the distributor price applies: $31 coloured and $54 white T-shirt per [pack], before tax, <b>pickup only</b> in Laval. A pallet holds 45 bags. If you resell the rags, see <a href="{{guide-revendeur}}">start a rag resale business</a>.</p>""",
+  "faq": [("What do bulk rags cost for a business?", "$40 per [pack] for coloured T-shirt and $64 for white T-shirt, before tax. From 50 bags: $31 and $54, pickup only in Laval."),
           ("Do you deliver to businesses outside Greater Montreal?", "Online delivery covers Laval, Montréal, the North Shore and the South Shore. Elsewhere, contact us at 438-831-3611 or info@entretienlaval.ca to find out what's possible."),
           ("Can I get a sample before a large order?", "Yes, on request, to check the quality and piece size.")]}}
 
@@ -354,7 +356,7 @@ P["guide-deversement"] = {"kind": "guide", "img": BAGS, "rel": ["p-tshirt-couleu
 <h2>Gros déversements</h2>
 <p>Les chiffons conviennent aux petits déversements à l'intérieur. Pour un gros volume, une fuite qui atteint le sol, un cours d'eau ou un égout, utilisez une trousse d'intervention prévue à cet effet et signalez-le à Urgence-Environnement du ministère de l'Environnement du Québec. En cas de danger, appelez le 911.</p>
 <h2>Quel chiffon garder sous la main</h2>
-<p>Le t-shirt couleur à 32 $ le [pack] : absorbant et économique. Gardez un sac ouvert près des baies et des postes de vidange. La ratine est en rupture de stock pour le moment. Voir aussi les <a href="{{garage}}">chiffons de garage</a>.</p>""",
+<p>Le t-shirt couleur à 40 $ le [pack] : absorbant et économique. Gardez un sac ouvert près des baies et des postes de vidange. La ratine coûte 40 $ en couleur et 50 $ en blanc. Voir aussi les <a href="{{garage}}">chiffons de garage</a>.</p>""",
   "faq": [("Comment nettoyer de l'huile sur un plancher de garage?", "Contenez le déversement, absorbez-le avec des chiffons de l'extérieur vers le centre, dégraissez la tache restante et séchez. Mettez les chiffons imbibés dans un contenant métallique fermé."),
           ("Peut-on rincer l'huile vers le drain?", "Non. L'huile ne doit jamais aller dans un drain de plancher, un égout pluvial ou un fossé. Absorbez-la et faites éliminer les chiffons correctement."),
           ("Quoi faire des chiffons pleins d'huile?", "Les garder dans un contenant métallique fermé, puis les apporter à l'écocentre (particuliers) ou les faire collecter par une entreprise spécialisée (entreprises).")]},
@@ -383,7 +385,7 @@ P["guide-deversement"] = {"kind": "guide", "img": BAGS, "rel": ["p-tshirt-couleu
 <h2>Large spills</h2>
 <p>Rags are for small indoor spills. For a large volume, or a leak that reaches soil, a waterway or a sewer, use a proper spill kit and report it to Urgence-Environnement at Québec's Ministry of the Environment. If there's danger, call 911.</p>
 <h2>Which rag to keep handy</h2>
-<p>Coloured T-shirt rags at $32 per [pack]: absorbent and economical. Keep an open bag near the bays and oil-change stations. Terry is out of stock for now. See also <a href="{{garage}}">garage shop rags</a>.</p>""",
+<p>Coloured T-shirt rags at $40 per [pack]: absorbent and economical. Keep an open bag near the bays and oil-change stations. Terry: $40 coloured, $50 white. See also <a href="{{garage}}">garage shop rags</a>.</p>""",
   "faq": [("How do I clean oil off a garage floor?", "Contain the spill, absorb it with rags from the outside in, degrease the remaining stain and dry the floor. Put the soaked rags in a closed metal container."),
           ("Can I rinse oil down the drain?", "No. Oil must never go into a floor drain, storm sewer or ditch. Absorb it and have the rags disposed of properly."),
           ("What do I do with oil-soaked rags?", "Keep them in a closed metal container, then take them to an ecocentre (households) or have them collected by a specialized company (businesses).")]}}

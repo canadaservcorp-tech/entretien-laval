@@ -11,7 +11,7 @@ const L = v => (v === 'en' ? 'en' : 'fr');
 const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 const BAG = { fr: 'sac de 25 lb (11,3 kg)', en: '25 lb (11.3 kg) bag' };
 // Published bulk terms (tools/content.py FAQ and llms.txt)
-const BULK = { quebec_min_bags: 40, distributor_min_bags: 50, distributor_price: { 'couleur': 28, 'blanc': 38 } };
+const BULK = { quebec_min_bags: 40, distributor_min_bags: 50, distributor_price: { 'couleur': 31, 'blanc': 54 } };
 
 const products = lang => Object.entries(CAT.products).map(([id, p]) => ({
   id, name: p['name_' + lang], price_per_bag: p.price, currency: 'CAD', unit: BAG[lang], available: p.available !== false,
@@ -40,7 +40,8 @@ function about(lang) {
 function delivery(lang) {
   lang = L(lang);
   return {
-    zones: CAT.zones.map(z => ({ zone: z.name, fee: z.fee, currency: 'CAD', min_bags: z.min_bags })),
+    zones: CAT.zones.map(z => ({ zone: z.name, fee_from: z.fee_min, fee_to: z.fee_max, currency: 'CAD', min_bags: z.min_bags })),
+    fee_rule: CAT.fee_rule[lang],
     postal_codes: lang === 'en' ? 'Laval = H7; Montréal = other H codes; South and North Shore = listed J codes. quote_order checks a postal code.' : 'Laval = H7 ; Montréal = autres codes H ; Rive-Sud et Rive-Nord = codes J de la liste. quote_order vérifie un code postal.',
     pickup: { where: CAT.pickup.address, fee: 0, min_bags: CAT.pickup.min_bags },
     delay: SITE.days[lang],
@@ -48,8 +49,8 @@ function delivery(lang) {
       ? `From 1,000 lb (${BULK.quebec_min_bags} bags) per delivery; delivery fee depends on location (request_quote).`
       : `À partir de 1 000 lb (${BULK.quebec_min_bags} sacs) par livraison ; frais selon l’emplacement (request_quote).`,
     rest_of_canada: lang === 'en'
-      ? `Distributors only: from ${BULK.distributor_min_bags} bags at $${BULK.distributor_price.couleur} coloured / $${BULK.distributor_price.blanc} white per bag, freight quoted (request_quote).`
-      : `Distributeurs seulement : dès ${BULK.distributor_min_bags} sacs à ${BULK.distributor_price.couleur} $ couleur / ${BULK.distributor_price.blanc} $ blanc le sac, transport sur soumission (request_quote).`,
+      ? `Distributors only: from ${BULK.distributor_min_bags} bags at $${BULK.distributor_price.couleur} coloured / $${BULK.distributor_price.blanc} white T-shirt per bag, freight quoted (request_quote).`
+      : `Distributeurs seulement : dès ${BULK.distributor_min_bags} sacs à ${BULK.distributor_price.couleur} $ couleur / ${BULK.distributor_price.blanc} $ t-shirt blanc le sac, transport sur soumission (request_quote).`,
     payment: lang === 'en' ? 'Online: PayPal or card. Otherwise Interac e-Transfer or bank transfer (details on the invoice).' : 'En ligne : PayPal ou carte. Sinon Interac ou virement bancaire (détails sur la facture).',
   };
 }
@@ -137,8 +138,8 @@ function quoteOrder(input = {}) {
   const pickup = input.pickup === true;
   const pc = str(input.postal_code, 7).toUpperCase().replace(/\s+/g, '');
   const bulk = lang === 'en'
-    ? `Online orders are 1 to ${CAT.max} bags. For ${bags} bags, use request_quote${bags >= BULK.distributor_min_bags ? ` (from ${BULK.distributor_min_bags} bags: $${BULK.distributor_price.couleur} coloured / $${BULK.distributor_price.blanc} white)` : ''}.`
-    : `La commande en ligne va de 1 à ${CAT.max} sacs. Pour ${bags} sacs, utilisez request_quote${bags >= BULK.distributor_min_bags ? ` (dès ${BULK.distributor_min_bags} sacs : ${BULK.distributor_price.couleur} $ couleur / ${BULK.distributor_price.blanc} $ blanc)` : ''}.`;
+    ? `Online orders are 1 to ${CAT.max} bags. For ${bags} bags, use request_quote${bags >= BULK.distributor_min_bags ? ` (from ${BULK.distributor_min_bags} bags: $${BULK.distributor_price.couleur} coloured / $${BULK.distributor_price.blanc} white T-shirt)` : ''}.`
+    : `La commande en ligne va de 1 à ${CAT.max} sacs. Pour ${bags} sacs, utilisez request_quote${bags >= BULK.distributor_min_bags ? ` (dès ${BULK.distributor_min_bags} sacs : ${BULK.distributor_price.couleur} $ couleur / ${BULK.distributor_price.blanc} $ t-shirt blanc)` : ''}.`;
   if (bags > CAT.max) return { ok: false, bags, use: 'request_quote', message: bulk };
   let zone;
   if (pickup) zone = CAT.pickup;
