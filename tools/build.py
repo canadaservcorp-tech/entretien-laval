@@ -136,8 +136,8 @@ def footer(lang):
 {col(u['sectors'], [k for k in C.SECTOR_KEYS if k != 'gros'] + ['secteurs'])}
 {col(u['guides'], ['guide-huileux', 'guide-papier', 'guide-ratine', 'guide-ranger', 'glossaire', 'calculateur', 'faq'])}
 </div>
-<div class="ftop"><div class="legal">Entretien Laval · NEQ 2280629637 · TPS 783132566 RT0001 · TVQ 4054025241 TQ0001<br>309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4</div><div class="legal cityline">{u['delivery_to']} {" · ".join(f'<a href="{L(k, lang)}">{C.PAGES[k][lang]["short"]}</a>' for k in C.CITY_KEYS)}</div></div>
-<div class="fbot"><span>© {YEAR} Entretien Laval — Chiffons ÉCO / ECO Rags</span><span><a class="asm-credit" href="https://www.ateliersurmesure.ca" target="_blank" rel="noopener" style="display:inline-block;padding:6px 14px;border:1px solid currentColor;border-radius:999px;font-size:12px;font-weight:600;line-height:1.2;text-decoration:none;color:inherit;white-space:nowrap">{'Website by' if lang == 'en' else 'Site conçu par'} Atelier Sur Mesure</a></span><span><a href="{L('home', 'fr')}" lang="fr-CA">Français</a> · <a href="{L('home', 'en')}" lang="en-CA">English</a></span></div>
+<div class="ftop"><div class="legal">Entretien Laval · NEQ 2280629637 · TPS 783132566 RT0001 · TVQ 4054025241 TQ0001<br>309-1355 Boul. Le Corbusier, Laval, QC H7N 0G4<br><a href="{L('confidentialite', lang)}">{C.PAGES['confidentialite'][lang]['short']}</a></div><div class="legal cityline">{u['delivery_to']} {" · ".join(f'<a href="{L(k, lang)}">{C.PAGES[k][lang]["short"]}</a>' for k in C.CITY_KEYS)}</div></div>
+<div class="fbot"><span>© {YEAR} Entretien Laval — Chiffons ÉCO / ECO Rags</span><span><a class="asm-credit" href="https://www.ateliersurmesure.ca" target="_blank" rel="noopener nofollow" style="display:inline-block;padding:6px 14px;border:1px solid currentColor;border-radius:999px;font-size:12px;font-weight:600;line-height:1.2;text-decoration:none;color:inherit;white-space:nowrap">{'Website by' if lang == 'en' else 'Site conçu par'} Atelier Sur Mesure</a></span><span><a href="{L('home', 'fr')}" lang="fr-CA">Français</a> · <a href="{L('home', 'en')}" lang="en-CA">English</a></span></div>
 </div>
 </footer>
 <script>document.querySelectorAll('.mnav a').forEach(function(a){{a.addEventListener('click',function(){{a.closest('details').removeAttribute('open')}})}});</script>
@@ -192,7 +192,7 @@ def order_html(lang):
         tag = f'<textarea id="o-{name}" name="{name}" maxlength="500"></textarea>' if typ == "textarea" else f'<input id="o-{name}" name="{name}" type="{typ}"{" required" if req else ""}{" autocomplete=" + chr(34) + ac + chr(34) if ac else ""}{extra}>'
         return f'<div{" class=" + chr(34) + "full" + chr(34) if full else ""}><label for="o-{name}">{label}{star}</label>{tag}</div>'
     fields = (fld("nom", ou["name"], ac="name") + fld("entreprise", ou["company"], req=False, ac="organization")
-              + fld("courriel", ou["email"], "email", ac="email", extra=' aria-describedby="o-mailnote"') + f'<p class="fine full" id="o-mailnote" style="margin:-8px 0 0">{ou["mail_note"]}</p>' + fld("telephone", ou["phone"], "tel", ac="tel", extra=' minlength="7"'))
+              + fld("courriel", ou["email"], "email", ac="email", extra=' aria-describedby="o-mailnote"') + f'<p class="fine full" id="o-mailnote" style="margin:-8px 0 0">{ou["mail_note"]} <a href="{L("confidentialite", lang)}">{C.PAGES["confidentialite"][lang]["short"]}</a></p>' + fld("telephone", ou["phone"], "tel", ac="tel", extra=' minlength="7"'))
     addr = (fld("adresse", ou["address"], ac="street-address", full=True) + fld("ville", ou["city"], ac="address-level2")
             + fld("code_postal", ou["postal"], ac="postal-code", extra=' maxlength="7" placeholder="H7N 0G4"'))
     rows = "".join(f'<tr><th scope="row">{a}</th><td id="{b}">–</td></tr>' for a, b in [(ou["goods"], "o-goods"), (ou["delivery"], "o-del"), (ou["gst"], "o-gst"), (ou["qst"], "o-qst")])
@@ -349,7 +349,7 @@ def subpage(key, lang):
         first = f'<a class="btn btn-primary" href="{L("home#devis", lang)}">{u["quote"]}</a>'
         second = order_btn(lang).replace("btn-primary", "btn-ghost") if key == "gros" else ""
         hero_cta = dist_line(lang) + f'<div class="cta-row">{first}{second}</div>'
-    elif noindex: hero_cta = ""
+    elif noindex or kind == "legal": hero_cta = ""
     else: hero_cta = price_line(lang) + f'<div class="cta-row">{first}' + (f'<a class="btn btn-ghost" href="{L("home#devis", lang)}">{u["quote"]}</a>' if "home#devis" not in first else "") + '</div>'
     if noindex: hero_cta = f'<div class="cta-row"><a class="btn btn-primary" href="{L("home", lang)}">{u["home"]}</a></div>'
     hero = f'<section class="phero"><div class="wrap {"phero-grid" if media else ""}"><div><div class="eyebrow">{t["eyebrow"]}</div><h1>{t["h1"]}</h1><p class="lede">{fill(t["lede"], lang)}</p>{hero_cta}</div>{media}</div></section>'
@@ -368,6 +368,8 @@ def subpage(key, lang):
         if kind == "guide": prose = buy_note(prose, lang)
         body += f'<section class="section"><div class="wrap cgrid"><article class="prose">{prose}{gloss(t)}</article><aside class="side">{side}</aside></div></section>'
         if faq: body += f'<section class="section band"><div class="wrap"><div class="sec-head"><h2>{u["faq_h"]}</h2></div>{faq_html(faq, lang)}</div></section>'
+    elif kind == "legal":
+        body += f'<section class="section"><div class="wrap"><article class="prose">{fill(t["body"], lang)}</article></div></section>'
     elif kind == "faq":
         body += f'<section class="section"><div class="wrap cgrid"><div>{faq_html(faq, lang)}</div><aside class="side">{price_box(lang)}</aside></div></section>'
     elif kind in ("guides", "hub"):
@@ -377,7 +379,7 @@ def subpage(key, lang):
         body += f'<section class="section"><div class="wrap"><div class="sec-head"><h2>{"Villes et régions desservies" if lang == "fr" else "Cities and regions we serve"}</h2></div>{cards(C.CITY_KEYS, lang)}</div></section>'
     if pg["rel"]:
         body += f'<section class="section"><div class="wrap"><div class="sec-head"><h2>{u["related"]}</h2></div>{cards(pg["rel"], lang)}</div></section>'
-    if not noindex: body += ctaband(lang)
+    if not noindex and kind != "legal": body += ctaband(lang)
     if kind == "thanks":
         msg = {"fr": ("Merci! Votre paiement est reçu.", "Commande no {id}. Nous vous contactons rapidement pour fixer la date de livraison. Questions : info@entretienlaval.ca."),
                "en": ("Thank you! Your payment was received.", "Order no. {id}. We'll contact you shortly to set the delivery date. Questions: info@entretienlaval.ca.")}[lang]
@@ -426,7 +428,7 @@ def homepage(lang):
 <div class="full"><label for="f-msg-{lang}">{h['f_msg']}</label><textarea id="f-msg-{lang}" name="message"></textarea></div>
 </div>
 <button class="btn btn-primary" type="submit">{h['f_send']}</button>
-<p class="fine">{h['f_fine']}</p>
+<p class="fine">{h['f_fine']} <a href="{L('confidentialite', lang)}">{C.PAGES['confidentialite'][lang]['short']}</a></p>
 </form>"""
     lbl = h["lbl"]
     line = lambda ic, label, val: f'<div class="cline">{ICON[ic].replace("<svg", HID, 1)}<div><div class="lbl">{label}</div>{val}</div></div>'
