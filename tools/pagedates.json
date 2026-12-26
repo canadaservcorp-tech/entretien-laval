@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "0d91c354d08834465c00042aa980e8fcb4280d59",
-  "modified": "2026-12-22",
+  "hash": "c75a3a1eeb04be9a5619ce7672a6ed9ef4587349",
+  "modified": "2026-12-25",
   "published": "2026-10-10"
  },
  "/a-propos/": {
@@ -390,13 +390,18 @@
   "published": "2026-10-10"
  },
  "/commander/": {
-  "hash": "12b1ab7625edf3f41851e7d04ea184b49decb9a1",
-  "modified": "2026-12-22",
+  "hash": "90c70f97bdc4166e8ff2cb2596e3d4742b9d9b91",
+  "modified": "2026-12-25",
   "published": "2026-10-10"
  },
+ "/confidentialite/": {
+  "hash": "51a897f59c5b7a0cb0aabac6e451c1d84f6fe627",
+  "modified": "2026-12-25",
+  "published": "2026-12-25"
+ },
  "/en/": {
-  "hash": "7ee4cb1aa70e43981989b81eac1d72f6e82d2469",
-  "modified": "2026-12-22",
+  "hash": "21e7ca0093c277bd863007378f90885cf38471a7",
+  "modified": "2026-12-25",
   "published": "2026-10-10"
  },
  "/en/about/": {
@@ -590,8 +595,8 @@
   "published": "2026-10-10"
  },
  "/en/order/": {
-  "hash": "f530a4c1cb45c60a8e71957a51844f0b63fe34b3",
-  "modified": "2026-12-22",
+  "hash": "8dbcfedb01118c33c72a25d8c2bbe96ce1d99ef3",
+  "modified": "2026-12-25",
   "published": "2026-10-10"
  },
  "/en/our-customers/": {
@@ -613,6 +618,11 @@
   "hash": "23310132a58f6540c6ca219b43a5e6ab4f832116",
   "modified": "2026-12-22",
   "published": "2026-12-08"
+ },
+ "/en/privacy/": {
+  "hash": "d301ca73069c04f7ae86dc9583e30978ba0bc528",
+  "modified": "2026-12-25",
+  "published": "2026-12-25"
  },
  "/en/rag-calculator/": {
   "hash": "aa1817e156c8500481fe3b7dc545306c182e0404",

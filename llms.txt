@@ -63,4 +63,4 @@ Contact: info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G
 
 ## Optional
 - [Full catalogue, city delivery pages & FAQ (llms-full.txt)](https://entretienlaval.ca/llms-full.txt)
-- [Complete sitemap (all 210 FR/EN pages)](https://entretienlaval.ca/sitemap.xml)
+- [Complete sitemap (all 212 FR/EN pages)](https://entretienlaval.ca/sitemap.xml)

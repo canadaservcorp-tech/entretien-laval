@@ -163,6 +163,7 @@ Contact: info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G
 - [Saint-Hubert](https://entretienlaval.ca/chiffons-guenilles-saint-hubert/)
 - [Châteauguay](https://entretienlaval.ca/chiffons-guenilles-chateauguay/)
 - [La Prairie et Candiac](https://entretienlaval.ca/chiffons-guenilles-la-prairie-candiac/)
+- [Confidentialité](https://entretienlaval.ca/confidentialite/)
 
 ## English
 - [Home](https://entretienlaval.ca/en/)
@@ -270,6 +271,7 @@ Contact: info@entretienlaval.ca · 309-1355 Boul. Le Corbusier, Laval, QC H7N 0G
 - [Saint-Hubert](https://entretienlaval.ca/en/rags-saint-hubert/)
 - [Châteauguay](https://entretienlaval.ca/en/rags-chateauguay/)
 - [La Prairie and Candiac](https://entretienlaval.ca/en/rags-la-prairie-candiac/)
+- [Privacy](https://entretienlaval.ca/en/privacy/)
 
 ## Pages (français)
 
@@ -978,6 +980,10 @@ Chiffons d'essuyage pour les parcs industriels de Candiac et La Prairie : usinag
 - Q: Combien coûte la livraison à La Prairie et Candiac? A: La livraison coûte environ 66 $ par commande, minimum 4 sacs, avant taxes. Les frais de livraison sont estimés selon la distance entre le 1355 boul. Le Corbusier, Laval, et votre adresse : 10 $ + 1,50 $ par km de route, arrondis au dollar. Livraison en 5 jours après le paiement.
 - Q: La Prairie et Candiac sont-elles livrées? A: Oui (codes postaux J5R) : zone Rive-Sud, environ 66 $ par commande, dès 4 sacs.
 - Q: Faites-vous des livraisons régulières? A: Oui : toutes les 2 semaines ou chaque mois, au même prix, avec facture.
+
+### Politique de confidentialité
+URL: https://entretienlaval.ca/confidentialite/
+Quels renseignements Entretien Laval recueille quand vous commandez des chiffons, pourquoi, qui les reçoit et comment les faire supprimer.
 
 ## FAQ
 - Q: Où acheter des guenilles en gros à Laval? A: Chez Entretien Laval (Chiffons ÉCO) : guenilles et chiffons d'essuyage en coton recyclé, lavés et traités à la chaleur contre les punaises, en sacs de 25 lb. 40 $ couleur, 64 $ t-shirt blanc, avant taxes. Livraison à Laval dès 4 sacs (dès 15 $), à Montréal dès 4 sacs (dès 18 $). Voir guenilles en gros.
@@ -1707,6 +1713,10 @@ Wiping rags for the Candiac and La Prairie industrial parks: machining, fabricat
 - Q: How much is delivery in La Prairie and Candiac? A: Delivery is about $66 per order, minimum 4 bags, before tax. The delivery fee is estimated from the distance between 1355 boul. Le Corbusier, Laval, and your address: $10 + $1.50 per road km, rounded up to the dollar. Delivered within 5 days of payment.
 - Q: Do you deliver to La Prairie and Candiac? A: Yes (J5R postal codes): South Shore zone, about $66 per order, from 4 bags.
 - Q: Do you do regular deliveries? A: Yes: every 2 weeks or every month, at the same price, with an invoice.
+
+### Privacy policy
+URL: https://entretienlaval.ca/en/privacy/
+What information Entretien Laval collects when you order wiping rags, why, who receives it and how to have it deleted.
 
 ## FAQ
 - Q: Where can I buy rags in bulk in Laval? A: From Entretien Laval (ECO Rags): recycled cotton wiping rags and shop rags, washed and heat-treated against bedbugs, in 25 lb bags. $40 coloured, $64 white T-shirt, before tax. Delivery in Laval from 4 bags (from $15), Montréal from 4 bags (from $18). See wholesale rags.
