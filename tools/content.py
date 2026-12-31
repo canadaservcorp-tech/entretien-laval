@@ -1005,3 +1005,46 @@ for _k, _tf, _te in [
  ("ville-sorel-tracy", "Chiffons pour soudure et métal à Sorel-Tracy", "Rags for Sorel-Tracy welding and metal shops"),
 ]:
     PAGES[_k]["fr"]["title"] = _tf; PAGES[_k]["en"]["title"] = _te
+
+# Privacy policy (Law 25). Describes what the code really does: update it when the forms, the suppliers or the statistics change.
+PAGES["confidentialite"] = {"kind": "legal", "rel": [],
+ "fr": {"path": "/confidentialite/", "short": "Confidentialité", "title": "Politique de confidentialité | Chiffons ÉCO – Entretien Laval",
+  "desc": "Quels renseignements Entretien Laval recueille quand vous commandez des chiffons, pourquoi, qui les reçoit et comment les faire supprimer.",
+  "eyebrow": "Vie privée", "h1": "Politique de confidentialité", "lede": "Ce que nous recueillons, pourquoi, et comment demander à le voir ou à le supprimer.",
+  "card": "Vos renseignements et vos droits.", "body": """<p>Dernière mise à jour : 25 décembre 2026. Entretien Laval (marque Chiffons ÉCO), NEQ 2280629637, 309-1355 boul. Le Corbusier, Laval (Québec) H7N 0G4.</p>
+<h2>Ce que nous recueillons</h2>
+<ul><li><b>Commande</b> : nom, entreprise, courriel, téléphone, adresse de livraison, instructions, produits, montant et numéro de paiement PayPal.</li>
+<li><b>Commande commencée</b> : dès que vous entrez votre courriel sur la page de commande, nous recevons les coordonnées déjà inscrites (nom, entreprise, courriel, téléphone, ville) et le contenu du panier, même si vous ne payez pas. Cela nous permet de vous aider à terminer la commande.</li>
+<li><b>Soumission</b> : nom, entreprise, courriel, téléphone, ville, quantité, produit et message.</li>
+<li><b>Petit sondage du site</b> : vos réponses et, si vous le donnez, votre courriel.</li></ul>
+<p>Nous ne voyons pas et ne gardons pas votre numéro de carte : le paiement se fait chez PayPal.</p>
+<h2>Pourquoi</h2>
+<p>Pour préparer, livrer et facturer votre commande, répondre à vos questions et améliorer le site. Nous ne vendons pas vos renseignements.</p>
+<h2>Qui les reçoit</h2>
+<p>Nous, et les fournisseurs qui font fonctionner le site et nos communications : Netlify (hébergement et formulaires), PayPal (paiement et adresse de livraison), Resend, ImprovMX, Google et Microsoft (courriel), GitHub (registres internes privés), Railway et Supabase (statistiques). Pour calculer les frais de livraison, seules la rue et la ville sont envoyées au service de géolocalisation du gouvernement du Canada, sans votre nom. Certains de ces fournisseurs gardent des données à l’extérieur du Québec, notamment aux États-Unis.</p>
+<h2>Statistiques de visite</h2>
+<p>Nous comptons les visites avec notre propre outil, sans témoin (cookie). Il enregistre la page vue, le site d’où vous venez et un code calculé à partir de votre adresse IP et de votre navigateur. Ce code change chaque jour et votre adresse IP n’est pas enregistrée dans ces statistiques. Votre navigateur retient aussi que vous avez déjà vu le sondage et vos réglages de la mascotte.</p>
+<h2>Combien de temps</h2>
+<p>Nous gardons une demande le temps d’y répondre et d’en faire le suivi, puis nous la supprimons quand elle n’est plus utile. Les factures et les documents liés à un paiement sont gardés au moins 6 ans, comme l’exigent les lois fiscales. Les statistiques de visite sont supprimées après 13 mois.</p>
+<h2>Vos droits</h2>
+<p>Vous pouvez demander à voir, à corriger ou à faire supprimer vos renseignements, ou retirer votre consentement. Écrivez au <strong>responsable de la protection des renseignements personnels</strong> : <a href="mailto:info@entretienlaval.ca">info@entretienlaval.ca</a>. Nous répondons dans les 30 jours. Si la réponse ne vous satisfait pas, vous pouvez vous adresser à la <a href="https://www.cai.gouv.qc.ca/" rel="noopener">Commission d’accès à l’information du Québec</a>.</p>"""},
+ "en": {"path": "/en/privacy/", "short": "Privacy", "title": "Privacy policy | ECO Rags – Entretien Laval",
+  "desc": "What information Entretien Laval collects when you order wiping rags, why, who receives it and how to have it deleted.",
+  "eyebrow": "Privacy", "h1": "Privacy policy", "lede": "What we collect, why, and how to ask to see it or delete it.",
+  "card": "Your information and your rights.", "body": """<p>Last updated: December 25, 2026. Entretien Laval (ECO Rags brand), NEQ 2280629637, 309-1355 boul. Le Corbusier, Laval (Quebec) H7N 0G4.</p>
+<h2>What we collect</h2>
+<ul><li><b>Order</b>: name, company, email, phone, delivery address, instructions, products, amount and PayPal payment number.</li>
+<li><b>Order you started</b>: as soon as you enter your email on the order page, we receive the contact details already filled in (name, company, email, phone, city) and the content of your cart, even if you do not pay. This lets us help you finish the order.</li>
+<li><b>Quote request</b>: name, company, email, phone, city, quantity, product and message.</li>
+<li><b>Short site survey</b>: your answers and, if you give it, your email.</li></ul>
+<p>We never see or keep your card number: payment is made at PayPal.</p>
+<h2>Why</h2>
+<p>To prepare, deliver and invoice your order, answer your questions and improve the site. We do not sell your information.</p>
+<h2>Who receives it</h2>
+<p>Us, and the suppliers that run the site and our communications: Netlify (hosting and forms), PayPal (payment and delivery address), Resend, ImprovMX, Google and Microsoft (email), GitHub (private internal registers), Railway and Supabase (statistics). To calculate the delivery fee, only the street and city are sent to the Government of Canada geolocation service, without your name. Some of these suppliers keep data outside Quebec, including in the United States.</p>
+<h2>Visit statistics</h2>
+<p>We count visits with our own tool, without cookies. It records the page viewed, the site you came from and a code computed from your IP address and browser. This code changes every day and your IP address is not saved in these statistics. Your browser also remembers that you have seen the survey, and your mascot settings.</p>
+<h2>How long</h2>
+<p>We keep a request for as long as we need to answer it and follow up, then delete it when it is no longer useful. Invoices and payment records are kept for at least 6 years, as tax laws require. Visit statistics are deleted after 13 months.</p>
+<h2>Your rights</h2>
+<p>You can ask to see, correct or delete your information, or withdraw your consent. Write to the <strong>person in charge of the protection of personal information</strong>: <a href="mailto:info@entretienlaval.ca">info@entretienlaval.ca</a>. We answer within 30 days. If you are not satisfied, you can contact the <a href="https://www.cai.gouv.qc.ca/" rel="noopener">Commission d’accès à l’information du Québec</a>.</p>"""}}
