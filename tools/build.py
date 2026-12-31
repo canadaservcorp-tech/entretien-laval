@@ -95,7 +95,7 @@ def head(lang, title, desc, key, ldobj, image="/img/og-chiffons-eco.jpg", noinde
 <meta property="og:url" content="{url}"><meta property="og:locale" content="{lang}_CA"><meta property="og:locale:alternate" content="{other}_CA">
 <meta property="og:image" content="{C.SITE}{image}"><meta property="og:image:width" content="{iw}"><meta property="og:image:height" content="{ih}"><meta property="og:image:alt" content="{esc(alt)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image:alt" content="{esc(alt)}">
-{f'<meta name="google-site-verification" content="{GSC}">' if GSC else ''}
+{f'<meta name="google-site-verification" content="{GSC}">' if GSC else ''}{'<meta name="business-profile-verification" content="ZVSFxX2RU5Umz-qEPyUU6kyX9swbB_TyzJy9nt2DkYs">' if (key, lang) == ("home", "fr") and not noindex else ''}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/Archivo-600-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/IBMPlexSans-400-700.woff2" as="font" type="font/woff2" crossorigin>
